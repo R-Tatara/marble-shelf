@@ -16,7 +16,7 @@
 
 ## 次にやること
 
-1. GitHub Appを入れてもらい、プッシュする（下の「公開」）
+1. GitHub Pagesを設定してもらう（下の「公開」）
 2. UIの再確認の結果を反映する
 3. `npm run fetch -- --all` で残り28件を取得 → `npm run media` → 未束ねの投稿に `data/curation.json` でタグを付ける → `npm run build`
 
@@ -61,7 +61,7 @@ npm run preview   # 確認用の1ファイル版 preview/marble-shelf-preview.ht
 - 完成物は `docs/`。クリップと画像も含めてコミットする（1ファイル数十〜数百KBに縮小済み）。
 - GitHubの Settings → Pages で、作業ブランチの `/docs` を選ぶと https://r-tatara.github.io/marble-shelf/ で見られる。
 - リポジトリは public のまま（private だと無料プランでは Pages を使えない）。`noindex` を付けて検索避けはしているが、URLを知る人は誰でも見られる。
-- 2026-12-31: プッシュが403で失敗。Claude GitHub App がリポジトリに入っていないため。Pagesの設定もここからは変更できない。
+- 2026-12-31: プッシュ開通。Pagesは未設定（この環境からは変更できないので、リポジトリの持ち主が上の設定をする）。
 
 ## 気づいたこと
 
