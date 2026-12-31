@@ -41,11 +41,15 @@ ul, ol { list-style: none; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* 上端: マーブルの上に板を置く。スクロール中は細い縁だけ残る */
-.top { position: sticky; top: -22px; z-index: 10; padding: 28px 28px 12px; background: var(--marble) 40% 34% / max(1600px, 100%); }
-.plate { display: flex; align-items: center; gap: 8px; height: 60px; padding: 0 10px 0 22px; border-radius: 16px; background: var(--card); }
-.brand { font-weight: 800; font-size: 20px; letter-spacing: -.02em; text-decoration: none; white-space: nowrap; }
-.search { display: flex; align-items: center; width: 220px; height: 40px; margin-left: auto; border-radius: 20px; background: var(--bg); cursor: text; transition: width .22s ease; }
+/* 上端: マーブルの棚の上に、ロゴの文字が立っている */
+.top { position: sticky; top: -16px; z-index: 10; background: var(--bg); }
+.top::after { content: ""; display: block; height: 40px; background: var(--marble) 40% 34% / max(1600px, 100%); }
+/* 白い文字の足元が溶けないよう、ダークでは紺の部分をロゴの下に置く */
+[data-theme="dark"] .top::after { background-size: max(2400px, 166%); background-position: 55% 34%; }
+.stand { display: flex; align-items: flex-end; gap: 8px; padding: 24px 28px 0; }
+.brand { flex: none; line-height: 0; }
+.brand svg { display: block; width: 440px; overflow: visible; }
+.search { display: flex; align-items: center; width: 200px; height: 40px; margin: 0 0 10px auto; border-radius: 20px; background: var(--card); cursor: text; transition: width .22s ease; }
 .search:hover { background: var(--hole); }
 .search:focus-within, .search:has(input:not(:placeholder-shown)) { width: 360px; }
 .search:focus-within { outline: 2px solid var(--blue); }
@@ -54,6 +58,7 @@ ul, ol { list-style: none; }
 .search input::placeholder { color: var(--sub); }
 #theme, .round { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: none; }
 #theme:hover, .round:hover { background: var(--hole); }
+#theme { margin-bottom: 10px; }
 [data-theme="dark"] .moon, [data-theme="light"] .sun { display: none; }
 
 /* 共通の部品 */
@@ -82,7 +87,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 
 /* 一覧 */
 .browse { display: grid; grid-template-columns: 256px minmax(0, 1fr); max-width: 1680px; margin: 0 auto; }
-.filters { position: sticky; top: 78px; align-self: start; max-height: calc(100vh - 78px); overflow: auto; padding: 22px 8px 40px 18px; }
+.filters { position: sticky; top: 98px; align-self: start; max-height: calc(100vh - 98px); overflow: auto; padding: 22px 8px 40px 18px; }
 .filters summary, .done-btn { display: none; }
 .axis { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
 .axis legend { padding: 0 0 4px 10px; font-size: 12.5px; font-weight: 600; color: var(--sub); }
@@ -139,7 +144,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 .gallery summary { padding: 4px 0; font-size: 13.5px; line-height: 1.6; color: var(--say); cursor: pointer; }
 .gallery details p { padding: 4px 0 4px 14px; border-left: 2px solid var(--line); font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
 
-.prompts { position: sticky; top: 92px; }
+.prompts { position: sticky; top: 114px; }
 .slab { padding: 10px; border-radius: 21px; background: var(--marble) 30% 70% / 980px; }
 .slab > * { background: var(--card); }
 .slab > :first-child { border-radius: 12px 12px 0 0; }
@@ -176,11 +181,15 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 #viewer .foot { padding: 6px 8px 6px 18px; }
 
 @media (max-width: 860px) {
-  .top { position: static; padding: 20px 12px 12px; }
-  .plate { height: 56px; padding: 0 6px 0 16px; }
+  .top { position: static; }
+  .top::after { height: 32px; }
+  [data-theme="dark"] .top::after { background-position: 27% 34%; }
+  .stand { gap: 0; padding: 16px 8px 0 16px; }
+  .brand svg { width: min(250px, 62vw); }
+  .search, #theme { margin-bottom: 4px; }
   /* 検索は空のとき虫眼鏡だけ。触ると横に開き、開いている間はロゴを畳む */
   .search { width: 44px; height: 44px; border-radius: 22px; background: none; overflow: hidden; }
-  .search:focus-within, .search:has(input:not(:placeholder-shown)) { flex: 1; background: var(--bg); }
+  .search:focus-within, .search:has(input:not(:placeholder-shown)) { flex: 1; background: var(--card); }
   .brand:has(+ .search:focus-within), .brand:has(+ .search input:not(:placeholder-shown)) { display: none; }
   .search input { font-size: 16px; }
   #theme, .round, .copy { width: 44px; height: 44px; }
