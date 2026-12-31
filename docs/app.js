@@ -155,9 +155,7 @@ document.addEventListener('visibilitychange', () => visible.forEach((v) => (docu
 const themeBtn = $('#theme'), html = document.documentElement;
 const setTheme = (t) => {
   html.dataset.theme = t;
-  const next = t === 'dark' ? 'ライト' : 'ダーク';
-  $('span', themeBtn).textContent = next;
-  themeBtn.setAttribute('aria-label', `${next}モードに切り替える`);
+  themeBtn.setAttribute('aria-label', `${t === 'dark' ? 'ライト' : 'ダーク'}モードに切り替える`);
 };
 themeBtn.addEventListener('click', () => {
   setTheme(html.dataset.theme === 'dark' ? 'light' : 'dark');
