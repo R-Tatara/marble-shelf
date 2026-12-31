@@ -1,0 +1,222 @@
+{
+  "url": "https://x.com/vibrantdesign_/status/2121238070427263165",
+  "id": "2121238070427263165",
+  "text": "@chetaslua 3. Analytics Dashboard Data Visualization by @desdivj\n\nThat warm orange adds clarity to dense data. Tooltips pop nicely for easy insights.",
+  "raw_text": {
+    "text": "@chetaslua 3. Analytics Dashboard Data Visualization by @desdivj\n\nThat warm orange adds clarity to dense data. Tooltips pop nicely for easy insights. https://t.co/kJINsSdje9",
+    "display_text_range": [
+      11,
+      149
+    ],
+    "facets": [
+      {
+        "type": "mention",
+        "indices": [
+          0,
+          10
+        ],
+        "original": "chetaslua",
+        "id": "1870923516675289088"
+      },
+      {
+        "type": "mention",
+        "indices": [
+          56,
+          64
+        ],
+        "original": "desdivj",
+        "id": "450596014"
+      },
+      {
+        "type": "media",
+        "indices": [
+          150,
+          173
+        ],
+        "id": "2121238047517970433",
+        "display": "pic.x.com/kJINsSdje9",
+        "original": "https://t.co/kJINsSdje9",
+        "replacement": "https://x.com/vibrantdesign_/status/2121238070427263165/video/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "vibrantdesign_",
+    "url": "https://x.com/vibrantdesign_",
+    "id": "2082037808252993536",
+    "followers": 1468,
+    "following": 0,
+    "likes": 170,
+    "media_count": 176,
+    "name": "Vibrant Design",
+    "description": "Best designs and interactions from the Internet\n\nhttp://vibrant.design",
+    "raw_description": {
+      "text": "Best designs and interactions from the Internet\n\nhttps://t.co/8vb0vzzFxz",
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            49,
+            72
+          ],
+          "original": "https://t.co/8vb0vzzFxz",
+          "replacement": "http://vibrant.design",
+          "display": "vibrant.design"
+        }
+      ]
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2082037808252993536/1785231689",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2082054146895872000/wclrBN2F_200x200.jpg",
+    "joined": "Tue Jul 28 09:39:36 +0000 2026",
+    "protected": false,
+    "website": {
+      "url": "http://vibrant.design",
+      "display_url": "vibrant.design"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 1,
+  "retweets": 0,
+  "likes": 7,
+  "bookmarks": 22,
+  "quotes": 0,
+  "created_at": "Fri Nov 13 13:45:41 +0000 2026",
+  "created_timestamp": 1794577541,
+  "possibly_sensitive": false,
+  "views": 1030,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": "vibrantdesign_",
+  "replying_to_status": "2121238045001494782",
+  "media": {
+    "all": [
+      {
+        "id": "2121238047517970433",
+        "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/882x720/y2B5gTjdrni6KsLg.mp4?tag=12",
+        "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2121238047517970433/pu/img/yfBRn6eKCCB4Lzw_.jpg",
+        "duration": 8.016,
+        "width": 1766,
+        "height": 1440,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/pl/XNrrQIabAJzSEZCE.m3u8?tag=12",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/330x270/OdSAlKWwg7diCkx5.mp4?tag=12",
+            "bitrate": 256000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/440x360/n47q8zDyT7PHK8tE.mp4?tag=12",
+            "bitrate": 832000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/882x720/y2B5gTjdrni6KsLg.mp4?tag=12",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/pl/XNrrQIabAJzSEZCE.m3u8?tag=12",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/330x270/OdSAlKWwg7diCkx5.mp4?tag=12",
+            "bitrate": 256000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/440x360/n47q8zDyT7PHK8tE.mp4?tag=12",
+            "bitrate": 832000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/882x720/y2B5gTjdrni6KsLg.mp4?tag=12",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2121238047517970433",
+        "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/882x720/y2B5gTjdrni6KsLg.mp4?tag=12",
+        "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2121238047517970433/pu/img/yfBRn6eKCCB4Lzw_.jpg",
+        "duration": 8.016,
+        "width": 1766,
+        "height": 1440,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/pl/XNrrQIabAJzSEZCE.m3u8?tag=12",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/330x270/OdSAlKWwg7diCkx5.mp4?tag=12",
+            "bitrate": 256000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/440x360/n47q8zDyT7PHK8tE.mp4?tag=12",
+            "bitrate": 832000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/882x720/y2B5gTjdrni6KsLg.mp4?tag=12",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/pl/XNrrQIabAJzSEZCE.m3u8?tag=12",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/330x270/OdSAlKWwg7diCkx5.mp4?tag=12",
+            "bitrate": 256000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/440x360/n47q8zDyT7PHK8tE.mp4?tag=12",
+            "bitrate": 832000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/882x720/y2B5gTjdrni6KsLg.mp4?tag=12",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

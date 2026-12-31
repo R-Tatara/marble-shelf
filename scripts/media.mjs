@@ -1,0 +1,85 @@
+// data/posts/*.json のメディアを .cache/ に落とし、一覧用の軽いプレビューを site/media/ に作る。
+// 動画: 無音・横480px・最大8秒のループ + ポスター / 画像: 詳細用1400px と一覧用640px の webp
+// skills.json が tile を参照する投稿は、curation.json の grid に従って1コマずつ切り出す。
+// 既に作ったものは飛ばす。clipStart や grid を変えたら site/media/ の該当ファイルを消して作り直す。
+import { existsSync, mkdirSync, readdirSync, writeFileSync, renameSync } from 'node:fs';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { readJson, root } from './lib.mjs';
+import { pickMp4 } from './media-url.mjs';
+
+const run = promisify(execFile);
+const CLIP_SEC = 8;
+const PARALLEL = 3;
+const cache = root + '.cache/';
+const out = root + 'site/media/';
+mkdirSync(cache, { recursive: true });
+mkdirSync(out, { recursive: true });
+const curation = readJson('data/curation.json', {});
+
+const download = async (url, file) => {
+  if (existsSync(file)) return;
+  const res = await fetch(url, { signal: AbortSignal.timeout(120000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
+  writeFileSync(file + '.part', Buffer.from(await res.arrayBuffer()));
+  renameSync(file + '.part', file);
+};
+const ff = async (args, file) => {
+  const tmp = file.replace(/(\.\w+)$/, '.tmp$1');
+  await run('ffmpeg', ['-y', '-v', 'error', ...args, tmp]);
+  renameSync(tmp, file);
+};
+// まとめ画像・動画の1コマ（1始まり）の切り出し範囲
+const cropOf = (grid, tile) => {
+  const c = (tile - 1) % grid.cols, r = Math.floor((tile - 1) / grid.cols);
+  return `crop=${grid.w}:${grid.h}:${Math.round(grid.x + c * grid.dx)}:${Math.round(grid.y + r * grid.dy)}`;
+};
+const tilesOf = (id) => [...new Set(readJson('data/skills.json', []).flatMap((s) => s.examples)
+  .filter((e) => e.post === id && e.tile).map((e) => e.tile))];
+
+const jobs = readdirSync(root + 'data/posts').flatMap((f) => {
+  const post = readJson('data/posts/' + f);
+  return (post.media?.all ?? []).map((m, i) => ({ key: `${post.id}-${i}`, m, start: curation[post.id]?.clipStart ?? 0,
+    grid: curation[post.id]?.grid, tiles: i === 0 ? tilesOf(post.id) : [] }));
+});
+const failed = [];
+const x264 = ['-an', '-c:v', 'libx264', '-crf', '27', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'];
+const posterOf = (clip, file) => ff(['-i', clip, '-frames:v', '1', '-c:v', 'libwebp', '-quality', '80'], file);
+const work = async ({ key, m, start, grid, tiles }) => {
+  for (const t of tiles) {
+    const base = `${out}${key}-t${t}`;
+    if (m.type === 'photo') {
+      if (existsSync(base + '.webp')) continue;
+      await download(m.url, `${cache}${key}.img`);
+      await ff(['-i', `${cache}${key}.img`, '-vf', cropOf(grid, t), '-frames:v', '1', '-c:v', 'libwebp', '-quality', '86'], base + '.webp');
+    } else {
+      if (existsSync(base + '.mp4') && existsSync(base + '.webp')) continue;
+      await download(m.url, `${cache}${key}-hi.mp4`); // コマは小さいので最高画質から切る
+      await ff(['-i', `${cache}${key}-hi.mp4`, '-vf', `${cropOf(grid, t)},scale=480:-2:flags=lanczos,fps=24`, ...x264], base + '.mp4');
+      await posterOf(base + '.mp4', base + '.webp');
+    }
+  }
+  if (m.type === 'photo') {
+    const src = `${cache}${key}.img`;
+    await download(m.url, src);
+    for (const [suffix, w] of [['', 1400], ['-s', 640]]) {
+      const file = `${out}${key}${suffix}.webp`;
+      if (!existsSync(file))
+        await ff(['-i', src, '-vf', `scale='min(${w},iw)':-2`, '-frames:v', '1', '-c:v', 'libwebp', '-quality', '82'], file);
+    }
+    return;
+  }
+  const src = `${cache}${key}.mp4`;
+  const clip = `${out}${key}.mp4`;
+  const poster = `${out}${key}.webp`;
+  if (existsSync(clip) && existsSync(poster)) return;
+  await download(pickMp4(m), src);
+  const vf = 'scale=480:-2:flags=lanczos';
+  await ff(['-ss', String(start), '-t', String(CLIP_SEC), '-i', src, '-vf', `${vf},fps=24`, ...x264], clip);
+  await posterOf(clip, poster);
+};
+await Promise.all(Array.from({ length: PARALLEL }, async () => {
+  for (let j; (j = jobs.shift()); )
+    await work(j).then(() => console.log('ok ', j.key), (e) => { failed.push(j.key); console.error('NG ', j.key, e.message); });
+}));
+if (failed.length) { console.error('失敗: ' + failed.join(', ')); process.exitCode = 1; }

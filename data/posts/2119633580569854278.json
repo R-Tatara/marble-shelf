@@ -1,0 +1,128 @@
+{
+  "url": "https://x.com/kawai_design/status/2119633580569854278",
+  "id": "2119633580569854278",
+  "text": "AIで「資料」を作るとき、\nデザインの指示に迷う\n全てのビジネスマンへ\n\n「こんな時は、この型で」と頼める\n20種類のプロンプトと見本を\n1枚にまとめました！📝\n\n▶︎ 案を比べるなら「比較表」\n▶︎ 案件を動かすなら「カンバン」\n\nまずは「伝えたいこと」から\n型を選ぶと、指示が具体的になります。\n\n図解の指示文に、自分の内容を添えて\nAIに渡してみてください。\n\n資料向け12種、\n業務アプリ向け8種です。",
+  "raw_text": {
+    "text": "AIで「資料」を作るとき、\nデザインの指示に迷う\n全てのビジネスマンへ\n\n「こんな時は、この型で」と頼める\n20種類のプロンプトと見本を\n1枚にまとめました！📝\n\n▶︎ 案を比べるなら「比較表」\n▶︎ 案件を動かすなら「カンバン」\n\nまずは「伝えたいこと」から\n型を選ぶと、指示が具体的になります。\n\n図解の指示文に、自分の内容を添えて\nAIに渡してみてください。\n\n資料向け12種、\n業務アプリ向け8種です。",
+    "display_text_range": [
+      0,
+      206
+    ],
+    "facets": [
+      {
+        "type": "bold",
+        "indices": [
+          0,
+          13
+        ]
+      },
+      {
+        "type": "bold",
+        "indices": [
+          14,
+          24
+        ]
+      },
+      {
+        "type": "bold",
+        "indices": [
+          25,
+          35
+        ]
+      },
+      {
+        "type": "bold",
+        "indices": [
+          38,
+          48
+        ]
+      },
+      {
+        "type": "italic",
+        "indices": [
+          38,
+          48
+        ]
+      },
+      {
+        "type": "media",
+        "indices": [
+          150,
+          173
+        ],
+        "id": "2119578088317296640",
+        "display": "pic.x.com/atv3AuZbAI",
+        "original": "https://t.co/atv3AuZbAI",
+        "replacement": "https://x.com/kawai_design/status/2119633580569854278/photo/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "kawai_design",
+    "url": "https://x.com/kawai_design",
+    "id": "1292995835966312448",
+    "followers": 46512,
+    "following": 979,
+    "likes": 90597,
+    "media_count": 8110,
+    "name": "KAWAI",
+    "description": "AI活用講師・デザイナー｜SHIFT AI デザイン責任者・講師｜Google Cloud 画像生成プロンプトガイド監修｜ベイジ AIデザイン顧問｜NewsPicksプロピッカー｜デイトラ 講師｜著書『AIでゼロからデザイン』翔泳社｜登壇・出演100回以上／法人研修計8社｜AI活用を支援。法人研修・顧問のご相談はDMへ",
+    "raw_description": {
+      "text": "AI活用講師・デザイナー｜SHIFT AI デザイン責任者・講師｜Google Cloud 画像生成プロンプトガイド監修｜ベイジ AIデザイン顧問｜NewsPicksプロピッカー｜デイトラ 講師｜著書『AIでゼロからデザイン』翔泳社｜登壇・出演100回以上／法人研修計8社｜AI活用を支援。法人研修・顧問のご相談はDMへ",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1292995835966312448/1774782673",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1817366332549238784/hwaybon__200x200.jpg",
+    "joined": "Tue Aug 11 01:26:54 +0000 2020",
+    "protected": false,
+    "website": {
+      "url": "https://kawai-official.pages.dev/",
+      "display_url": "kawai-official.pages.dev"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 8,
+  "retweets": 58,
+  "likes": 634,
+  "bookmarks": 905,
+  "quotes": 13,
+  "created_at": "Mon Nov 09 03:30:01 +0000 2026",
+  "created_timestamp": 1794195001,
+  "possibly_sensitive": false,
+  "views": 57137,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "type": "photo",
+        "id": "2119578088317296640",
+        "url": "https://pbs.twimg.com/media/HWpBCpPaoAAMCTt.jpg?name=orig",
+        "width": 2400,
+        "height": 2934
+      }
+    ],
+    "photos": [
+      {
+        "type": "photo",
+        "id": "2119578088317296640",
+        "url": "https://pbs.twimg.com/media/HWpBCpPaoAAMCTt.jpg?name=orig",
+        "width": 2400,
+        "height": 2934
+      }
+    ]
+  },
+  "twitter_card": "summary_large_image",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

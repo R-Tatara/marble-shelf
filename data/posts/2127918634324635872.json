@@ -1,0 +1,784 @@
+{
+  "url": "https://x.com/UT_Codex/status/2127918634324635872",
+  "id": "2127918634324635872",
+  "text": "これが欲しかった😂\nAIでアプリ作るときに\n「ドラッグで動かせるようにして」で\nうまくいかないなら、ドラッグの動きの名前で頼むのがコツ。\n\n・状態を変えるたびにタスクの編集画面を開いている → 「タスクの一覧はカンバンボードにして、カードを隣の列へドラッグするだけで状態が変わるようにして」\n・並べ替えるとどこに入るか分からず何度もやり直す → 「ドラッグ中は挿入位置の線を出して、離す前にどの行の間に入るかを見せて」\n・資料をどこに落とせば追加されるのか分からない → 「資料はファイルドロップにして、ファイルを重ねたら画面全体に追加の覆いを出し、離したら一覧の先頭に足して」\n\nAIにそのまま送れる\n「ドラッグが気持ちよくなる動き16選」\nを見本付きで動画にまとめました。\n\n保存推奨です👇📍",
+  "raw_text": {
+    "text": "これが欲しかった😂\nAIでアプリ作るときに\n「ドラッグで動かせるようにして」で\nうまくいかないなら、ドラッグの動きの名前で頼むのがコツ。\n\n・状態を変えるたびにタスクの編集画面を開いている → 「タスクの一覧はカンバンボードにして、カードを隣の列へドラッグするだけで状態が変わるようにして」\n・並べ替えるとどこに入るか分からず何度もやり直す → 「ドラッグ中は挿入位置の線を出して、離す前にどの行の間に入るかを見せて」\n・資料をどこに落とせば追加されるのか分からない → 「資料はファイルドロップにして、ファイルを重ねたら画面全体に追加の覆いを出し、離したら一覧の先頭に足して」\n\nAIにそのまま送れる\n「ドラッグが気持ちよくなる動き16選」\nを見本付きで動画にまとめました。\n\n保存推奨です👇📍",
+    "display_text_range": [
+      0,
+      351
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          97,
+          120
+        ],
+        "id": "2127918621875953664",
+        "display": "pic.x.com/DvtxO2KzvP",
+        "original": "https://t.co/DvtxO2KzvP",
+        "replacement": "https://x.com/UT_Codex/status/2127918634324635872/video/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "UT_Codex",
+    "url": "https://x.com/UT_Codex",
+    "id": "2050101504892411904",
+    "followers": 14093,
+    "following": 7,
+    "likes": 84,
+    "media_count": 417,
+    "name": "東大Codex研究所",
+    "description": "Codexを極めすぎた東大生が活用事例を毎日発信｜ビジネス活用のためのCodexを学びたいならフォロー必須｜非エンジニアこそ使うべきCodexの最先端ノウハウを毎日発信",
+    "raw_description": {
+      "text": "Codexを極めすぎた東大生が活用事例を毎日発信｜ビジネス活用のためのCodexを学びたいならフォロー必須｜非エンジニアこそ使うべきCodexの最先端ノウハウを毎日発信",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2050101504892411904/1778713550",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2054699663098523648/5JN0pWGL_200x200.jpg",
+    "joined": "Fri May 01 06:35:31 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 7,
+  "retweets": 148,
+  "likes": 2062,
+  "bookmarks": 4469,
+  "quotes": 12,
+  "created_at": "Wed Dec 02 00:11:51 +0000 2026",
+  "created_timestamp": 1796170311,
+  "possibly_sensitive": false,
+  "views": 412771,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2127918621875953664",
+        "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/1080x1350/40Gs6G7WLPvJHTQq.mp4?tag=16",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127918621875953664/img/H9V4gHxczLu91qjC.jpg",
+        "duration": 10,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/pl/33rTtJNWGSAVBH2N.m3u8?tag=16",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/320x400/TwrCmNnRbkxwtFhP.mp4?tag=16",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/480x600/yhUIzkeK7BeKuedJ.mp4?tag=16",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/720x900/RFVi44JdHuDYE1Xb.mp4?tag=16",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/1080x1350/40Gs6G7WLPvJHTQq.mp4?tag=16",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/pl/33rTtJNWGSAVBH2N.m3u8?tag=16",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/320x400/TwrCmNnRbkxwtFhP.mp4?tag=16",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/480x600/yhUIzkeK7BeKuedJ.mp4?tag=16",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/720x900/RFVi44JdHuDYE1Xb.mp4?tag=16",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/1080x1350/40Gs6G7WLPvJHTQq.mp4?tag=16",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2127918621875953664",
+        "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/1080x1350/40Gs6G7WLPvJHTQq.mp4?tag=16",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127918621875953664/img/H9V4gHxczLu91qjC.jpg",
+        "duration": 10,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/pl/33rTtJNWGSAVBH2N.m3u8?tag=16",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/320x400/TwrCmNnRbkxwtFhP.mp4?tag=16",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/480x600/yhUIzkeK7BeKuedJ.mp4?tag=16",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/720x900/RFVi44JdHuDYE1Xb.mp4?tag=16",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/1080x1350/40Gs6G7WLPvJHTQq.mp4?tag=16",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/pl/33rTtJNWGSAVBH2N.m3u8?tag=16",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/320x400/TwrCmNnRbkxwtFhP.mp4?tag=16",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/480x600/yhUIzkeK7BeKuedJ.mp4?tag=16",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/720x900/RFVi44JdHuDYE1Xb.mp4?tag=16",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/1080x1350/40Gs6G7WLPvJHTQq.mp4?tag=16",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/UT_Codex/status/2121842947830566976",
+    "id": "2121842947830566976",
+    "text": "AIがコードぐちゃぐちゃにした時の対処法20選。",
+    "raw_text": {
+      "text": "AIがコードぐちゃぐちゃにした時の対処法20選。 https://t.co/61I58WRKvD",
+      "display_text_range": [
+        0,
+        24
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333927038976",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333973151744",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/2"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333968953344",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/3"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333956378624",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/4"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333939613696",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/5"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333952139265",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/6"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333964713984",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/7"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333989974016",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/8"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333989900288",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/9"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333939580928",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/10"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333977300992",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/11"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333943771136",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/12"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333931245568",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/13"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333910237186",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/14"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333918629888",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/15"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333968949248",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/16"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333948026880",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/17"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333947985920",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/18"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333985677312",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/19"
+        },
+        {
+          "type": "media",
+          "indices": [
+            25,
+            48
+          ],
+          "id": "2121842333901844480",
+          "display": "pic.x.com/61I58WRKvD",
+          "original": "https://t.co/61I58WRKvD",
+          "replacement": "https://x.com/UT_Codex/status/2121842947830566976/photo/20"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "UT_Codex",
+      "url": "https://x.com/UT_Codex",
+      "id": "2050101504892411904",
+      "followers": 14093,
+      "following": 7,
+      "likes": 84,
+      "media_count": 417,
+      "name": "東大Codex研究所",
+      "description": "Codexを極めすぎた東大生が活用事例を毎日発信｜ビジネス活用のためのCodexを学びたいならフォロー必須｜非エンジニアこそ使うべきCodexの最先端ノウハウを毎日発信",
+      "raw_description": {
+        "text": "Codexを極めすぎた東大生が活用事例を毎日発信｜ビジネス活用のためのCodexを学びたいならフォロー必須｜非エンジニアこそ使うべきCodexの最先端ノウハウを毎日発信",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2050101504892411904/1778713550",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2054699663098523648/5JN0pWGL_200x200.jpg",
+      "joined": "Fri May 01 06:35:31 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 9,
+    "likes": 161,
+    "bookmarks": 214,
+    "quotes": 3,
+    "created_at": "Sun Nov 15 05:49:15 +0000 2026",
+    "created_timestamp": 1794721755,
+    "possibly_sensitive": false,
+    "views": 73402,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "ja",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2121842333927038976",
+          "url": "https://pbs.twimg.com/media/HXJMXFcbYAAb2im.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333973151744",
+          "url": "https://pbs.twimg.com/media/HXJMXFnbAAAjPmB.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333968953344",
+          "url": "https://pbs.twimg.com/media/HXJMXFma8AA45Eb.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333956378624",
+          "url": "https://pbs.twimg.com/media/HXJMXFjbEAAzMRn.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333939613696",
+          "url": "https://pbs.twimg.com/media/HXJMXFfbQAAvFW4.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333952139265",
+          "url": "https://pbs.twimg.com/media/HXJMXFiaYAEbpJZ.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333964713984",
+          "url": "https://pbs.twimg.com/media/HXJMXFlaQAAYLMT.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333989974016",
+          "url": "https://pbs.twimg.com/media/HXJMXFrbsAANgQt.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333989900288",
+          "url": "https://pbs.twimg.com/media/HXJMXFrakAAgAB3.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333939580928",
+          "url": "https://pbs.twimg.com/media/HXJMXFfawAAW3wE.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333977300992",
+          "url": "https://pbs.twimg.com/media/HXJMXFoaUAA2g1R.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333943771136",
+          "url": "https://pbs.twimg.com/media/HXJMXFgasAAcJ6Y.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333931245568",
+          "url": "https://pbs.twimg.com/media/HXJMXFdbkAA6Qz6.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333910237186",
+          "url": "https://pbs.twimg.com/media/HXJMXFYbAAI-j94.jpg?name=orig",
+          "width": 2412,
+          "height": 1892
+        },
+        {
+          "type": "photo",
+          "id": "2121842333918629888",
+          "url": "https://pbs.twimg.com/media/HXJMXFabEAA7DyT.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333968949248",
+          "url": "https://pbs.twimg.com/media/HXJMXFma4AAXgSP.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333948026880",
+          "url": "https://pbs.twimg.com/media/HXJMXFhboAApb9H.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333947985920",
+          "url": "https://pbs.twimg.com/media/HXJMXFhbAAAlA1Q.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333985677312",
+          "url": "https://pbs.twimg.com/media/HXJMXFqaIAAuQrW.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333901844480",
+          "url": "https://pbs.twimg.com/media/HXJMXFWa8AAVDFW.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2121842333927038976",
+          "url": "https://pbs.twimg.com/media/HXJMXFcbYAAb2im.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333973151744",
+          "url": "https://pbs.twimg.com/media/HXJMXFnbAAAjPmB.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333968953344",
+          "url": "https://pbs.twimg.com/media/HXJMXFma8AA45Eb.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333956378624",
+          "url": "https://pbs.twimg.com/media/HXJMXFjbEAAzMRn.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333939613696",
+          "url": "https://pbs.twimg.com/media/HXJMXFfbQAAvFW4.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333952139265",
+          "url": "https://pbs.twimg.com/media/HXJMXFiaYAEbpJZ.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333964713984",
+          "url": "https://pbs.twimg.com/media/HXJMXFlaQAAYLMT.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333989974016",
+          "url": "https://pbs.twimg.com/media/HXJMXFrbsAANgQt.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333989900288",
+          "url": "https://pbs.twimg.com/media/HXJMXFrakAAgAB3.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333939580928",
+          "url": "https://pbs.twimg.com/media/HXJMXFfawAAW3wE.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333977300992",
+          "url": "https://pbs.twimg.com/media/HXJMXFoaUAA2g1R.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333943771136",
+          "url": "https://pbs.twimg.com/media/HXJMXFgasAAcJ6Y.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333931245568",
+          "url": "https://pbs.twimg.com/media/HXJMXFdbkAA6Qz6.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333910237186",
+          "url": "https://pbs.twimg.com/media/HXJMXFYbAAI-j94.jpg?name=orig",
+          "width": 2412,
+          "height": 1892
+        },
+        {
+          "type": "photo",
+          "id": "2121842333918629888",
+          "url": "https://pbs.twimg.com/media/HXJMXFabEAA7DyT.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333968949248",
+          "url": "https://pbs.twimg.com/media/HXJMXFma4AAXgSP.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333948026880",
+          "url": "https://pbs.twimg.com/media/HXJMXFhboAApb9H.jpg?name=orig",
+          "width": 2412,
+          "height": 1516
+        },
+        {
+          "type": "photo",
+          "id": "2121842333947985920",
+          "url": "https://pbs.twimg.com/media/HXJMXFhbAAAlA1Q.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333985677312",
+          "url": "https://pbs.twimg.com/media/HXJMXFqaIAAuQrW.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        },
+        {
+          "type": "photo",
+          "id": "2121842333901844480",
+          "url": "https://pbs.twimg.com/media/HXJMXFWa8AAVDFW.jpg?name=orig",
+          "width": 2412,
+          "height": 1684
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2121842947830566976/HXJMXFcbYAAb2im/HXJMXFnbAAAjPmB/HXJMXFma8AA45Eb/HXJMXFjbEAAzMRn",
+          "webp": "https://mosaic.fxtwitter.com/webp/2121842947830566976/HXJMXFcbYAAb2im/HXJMXFnbAAAjPmB/HXJMXFma8AA45Eb/HXJMXFjbEAAzMRn"
+        }
+      }
+    },
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

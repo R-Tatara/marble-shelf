@@ -1,0 +1,881 @@
+{
+  "url": "https://x.com/ai_300/status/2113163447299092663",
+  "id": "2113163447299092663",
+  "text": "Claude Opus 5.5に「動くモーション辞典」を渡せるようになった。\n\n120種類の動くサンプルが収録されていて、それぞれに名前と、そのまま使えるプロンプトが付いている。\n\nhttps://github.com/showheyohtaki/motion-prompt\n\n好きな動きをクリックするだけで、Claude Codeが動画やWebサイトに組み込んでくれる。\n\n収録されているのは5つのカテゴリー。\n\n① モーショングラフィックス\n② カメラワーク・トランジション\n③ UIコンポーネント\n④ LP・Webサイトのエフェクト\n⑤ 写真の質感・ライティング\n\n使い方はたったの4ステップ。\n\nSTEP 1\n最後にあるインストール用の文章をClaude Codeに貼り付けて、スキルをインストール。\n\nSTEP 2\n「Motion Prompt Libraryを開いて」と指示する。\n\nSTEP 3\nギャラリーから気に入ったサンプルを選んで「Send to AI」をクリック。\n\nSTEP 4\nClaude Codeに戻って「この動画の冒頭をこんな感じに編集して」と伝えるだけ。\n\n選択したサンプルのモーション仕様と参考コードがAIに渡される仕組み。\n\nRemotion、CSS、Canvasにも対応している。\n\nスキルをインストールしなくても「Copy picks」を押して、選択した内容をそのままAIに貼り付ければ使える。\n\nインストールも簡単👇\n\n以下をClaude Codeに貼り付けるだけで、自動でセットアップしてくれる。\n\n「https://github.com/showheyohtaki/motion-prompt を読み込んで、この環境にmotion-promptスキルをインストールしてください。インストールが完了したら、使い方を3行で教えてください。」",
+  "raw_text": {
+    "text": "Claude Opus 5.5に「動くモーション辞典」を渡せるようになった。\n\n120種類の動くサンプルが収録されていて、それぞれに名前と、そのまま使えるプロンプトが付いている。\n\nhttps://t.co/lfoOWBte75\n\n好きな動きをクリックするだけで、Claude Codeが動画やWebサイトに組み込んでくれる。\n\n収録されているのは5つのカテゴリー。\n\n① モーショングラフィックス\n② カメラワーク・トランジション\n③ UIコンポーネント\n④ LP・Webサイトのエフェクト\n⑤ 写真の質感・ライティング\n\n使い方はたったの4ステップ。\n\nSTEP 1\n最後にあるインストール用の文章をClaude Codeに貼り付けて、スキルをインストール。\n\nSTEP 2\n「Motion Prompt Libraryを開いて」と指示する。\n\nSTEP 3\nギャラリーから気に入ったサンプルを選んで「Send to AI」をクリック。\n\nSTEP 4\nClaude Codeに戻って「この動画の冒頭をこんな感じに編集して」と伝えるだけ。\n\n選択したサンプルのモーション仕様と参考コードがAIに渡される仕組み。\n\nRemotion、CSS、Canvasにも対応している。\n\nスキルをインストールしなくても「Copy picks」を押して、選択した内容をそのままAIに貼り付ければ使える。\n\nインストールも簡単👇\n\n以下をClaude Codeに貼り付けるだけで、自動でセットアップしてくれる。\n\n「https://t.co/lfoOWBte75 を読み込んで、この環境にmotion-promptスキルをインストールしてください。インストールが完了したら、使い方を3行で教えてください。」",
+    "display_text_range": [
+      0,
+      747
+    ],
+    "facets": [
+      {
+        "type": "url",
+        "indices": [
+          91,
+          114
+        ],
+        "original": "https://t.co/lfoOWBte75",
+        "replacement": "https://github.com/showheyohtaki/motion-prompt",
+        "display": "github.com/showheyohtaki/…"
+      },
+      {
+        "type": "media",
+        "indices": [
+          164,
+          187
+        ],
+        "id": "2112926818697433088",
+        "display": "pic.x.com/4ekmFz6kFQ",
+        "original": "https://t.co/4ekmFz6kFQ",
+        "replacement": "https://x.com/ai_300/status/2113163447299092663/video/1"
+      },
+      {
+        "type": "url",
+        "indices": [
+          651,
+          674
+        ],
+        "original": "https://t.co/lfoOWBte75",
+        "replacement": "https://github.com/showheyohtaki/motion-prompt",
+        "display": "github.com/showheyohtaki/…"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "ai_300",
+    "url": "https://x.com/ai_300",
+    "id": "2011821666435993600",
+    "followers": 10569,
+    "following": 983,
+    "likes": 15082,
+    "media_count": 1015,
+    "name": "鈴木@アナログ営業会社を100日後にAIで売上を300％にする人",
+    "description": "【AI営業×売上拡大に挑戦中】元営業2億・コールセンター立ち上げ・ベンチャー役員｜AIを「社員」として部署化｜現場で使えるAI営業術を毎日発信｜TalkBaseがテレビ朝日『グッド！モーニング』で紹介！リリース1ヶ月記念キャンペーン開催中｜AIテレアポ月額9,800円〜・初期費用0円👇",
+    "raw_description": {
+      "text": "【AI営業×売上拡大に挑戦中】元営業2億・コールセンター立ち上げ・ベンチャー役員｜AIを「社員」として部署化｜現場で使えるAI営業術を毎日発信｜TalkBaseがテレビ朝日『グッド！モーニング』で紹介！リリース1ヶ月記念キャンペーン開催中｜AIテレアポ月額9,800円〜・初期費用0円👇",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2011821666435993600/1798472692",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2032098726454714368/0ls7RGH8_200x200.jpg",
+    "joined": "Thu Jan 15 15:24:22 +0000 2026",
+    "protected": false,
+    "website": {
+      "url": "https://talkbase.jp/lp",
+      "display_url": "talkbase.jp/lp"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 3,
+  "retweets": 9,
+  "likes": 129,
+  "bookmarks": 171,
+  "quotes": 1,
+  "created_at": "Thu Oct 22 07:00:01 +0000 2026",
+  "created_timestamp": 1792652401,
+  "possibly_sensitive": false,
+  "views": 13629,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2112926818697433088",
+        "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1658x942/b75eKZPY6GGue2VG.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112926818697433088/img/-cfGWY-8vnDTN9zc.jpg",
+        "duration": 141.805,
+        "width": 1658,
+        "height": 942,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/pl/wmKQcz6tOAPxHqOl.m3u8?tag=29",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/474x270/ProuZLbEOoiNkeI1.mp4?tag=29",
+            "bitrate": 256000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/632x360/Wk2igO-Pjwpc7FVM.mp4?tag=29",
+            "bitrate": 832000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1266x720/COpamLpOfthu2LlV.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1658x942/b75eKZPY6GGue2VG.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/pl/wmKQcz6tOAPxHqOl.m3u8?tag=29",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/474x270/ProuZLbEOoiNkeI1.mp4?tag=29",
+            "bitrate": 256000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/632x360/Wk2igO-Pjwpc7FVM.mp4?tag=29",
+            "bitrate": 832000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1266x720/COpamLpOfthu2LlV.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1658x942/b75eKZPY6GGue2VG.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2112926818697433088",
+        "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1658x942/b75eKZPY6GGue2VG.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112926818697433088/img/-cfGWY-8vnDTN9zc.jpg",
+        "duration": 141.805,
+        "width": 1658,
+        "height": 942,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/pl/wmKQcz6tOAPxHqOl.m3u8?tag=29",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/474x270/ProuZLbEOoiNkeI1.mp4?tag=29",
+            "bitrate": 256000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/632x360/Wk2igO-Pjwpc7FVM.mp4?tag=29",
+            "bitrate": 832000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1266x720/COpamLpOfthu2LlV.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1658x942/b75eKZPY6GGue2VG.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/pl/wmKQcz6tOAPxHqOl.m3u8?tag=29",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/474x270/ProuZLbEOoiNkeI1.mp4?tag=29",
+            "bitrate": 256000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/632x360/Wk2igO-Pjwpc7FVM.mp4?tag=29",
+            "bitrate": 832000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1266x720/COpamLpOfthu2LlV.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1658x942/b75eKZPY6GGue2VG.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/ai_300/status/2107605832091541832",
+    "id": "2107605832091541832",
+    "text": "https://x.com/i/article/2107514797365596160",
+    "raw_text": {
+      "text": "https://t.co/0EaRlDkx6m",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/0EaRlDkx6m",
+          "replacement": "https://x.com/i/article/2107514797365596160",
+          "display": "x.com/i/article/2107…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "ai_300",
+      "url": "https://x.com/ai_300",
+      "id": "2011821666435993600",
+      "followers": 10569,
+      "following": 983,
+      "likes": 15082,
+      "media_count": 1015,
+      "name": "鈴木@アナログ営業会社を100日後にAIで売上を300％にする人",
+      "description": "【AI営業×売上拡大に挑戦中】元営業2億・コールセンター立ち上げ・ベンチャー役員｜AIを「社員」として部署化｜現場で使えるAI営業術を毎日発信｜TalkBaseがテレビ朝日『グッド！モーニング』で紹介！リリース1ヶ月記念キャンペーン開催中｜AIテレアポ月額9,800円〜・初期費用0円👇",
+      "raw_description": {
+        "text": "【AI営業×売上拡大に挑戦中】元営業2億・コールセンター立ち上げ・ベンチャー役員｜AIを「社員」として部署化｜現場で使えるAI営業術を毎日発信｜TalkBaseがテレビ朝日『グッド！モーニング』で紹介！リリース1ヶ月記念キャンペーン開催中｜AIテレアポ月額9,800円〜・初期費用0円👇",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2011821666435993600/1798472692",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2032098726454714368/0ls7RGH8_200x200.jpg",
+      "joined": "Thu Jan 15 15:24:22 +0000 2026",
+      "protected": false,
+      "website": {
+        "url": "https://talkbase.jp/lp",
+        "display_url": "talkbase.jp/lp"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 4,
+    "likes": 44,
+    "bookmarks": 105,
+    "quotes": 1,
+    "created_at": "Tue Oct 06 22:56:02 +0000 2026",
+    "created_timestamp": 1791327362,
+    "possibly_sensitive": false,
+    "views": 666856,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-10-06T22:56:02.000Z",
+      "modified_at": "2026-10-09T10:39:45.000Z",
+      "id": "2107514797365596160",
+      "title": "AIに相談するだけでなく、AIと仕事を進める時代へ。",
+      "preview_text": "「案件を取りにいくAI組織」を作る無料ウェビナー\n10月23日（金）開催｜第1部 16:00〜／第2部 21:00〜\nGoogle Meetでオンライン開催・参加無料\n新・営業AIエージェントのローンチ発表も！",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHULsjGjbAAAKAAIb620lg1oQAAAA",
+        "media_id": "2108507663361572864",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 23.53,
+                "rgb": {
+                  "blue": 249,
+                  "green": 225,
+                  "red": 202
+                }
+              },
+              {
+                "percentage": 13.13,
+                "rgb": {
+                  "blue": 252,
+                  "green": 191,
+                  "red": 104
+                }
+              },
+              {
+                "percentage": 7.64,
+                "rgb": {
+                  "blue": 126,
+                  "green": 51,
+                  "red": 12
+                }
+              },
+              {
+                "percentage": 4.27,
+                "rgb": {
+                  "blue": 202,
+                  "green": 232,
+                  "red": 228
+                }
+              },
+              {
+                "percentage": 3.94,
+                "rgb": {
+                  "blue": 70,
+                  "green": 172,
+                  "red": 29
+                }
+              }
+            ]
+          },
+          "original_img_height": 793,
+          "original_img_url": "https://pbs.twimg.com/media/HULsjGjbAAAKMUw.jpg",
+          "original_img_width": 1983
+        },
+        "media_key": "3_2108507663361572864"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "37k29",
+            "text": "「案件を取りにいくAI組織」を作る無料ウェビナー",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 33,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 24,
+                "offset": 34,
+                "style": "Bold"
+              },
+              {
+                "length": 21,
+                "offset": 59,
+                "style": "Bold"
+              }
+            ],
+            "key": "5qpe2",
+            "text": "10月23日（金）開催｜第1部 16:00〜／第2部 21:00〜\nGoogle Meetでオンライン開催・参加無料\n新・営業AIエージェントのローンチ発表も！",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cdphk",
+            "text": "参加のお申し込みは、申込リンクから。",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 0,
+                  "text": "https://s.lmes.jp/landing-qr/2011780028-ePwhUAFI?uLand=VtQdQU",
+                  "toIndex": 61
+                }
+              ]
+            },
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 61,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "68ute",
+            "text": "https://s.lmes.jp/landing-qr/2011780028-ePwhUAFI?uLand=VtQdQU",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "acuaa",
+            "text": "「AIで文章は作れる。でも、その先の仕事を動かすのは結局自分」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bjn3m",
+            "text": "そんな感覚はありませんか？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9i0k",
+            "text": "営業メールを考える。顧客について調べる。資料や画像を作る。\n一つひとつは便利になっても、指示を出し、情報を渡し、次の作業につなぐ役割は、まだ人が担っています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 18,
+                "style": "Bold"
+              }
+            ],
+            "key": "bs0kk",
+            "text": "では、AIを一人の相談相手ではなく、役割を持ったチームとして使えたらどうでしょう。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8262u",
+            "text": "今回のウェビナーのテーマは、「案件を取りにいくAI組織を作る」。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ml02",
+            "text": "答えをもらって終わるのではなく、AI社員が相談し、分担し、仕事を前に進める。そんな働き方の可能性を、実演を交えながら紹介します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a0kc0",
+            "text": "もし、あなたの会社にAIのチームがいたら。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4ddge",
+            "text": "「このサービスを、必要としている企業に届けたい」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9q807",
+            "text": "その目的を伝えると、マーケ担当が顧客の困りごとを調べ、営業担当がアプローチを考え、制作担当が必要な素材を用意する。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "af4nq",
+            "text": "それぞれの意見をCEO役がまとめ、次の行動へつなげていく。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3j836",
+            "text": "あなたは、そのやり取りを見ながら、",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5m7jt",
+            "text": "「今回はこの業界に絞ろう」\n「その伝え方より、こちらの強みを出したい」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "39ps",
+            "text": "と、方向を示す。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 24,
+                "style": "Bold"
+              }
+            ],
+            "key": "bgonn",
+            "text": "目指すのは、すべての作業を自分で抱える状態から、チームに目的を伝え、判断し、仕事を進める状態への変化です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "27cjn",
+            "text": "AIにすべてを丸投げするのではなく、人が判断することと、AIに任せられることを分ける。その組み合わせで、仕事の進め方に新しい選択肢が生まれます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cqths",
+            "text": "会議で終わらない。次の行動につながるAI組織。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fviio",
+            "text": "AI同士が話しているだけでは、仕事は進みません。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3uiqo",
+            "text": "大切なのは、「誰に届けるか」「何を伝えるか」「今回、何をするか」を整理し、具体的な仕事につなげること。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ffan",
+            "text": "調査、営業の準備、制作、そして必要な確認や承認を経た実行へ。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7st0i",
+            "text": "さらに、結果を振り返り、次の施策に生かしていく。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eljpj",
+            "text": "営業の準備に追われて商談に集中できない。制作まで手が回らず、試したい施策が止まっている。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3u6dl",
+            "text": "そんな場面にAIのチームが加わったら、自分の時間をどこに使えるようになるでしょうか。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ftnb",
+            "text": "Discordが、AI社員と働く場所に。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4pln2",
+            "text": "今回紹介するのは、Discordを使ったAI組織です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6pvn4",
+            "text": "共通の場所で目的を共有し、AI社員のやり取りを見ながら、人も会話に参加する。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "iam8",
+            "text": "相談する。情報を渡す。方針を修正する。実行内容を確認する。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1h5bc",
+            "text": "普段チームに声をかけるように、AIと仕事を進める形を目指します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e5qlh",
+            "text": "ウェビナーでは、このAI組織を作る流れを順番に説明し、実演デモや業務自動化の事例を紹介します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1raqv",
+            "text": "「AI組織って何？」という方にも、自分の仕事に置き換えてイメージしていただける内容です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "32itr",
+            "text": "新・営業AIエージェントのローンチ発表も。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 10,
+                "style": "Bold"
+              }
+            ],
+            "key": "963ur",
+            "text": "最後の約30分では、新しくローンチする営業AIエージェントのシステムをご紹介します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e8rvg",
+            "text": "営業の現場にAIが加わると、どんな可能性が広がるのか。人とAIが役割を分けることで、どんな働き方を目指せるのか。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "qb8o",
+            "text": "詳しい内容は、当日の発表でお伝えします。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a3mo0",
+            "text": "AIの進化をニュースとして眺めるだけでなく、「自分の事業なら、どう使えるだろう？」と考えるきっかけにしてください。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6uln",
+            "text": "参加者全員に「AI社員5体セット」をプレゼント。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 37,
+                "style": "Bold"
+              }
+            ],
+            "key": "cjeti",
+            "text": "セミナーを聞いて終わりではなく、自分の環境で試すためのスタート地点として、導入マニュアル付きのAI社員5体セットをお渡しします。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "69ied",
+            "text": "「うちなら、最初に何を任せよう？」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4ke53",
+            "text": "そんな視点で参加していただけたらと思います。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4iajk",
+            "text": "※利用には初期設定や各サービスへの接続が必要です。営業成果を保証するものではありません。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "amu3p",
+            "text": "AIは使っているけれど、相談や文章作成から先に進めていない方。\n少人数で営業や制作を抱え、やりたいことに手が回らない方。\nAIエージェントを、自分の仕事でどう使えるのか知りたい方。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "df5tm",
+            "text": "ぜひ、ご参加ください。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "10qjs",
+            "text": "話すだけじゃない。外に動くAIへ。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "of7j",
+            "text": "あなたの仕事に「AIのチーム」が加わる未来を、当日、一緒に見てみませんか。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 23,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 18,
+                "offset": 24,
+                "style": "Bold"
+              }
+            ],
+            "key": "f2iuh",
+            "text": "10月23日（金）｜16:00〜／21:00〜\nGoogle Meet開催・参加無料",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fpviu",
+            "text": "参加のお申し込みは、申込リンクから。",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 0,
+                  "text": "https://s.lmes.jp/landing-qr/2011780028-ePwhUAFI?uLand=VtQdQU",
+                  "toIndex": 61
+                }
+              ]
+            },
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 61,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4dt6",
+            "text": "https://s.lmes.jp/landing-qr/2011780028-ePwhUAFI?uLand=VtQdQU",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "url": "https://s.lmes.jp/landing-qr/2011780028-ePwhUAFI?uLand=VtQdQU"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "url": "https://s.lmes.jp/landing-qr/2011780028-ePwhUAFI?uLand=VtQdQU"
+              },
+              "mutability": "Mutable",
+              "type": "LINK"
+            }
+          }
+        ]
+      },
+      "media_entities": []
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

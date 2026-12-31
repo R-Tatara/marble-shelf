@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>marble-shelf</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="brand-stone" aria-hidden="true"></span>marble-shelf</a>
+  <label class="search"><span class="sr">キーワードで補助的に絞り込む</span>
+    <input id="q" type="search" placeholder="名前や指示文の言葉で絞る" autocomplete="off"></label>
+  <button id="motion" class="quiet" type="button" aria-pressed="false">動きを止める</button>
+</header>
+<main id="app"></main>
+<dialog id="viewer" aria-label="元のサンプル"></dialog>
+<div id="live" class="sr" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

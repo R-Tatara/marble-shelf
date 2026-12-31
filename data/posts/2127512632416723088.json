@@ -1,0 +1,100 @@
+{
+  "url": "https://x.com/okapi_fukugyo/status/2127512632416723088",
+  "id": "2127512632416723088",
+  "text": "やばい、図解が垢抜けた❗️❗️\n\nMuseに図解のスキルを入れたら、作る図解の仕上がりが別物になりました！\n\nそれが「diagram-design」。GitHubでスター7.5万超えの無料スキル（MITライセンス）です。\nコマンドもAPIキーもいりません。プロのデザイナーが感覚でやっていた仕上げが、ぜんぶ数値で決まっています。\n\n以前のMuse製の図解は、こんな感じでした。\nグラデーション5色 → 影がベタッと重い → 矢印が斜めに横切る → どう見てもAIが作った感じ。\n\n今は、作った直後からこの仕上がりです。\n画像は実際に同じフローチャートを作り直したものです。変わった場所は下にまとめました。\n\nどこまで細かいかというと\n\n1️⃣ 色は地の色1色＋アクセント1色だけ。虹色は禁止\n2️⃣ 影はなし。線は1pxの細線で区切るだけ\n3️⃣ 矢印は直交のみ。斜めは禁止で、太さは1.2px\n4️⃣ 角丸は四角6px、開始・終了だけ20px。形で種類が分かる\n5️⃣ アクセント色は1〜2か所だけ。本線（YESの道）と焦点の箱にだけ使う\n6️⃣ 図解は52種類。フローチャート、タイムライン、組織図、ガントチャートまで\n\n大事なのは1️⃣で、色が多ければいいわけじゃありません。\n色を増やすほど、どこを見ればいいか分からなくなる。このスキルは逆に、色を絞ることで大事な場所を目立たせます。\n色味自体は変えられます。この作例も公式のカスタマイズで、クリーム色の地にマゼンタを合わせた版です。ダーク版もあります。\n\n導入は、この1文をMuseに送るだけ。1分で終わります👇\n\n「このリポジトリの diagram-design（skills/diagram-design）を入れて：https://github.com/cathrynlavery/diagram-design\n今後図解を作るときは、この数値ルールで仕上げて」\n\nMuseで図解を作る人なら、入れて損はありません。\nまずは保存して、次に作るときに試してみてください！",
+  "raw_text": {
+    "text": "やばい、図解が垢抜けた❗️❗️\n\nMuseに図解のスキルを入れたら、作る図解の仕上がりが別物になりました！\n\nそれが「diagram-design」。GitHubでスター7.5万超えの無料スキル（MITライセンス）です。\nコマンドもAPIキーもいりません。プロのデザイナーが感覚でやっていた仕上げが、ぜんぶ数値で決まっています。\n\n以前のMuse製の図解は、こんな感じでした。\nグラデーション5色 → 影がベタッと重い → 矢印が斜めに横切る → どう見てもAIが作った感じ。\n\n今は、作った直後からこの仕上がりです。\n画像は実際に同じフローチャートを作り直したものです。変わった場所は下にまとめました。\n\nどこまで細かいかというと\n\n1️⃣ 色は地の色1色＋アクセント1色だけ。虹色は禁止\n2️⃣ 影はなし。線は1pxの細線で区切るだけ\n3️⃣ 矢印は直交のみ。斜めは禁止で、太さは1.2px\n4️⃣ 角丸は四角6px、開始・終了だけ20px。形で種類が分かる\n5️⃣ アクセント色は1〜2か所だけ。本線（YESの道）と焦点の箱にだけ使う\n6️⃣ 図解は52種類。フローチャート、タイムライン、組織図、ガントチャートまで\n\n大事なのは1️⃣で、色が多ければいいわけじゃありません。\n色を増やすほど、どこを見ればいいか分からなくなる。このスキルは逆に、色を絞ることで大事な場所を目立たせます。\n色味自体は変えられます。この作例も公式のカスタマイズで、クリーム色の地にマゼンタを合わせた版です。ダーク版もあります。\n\n導入は、この1文をMuseに送るだけ。1分で終わります👇\n\n「このリポジトリの diagram-design（skills/diagram-design）を入れて：https://t.co/FVQNPtcVXW\n今後図解を作るときは、この数値ルールで仕上げて」\n\nMuseで図解を作る人なら、入れて損はありません。\nまずは保存して、次に作るときに試してみてください！",
+    "display_text_range": [
+      0,
+      842
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          111,
+          134
+        ],
+        "id": "2127464630222213120",
+        "display": "pic.x.com/LPI2dzV4uA",
+        "original": "https://t.co/LPI2dzV4uA",
+        "replacement": "https://x.com/okapi_fukugyo/status/2127512632416723088/photo/1"
+      },
+      {
+        "type": "url",
+        "indices": [
+          740,
+          763
+        ],
+        "original": "https://t.co/FVQNPtcVXW",
+        "replacement": "https://github.com/cathrynlavery/diagram-design",
+        "display": "github.com/cathrynlavery/…"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "okapi_fukugyo",
+    "url": "https://x.com/okapi_fukugyo",
+    "id": "1994397706962538496",
+    "followers": 8292,
+    "following": 1166,
+    "likes": 18012,
+    "media_count": 521,
+    "name": "おかぴ🦒⚡️｜AIニュース解説",
+    "description": "生成AIの最新ニュースと業界トレンドを発信｜OpenAI・Google・Anthropicの動向をウォッチ｜新モデル・新機能・注目AIツールをわかりやすく解説｜AIで仕事と副業はどう変わる？を40代会社員の視点で深掘り｜AI時代に乗り遅れたくない人へ🦒",
+    "raw_description": {
+      "text": "生成AIの最新ニュースと業界トレンドを発信｜OpenAI・Google・Anthropicの動向をウォッチ｜新モデル・新機能・注目AIツールをわかりやすく解説｜AIで仕事と副業はどう変わる？を40代会社員の視点で深掘り｜AI時代に乗り遅れたくない人へ🦒",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1994397706962538496/1764428528",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1994400174953889792/OWCgxv1r_200x200.jpg",
+    "joined": "Fri Nov 28 13:27:44 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 7,
+  "retweets": 6,
+  "likes": 103,
+  "bookmarks": 154,
+  "quotes": 2,
+  "created_at": "Mon Nov 30 21:18:33 +0000 2026",
+  "created_timestamp": 1796073513,
+  "possibly_sensitive": false,
+  "views": 13038,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "type": "photo",
+        "id": "2127464630222213120",
+        "url": "https://pbs.twimg.com/media/HYZFzzSaUAAkRDn.jpg?name=orig",
+        "width": 1200,
+        "height": 670
+      }
+    ],
+    "photos": [
+      {
+        "type": "photo",
+        "id": "2127464630222213120",
+        "url": "https://pbs.twimg.com/media/HYZFzzSaUAAkRDn.jpg?name=orig",
+        "width": 1200,
+        "height": 670
+      }
+    ]
+  },
+  "twitter_card": "summary_large_image",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}
