@@ -45,6 +45,10 @@ const items = skills.map((s) => {
       errors.push(`${s.name}: 本文に存在しない引用「${p.text}」`);
     else if (!['本文', '画像'].includes(p.from)) errors.push(`${s.name}: from は 本文 か 画像`);
   }
+  // install = Skillの導入が必要なもの。タグ「AIスキル」と必ず一致させ、文言は本文と照合する
+  if (!!s.install !== s.tags.includes('AIスキル')) errors.push(`${s.name}: install とタグ「AIスキル」が食い違っている`);
+  if (s.install) for (const q of [s.install.repo, s.install.then, s.install.without])
+    if (q && !squash(posts[s.install.post]?.text ?? '').includes(squash(q))) errors.push(`${s.name}: 本文に存在しない導入情報「${q}」`);
   return { ...s, type: 'skill', examples: s.examples.map((e) => example(e, s.name)).filter(Boolean) };
 });
 

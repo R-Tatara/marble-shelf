@@ -6,6 +6,11 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>marble-shelf</title>
+<script>
+  // 描画前に配色を決める（保存した選択 → OSの設定）
+  let theme; try { theme = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +18,11 @@
   <a class="brand" href="#/"><span class="brand-stone" aria-hidden="true"></span>marble-shelf</a>
   <label class="search"><span class="sr">キーワードで補助的に絞り込む</span>
     <input id="q" type="search" placeholder="名前や指示文の言葉で絞る" autocomplete="off"></label>
-  <button id="motion" class="quiet" type="button" aria-pressed="false">動きを止める</button>
+  <button id="theme" class="quiet" type="button">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/>
+      <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g>
+    </svg><span></span></button>
 </header>
 <main id="app"></main>
 <dialog id="viewer" aria-label="元のサンプル"></dialog>

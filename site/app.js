@@ -90,6 +90,11 @@ const renderList = () => {
 };
 
 /* ---- 詳細 ---- */
+const need = ({ install: k, prompts }) => k ? `<div class="need"><h3>${k.without ? 'Skillを導入して使うのが基本です' : 'Skillの導入が必要です'}</h3>
+    <p>下の文は導入用です。AIに送ると、次のSkillが入ります。<br><a href="${esc(k.repo)}" target="_blank" rel="noopener noreferrer">${esc(k.repo.replace('https://github.com/', ''))} ↗</a></p>
+    ${k.then ? `<p>導入した後の頼み方：「${esc(k.then)}」</p>` : ''}
+    ${k.without ? `<p>導入しない場合：${esc(k.without)}</p>` : ''}</div>`
+  : prompts.length ? '<p class="plain">Skillの導入は不要です。コピーしてそのままAIに渡せます。</p>' : '';
 const renderSkill = (i) => {
   const from = [...new Set([...i.examples.map((e) => e.post), ...i.prompts.map((p) => p.post)])];
   const kin = items.filter((x) => x !== i && x.examples.some((e) => from.includes(e.post)));
@@ -98,7 +103,7 @@ const renderSkill = (i) => {
     <h1>${esc(i.name)}</h1>
     <div class="tags">${i.tags.map((t) => `<a class="tag" href="${esc(listHash({ tags: [t], q: '' }))}">${esc(t)}</a>`).join('')}</div>
     <div class="split">
-      <section class="prompts"><h2>プロンプト</h2>${i.prompts.length ? `<ul class="slab">${i.prompts.map((p, n) => `<li>
+      <section class="prompts"><h2>${i.install ? '導入用プロンプト' : 'プロンプト'}</h2>${need(i)}${i.prompts.length ? `<ul class="slab">${i.prompts.map((p, n) => `<li>
         <blockquote>${esc(p.text)}</blockquote>
         <div class="foot">${source(p.post)}<span class="none">${p.from === '本文' ? '本文より' : '画像より'}</span>${copyBtn(i.id, n)}</div></li>`).join('')}</ul>`
       : `<p class="unread">未抽出です。元投稿に根拠のある指示文を確認できるまで、空けたままにしています。</p>`}</section>
@@ -128,7 +133,7 @@ viewer.addEventListener('click', (ev) => { if (ev.target === viewer || ev.target
 
 /* ---- 再生: 見えているものだけ読み込んで動かす ---- */
 const narrow = matchMedia('(max-width: 860px)');
-let still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches; // OSで動きを減らす設定なら静止画のまま
 const visible = new Set();
 const play = (v) => {
   if (!v.src) { v.src = v.dataset.src; v.addEventListener('playing', () => v.classList.add('on'), { once: true }); }
@@ -144,14 +149,21 @@ const watch = () => {
   io.disconnect(); visible.clear();
   app.querySelectorAll('.shot video').forEach((v) => io.observe(v));
 };
-const motionBtn = $('#motion');
-const syncMotion = () => {
-  motionBtn.textContent = still ? '動きを再生' : '動きを止める';
-  motionBtn.setAttribute('aria-pressed', still);
-  visible.forEach((v) => (still ? v.pause() : play(v)));
-};
-motionBtn.addEventListener('click', () => { still = !still; syncMotion(); });
 document.addEventListener('visibilitychange', () => visible.forEach((v) => (document.hidden || still ? v.pause() : play(v))));
+
+/* ---- 配色 ---- */
+const themeBtn = $('#theme'), html = document.documentElement;
+const setTheme = (t) => {
+  html.dataset.theme = t;
+  const next = t === 'dark' ? 'ライト' : 'ダーク';
+  $('span', themeBtn).textContent = next;
+  themeBtn.setAttribute('aria-label', `${next}モードに切り替える`);
+};
+themeBtn.addEventListener('click', () => {
+  setTheme(html.dataset.theme === 'dark' ? 'light' : 'dark');
+  try { localStorage.setItem('theme', html.dataset.theme); } catch {}
+});
+setTheme(html.dataset.theme);
 
 /* ---- 操作 ---- */
 const pick = (btn) => {
@@ -224,5 +236,4 @@ addEventListener('scroll', () => { if (shown === 'list') lastY = scrollY; }, { p
 addEventListener('hashchange', route);
 narrow.addEventListener('change', () => { const f = $('.filters'); if (f) f.open = !narrow.matches; });
 history.scrollRestoration = 'manual';
-syncMotion();
 route();

@@ -27,6 +27,7 @@
   {
     "id": "diagram-design", "name": "diagram-design",
     "tags": ["図解・表", "資料・スライド", "配色", "AIスキル"],
+    "install": { "post": "2127512632416723088", "repo": "https://github.com/cathrynlavery/diagram-design" },
     "prompts": [{ "text": "このリポジトリの diagram-design（skills/diagram-design）を入れて：https://github.com/cathrynlavery/diagram-design\n今後図解を作るときは、この数値ルールで仕上げて", "post": "2127512632416723088", "from": "本文" }],
     "examples": [{ "post": "2127512632416723088" }]
   },
@@ -42,6 +43,11 @@
   {
     "id": "motion-prompt", "name": "motion-prompt",
     "tags": ["動画制作", "LP・サイト", "モーション", "カメラワーク", "AIスキル", "見本集・ライブラリ", "コード付き"],
+    "install": {
+      "post": "2113163447299092663", "repo": "https://github.com/showheyohtaki/motion-prompt",
+      "then": "Motion Prompt Libraryを開いて",
+      "without": "「Copy picks」を押して、選択した内容をそのままAIに貼り付ければ使える"
+    },
     "prompts": [{ "text": "https://github.com/showheyohtaki/motion-prompt を読み込んで、この環境にmotion-promptスキルをインストールしてください。インストールが完了したら、使い方を3行で教えてください。", "post": "2113163447299092663", "from": "本文" }],
     "examples": [{ "post": "2113163447299092663" }]
   },
