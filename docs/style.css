@@ -41,20 +41,25 @@ ul, ol { list-style: none; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* 上端: マーブルの帯には何も重ねない。下の1行だけがスクロールについてくる */
-body::before { content: ""; display: block; height: 48px; background: var(--marble) 40% 34% / max(1600px, 100%); }
-.top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 4px; height: 60px; padding: 0 28px; background: var(--bg); }
-.brand { flex: none; padding: 10px 0; }
+/* 上端: すべてマーブルの上に乗せる。模様の紺をロゴの下まで広げ、白文字が常に読めるようにする */
+.top {
+  --veil: 170px;
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 8px; height: 68px; padding: 0 28px;
+  background: linear-gradient(90deg, #1b1f5e var(--veil), rgb(27 31 94 / 0) calc(var(--veil) + 150px)), var(--marble) 82% 34% / max(2400px, 166%);
+}
+.brand { flex: none; padding: 10px 0; color: #fff; }
 .brand svg { display: block; height: 16px; }
+.brand:focus-visible { outline-color: #fff; }
 .search { display: flex; align-items: center; width: 200px; height: 40px; margin-left: auto; border-radius: 20px; background: var(--card); cursor: text; transition: width .22s ease; }
-.search:hover { background: var(--hole); }
 .search:focus-within, .search:has(input:not(:placeholder-shown)) { width: 360px; }
-.search:focus-within { outline: 2px solid var(--blue); }
+.search:focus-within { outline: 2px solid var(--blue); outline-offset: -2px; }
 .search svg { flex: none; margin: 0 8px 0 12px; color: var(--sub); }
 .search input { flex: 1; min-width: 0; height: 100%; padding: 0 14px 0 0; border: 0; outline: 0; background: none; }
 .search input::placeholder { color: var(--sub); }
-#theme, .round { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: none; }
+#theme, .round { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: var(--card); }
 #theme:hover, .round:hover { background: var(--hole); }
+#theme:focus-visible { outline-offset: -3px; }
+.search, #theme { box-shadow: 0 1px 8px rgb(27 31 94 / .28); }
 [data-theme="dark"] .moon, [data-theme="light"] .sun { display: none; }
 
 /* 共通の部品 */
@@ -83,7 +88,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 
 /* 一覧 */
 .browse { display: grid; grid-template-columns: 256px minmax(0, 1fr); max-width: 1680px; margin: 0 auto; }
-.filters { position: sticky; top: 60px; align-self: start; max-height: calc(100vh - 60px); overflow: auto; padding: 14px 8px 40px 18px; }
+.filters { position: sticky; top: 68px; align-self: start; max-height: calc(100vh - 68px); overflow: auto; padding: 22px 8px 40px 18px; }
 .filters summary, .done-btn { display: none; }
 .axis { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
 .axis legend { padding: 0 0 4px 10px; font-size: 12.5px; font-weight: 600; color: var(--sub); }
@@ -94,7 +99,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 .axes .tag:disabled { opacity: .42; cursor: default; }
 .tag small { font-size: 12.5px; opacity: .72; font-variant-numeric: tabular-nums; }
 
-.results { padding: 14px 28px 80px 20px; }
+.results { padding: 22px 28px 80px 20px; }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-height: 34px; margin-bottom: 14px; }
 .bar h1 { margin-right: 8px; font-size: 24px; line-height: 1.2; font-weight: 800; font-variant-numeric: tabular-nums; }
 .bar h1 small { margin-left: 2px; font-size: 14px; font-weight: 500; color: var(--sub); }
@@ -124,7 +129,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 .card .foot a, .card .foot button { pointer-events: auto; }
 
 /* 詳細 */
-.page { max-width: 1360px; margin: 0 auto; padding: 8px 28px 90px; }
+.page { max-width: 1360px; margin: 0 auto; padding: 16px 28px 90px; }
 .page > header { display: flex; align-items: center; gap: 8px; margin: 0 0 10px -10px; }
 .back { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; }
 .back:hover { background: var(--hole); }
@@ -140,7 +145,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 .gallery summary { padding: 4px 0; font-size: 13.5px; line-height: 1.6; color: var(--say); cursor: pointer; }
 .gallery details p { padding: 4px 0 4px 14px; border-left: 2px solid var(--line); font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
 
-.prompts { position: sticky; top: 72px; }
+.prompts { position: sticky; top: 88px; }
 .slab { padding: 10px; border-radius: 21px; background: var(--marble) 30% 70% / 980px; }
 .slab > * { background: var(--card); }
 .slab > :first-child { border-radius: 12px 12px 0 0; }
@@ -177,17 +182,16 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 #viewer .foot { padding: 6px 8px 6px 18px; }
 
 @media (max-width: 860px) {
-  body::before { height: 36px; }
-  .top { height: 56px; padding: 0 8px 0 16px; }
+  .top { --veil: 150px; height: 60px; padding: 0 10px 0 16px; background-position: 0 0, 37% 34%; }
   /* 検索は空のとき虫眼鏡だけ。触ると横に開き、開いている間はロゴを畳む */
-  .search { width: 44px; height: 44px; border-radius: 22px; background: none; overflow: hidden; }
-  .search:focus-within, .search:has(input:not(:placeholder-shown)) { flex: 1; background: var(--card); }
+  .search { width: 44px; height: 44px; border-radius: 22px; overflow: hidden; }
+  .search:focus-within, .search:has(input:not(:placeholder-shown)) { flex: 1; }
   .brand:has(+ .search:focus-within), .brand:has(+ .search input:not(:placeholder-shown)) { display: none; }
   .search input { font-size: 16px; }
   #theme, .round, .copy { width: 44px; height: 44px; }
 
   .browse { display: block; position: relative; }
-  .results { padding: 4px 16px 60px; }
+  .results { padding: 14px 16px 60px; }
   .bar { flex-wrap: nowrap; min-height: 44px; margin-right: 56px; overflow-x: auto; scrollbar-width: none; }
   .bar > * { flex: none; }
   .tag { min-height: 38px; }
@@ -195,7 +199,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 
   /* 絞り込みは件数の横のアイコンから下のシートを開く。結果は上に見えたまま変わる */
   .filters { position: static; max-height: none; padding: 0; overflow: visible; }
-  .filters summary { position: absolute; z-index: 3; top: 4px; right: 16px; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; }
+  .filters summary { position: absolute; z-index: 3; top: 14px; right: 16px; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; }
   .filters summary::-webkit-details-marker { display: none; }
   .filters summary b { position: absolute; top: -7px; right: -7px; display: grid; place-items: center; min-width: 21px; height: 21px; border-radius: 11px; background: var(--blue); color: var(--card); font-size: 12px; }
   .sheet { position: fixed; z-index: 20; inset: auto 0 0; display: flex; flex-direction: column; max-height: 56vh; border-radius: 20px 20px 0 0; background: var(--card); box-shadow: 0 -12px 40px rgb(21 23 43 / .28); }
@@ -205,7 +209,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
   .axes .tag { width: auto; min-height: 40px; padding: 3px 13px; background: var(--bg); }
   .done-btn { display: block; flex: none; min-height: 48px; margin: 10px 16px calc(14px + env(safe-area-inset-bottom)); border: 0; border-radius: 13px; background: var(--ink); color: var(--on-ink); font-weight: 700; }
 
-  .page { padding: 0 16px 60px; }
+  .page { padding: 10px 16px 60px; }
   .split, .split.one { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 18px; }
   .prompts { position: static; }
   /* 例が複数なら横に送り、プロンプトを画面の外へ押し出さない */
