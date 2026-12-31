@@ -14,3 +14,11 @@ export const parseUrl = (url) => {
   return { user: m[1], id: m[2] };
 };
 export const bookmarks = () => readJson('data/bookmarks.json').map((b) => ({ ...b, ...parseUrl(b.url) }));
+
+// 投稿と、その見本の持ち主。curation の quote: true なら引用元も（引用元の作者のものとして）含める。
+// 本文にメディアがない記事投稿は、記事の表紙を見本にする。
+export const sources = (post, quote) => {
+  const cover = post.article?.cover_media?.media_info;
+  const own = post.media?.all ?? (cover ? [{ type: 'photo', url: cover.original_img_url, width: cover.original_img_width, height: cover.original_img_height }] : []);
+  return [{ post, media: own }, ...(quote && post.quote ? [{ post: post.quote, media: post.quote.media?.all ?? [] }] : [])];
+};

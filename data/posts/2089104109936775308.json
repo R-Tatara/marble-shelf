@@ -1,0 +1,1667 @@
+{
+  "url": "https://x.com/hanakoxbt/status/2089104109936775308",
+  "id": "2089104109936775308",
+  "text": "ANTHROPIC LEAKED A 5-AGENT SETUP THAT TURNS ONE ERROR MESSAGE INTO A FIXED BUG IN 4 MINUTES\n\nsomething breaks at night and nobody opens a dashboard.\n\nwhat comes back is the exact commit that did it, the timeline that proves it, and a patch that already passed.\n\nalert → triage → 3 investigators → correlate → cause → verify → you → back into triage\n\ntriage splits the alert by suspect surface, not by service.\n\nskip it and three agents read the same dashboard and miss the deploy that caused it.\n\n3 investigators run in parallel with separate contexts, one lens each.\n\nlogs, deploys, metrics, and none of them sees what the others found.\n\ncorrelate is code, not an agent - line up three timelines, drop what does not overlap, zero tokens.\n\nthe cause agent has to name one commit, not a list, and attach the line that proves it.\n\na ranked list of suspects is a dashboard, not an answer.\n\nverify tries to reproduce the failure on that commit, and anything that does not comes straight back.\n\nthat hypothesis only, never the whole run.\n\nthe back edge into triage is the whole trick.\n\na confirmed cause becomes a rule, so the next break starts where this one ended.\n\none human step in all of it: approve the fix.\n\n4 minutes instead of 41, and the on-call never woke up.\n\nsave this and read the full graph engineering course below ↓",
+  "raw_text": {
+    "text": "ANTHROPIC LEAKED A 5-AGENT SETUP THAT TURNS ONE ERROR MESSAGE INTO A FIXED BUG IN 4 MINUTES\n\nsomething breaks at night and nobody opens a dashboard.\n\nwhat comes back is the exact commit that did it, the timeline that proves it, and a patch that already passed.\n\nalert → triage → 3 investigators → correlate → cause → verify → you → back into triage\n\ntriage splits the alert by suspect surface, not by service.\n\nskip it and three agents read the same dashboard and miss the deploy that caused it.\n\n3 investigators run in parallel with separate contexts, one lens each.\n\nlogs, deploys, metrics, and none of them sees what the others found.\n\ncorrelate is code, not an agent - line up three timelines, drop what does not overlap, zero tokens.\n\nthe cause agent has to name one commit, not a list, and attach the line that proves it.\n\na ranked list of suspects is a dashboard, not an answer.\n\nverify tries to reproduce the failure on that commit, and anything that does not comes straight back.\n\nthat hypothesis only, never the whole run.\n\nthe back edge into triage is the whole trick.\n\na confirmed cause becomes a rule, so the next break starts where this one ended.\n\none human step in all of it: approve the fix.\n\n4 minutes instead of 41, and the on-call never woke up.\n\nsave this and read the full graph engineering course below ↓",
+    "display_text_range": [
+      0,
+      1327
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          279,
+          302
+        ],
+        "id": "2089099022736764928",
+        "display": "pic.x.com/tvPBSvIyce",
+        "original": "https://t.co/tvPBSvIyce",
+        "replacement": "https://x.com/hanakoxbt/status/2089104109936775308/video/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "hanakoxbt",
+    "url": "https://x.com/hanakoxbt",
+    "id": "1179477544439091201",
+    "followers": 30901,
+    "following": 447,
+    "likes": 24053,
+    "media_count": 825,
+    "name": "Hanako",
+    "description": "Building my name | ai researcher | dm open\n\ncontact: hanakoweb3@gmail.com",
+    "raw_description": {
+      "text": "Building my name | ai researcher | dm open\n\ncontact: hanakoweb3@gmail.com",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1179477544439091201/1751902434",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1942867829016911872/zDosF-7X_200x200.jpg",
+    "joined": "Wed Oct 02 19:25:47 +0000 2019",
+    "protected": false,
+    "website": {
+      "url": "https://github.com/hanakoxx",
+      "display_url": "github.com/hanakoxx"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 19,
+  "retweets": 24,
+  "likes": 153,
+  "bookmarks": 156,
+  "quotes": 0,
+  "created_at": "Sun Aug 16 21:36:48 +0000 2026",
+  "created_timestamp": 1786916208,
+  "possibly_sensitive": false,
+  "views": 16733,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2089099022736764928",
+        "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1800x1830/PX68WW917hVpUPbU.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2089099022736764928/img/1L-V_Rv8arTVYhab.jpg",
+        "duration": 60.3,
+        "width": 1800,
+        "height": 1830,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/pl/_a0PUv3G_JXdI1pM.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/320x324/iJYLfZ-rtVvx-n0N.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/480x488/IV5AOH0lKQhj8xhH.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/720x732/puF2-eGBCr6gQLxm.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1080x1098/I5HA-btya_Kjfvc_.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1800x1830/PX68WW917hVpUPbU.mp4?tag=29",
+            "bitrate": 25128000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/pl/_a0PUv3G_JXdI1pM.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/320x324/iJYLfZ-rtVvx-n0N.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/480x488/IV5AOH0lKQhj8xhH.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/720x732/puF2-eGBCr6gQLxm.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1080x1098/I5HA-btya_Kjfvc_.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1800x1830/PX68WW917hVpUPbU.mp4?tag=29",
+            "bitrate": 25128000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2089099022736764928",
+        "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1800x1830/PX68WW917hVpUPbU.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2089099022736764928/img/1L-V_Rv8arTVYhab.jpg",
+        "duration": 60.3,
+        "width": 1800,
+        "height": 1830,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/pl/_a0PUv3G_JXdI1pM.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/320x324/iJYLfZ-rtVvx-n0N.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/480x488/IV5AOH0lKQhj8xhH.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/720x732/puF2-eGBCr6gQLxm.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1080x1098/I5HA-btya_Kjfvc_.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1800x1830/PX68WW917hVpUPbU.mp4?tag=29",
+            "bitrate": 25128000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/pl/_a0PUv3G_JXdI1pM.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/320x324/iJYLfZ-rtVvx-n0N.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/480x488/IV5AOH0lKQhj8xhH.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/720x732/puF2-eGBCr6gQLxm.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1080x1098/I5HA-btya_Kjfvc_.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/1800x1830/PX68WW917hVpUPbU.mp4?tag=29",
+            "bitrate": 25128000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/hanakoxbt/status/2087167924410658912",
+    "id": "2087167924410658912",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/5uNv9TT2i9",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "hanakoxbt",
+      "url": "https://x.com/hanakoxbt",
+      "id": "1179477544439091201",
+      "followers": 30901,
+      "following": 447,
+      "likes": 24053,
+      "media_count": 825,
+      "name": "Hanako",
+      "description": "Building my name | ai researcher | dm open\n\ncontact: hanakoweb3@gmail.com",
+      "raw_description": {
+        "text": "Building my name | ai researcher | dm open\n\ncontact: hanakoweb3@gmail.com",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1179477544439091201/1751902434",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1942867829016911872/zDosF-7X_200x200.jpg",
+      "joined": "Wed Oct 02 19:25:47 +0000 2019",
+      "protected": false,
+      "website": {
+        "url": "https://github.com/hanakoxx",
+        "display_url": "github.com/hanakoxx"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 41,
+    "retweets": 67,
+    "likes": 437,
+    "bookmarks": 1509,
+    "quotes": 21,
+    "created_at": "Tue Aug 11 13:23:05 +0000 2026",
+    "created_timestamp": 1786454585,
+    "possibly_sensitive": false,
+    "views": 1358437,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-08-11T13:23:05.000Z",
+      "modified_at": "2026-08-11T13:23:05.000Z",
+      "id": "2087161603955326977",
+      "title": "Graph Engineering: from 1 prompt to 100 agents running in one system (full 8-step course)",
+      "preview_text": "A research task comes in at nine in the morning.\nYour agent reads the brief, searches, reads what it found, searches again, drafts, checks itself, and hands you something at half past ten.\nNinety",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHPcbCGUXQAAKAAIQXliT2NeQAQAA",
+        "media_id": "2087166675179225088",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 92.25,
+                "rgb": {
+                  "blue": 231,
+                  "green": 236,
+                  "red": 242
+                }
+              },
+              {
+                "percentage": 3.37,
+                "rgb": {
+                  "blue": 30,
+                  "green": 107,
+                  "red": 223
+                }
+              },
+              {
+                "percentage": 2.04,
+                "rgb": {
+                  "blue": 91,
+                  "green": 132,
+                  "red": 228
+                }
+              },
+              {
+                "percentage": 1.01,
+                "rgb": {
+                  "blue": 41,
+                  "green": 43,
+                  "red": 43
+                }
+              },
+              {
+                "percentage": 0.43,
+                "rgb": {
+                  "blue": 223,
+                  "green": 210,
+                  "red": 222
+                }
+              }
+            ]
+          },
+          "original_img_height": 512,
+          "original_img_url": "https://pbs.twimg.com/media/HPcbCGUXQAAly9C.jpg",
+          "original_img_width": 1280
+        },
+        "media_key": "3_2087166675179225088"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7tbce",
+            "text": "A research task comes in at nine in the morning.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9f3qt",
+            "text": "Your agent reads the brief, searches, reads what it found, searches again, drafts, checks itself, and hands you something at half past ten.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "68kp8",
+            "text": "Ninety minutes for work where almost nothing depended on anything else.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bi94b",
+            "text": "Six of those searches never needed each other. Four of them could have run while the fifth was still loading.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "oe4c",
+            "text": "Nothing was slow. Everything was queued.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7miav",
+            "text": "That is not a prompting problem and it is not a model problem.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "65ote",
+            "text": "It is the shape of the work, and the shape is the thing nobody designs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "f0bdj",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ka3n",
+            "text": "Step 1 - most of your edges are not real",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2fqni",
+            "text": "The default agent workflow is a line, because that is how instructions get written. Do this, then that, then the other thing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eb4e5",
+            "text": "But sequence is not dependency.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ftvn",
+            "text": "An edge between two steps should mean one thing only: the second step reads what the first step produced.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5k3ma",
+            "text": "If it does not read it, the edge is imaginary, and you are paying for it in wall clock time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3o1jt",
+            "text": "Take the research example. Company filings, academic papers, competitor pricing, expert commentary. None of these four consume each other. They all feed the same synthesis at the end.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ul7t",
+            "text": "Written as a chain, that is four round trips in a row.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dfcih",
+            "text": "Written as a fan, it is one round trip and a join.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "58a10",
+            "text": "This is where the hundred comes from, by the way. Not from cleverness. From noticing that most of the arrows in your diagram were never dependencies, and deleting them.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "8k4pd",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 47,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9gt33",
+            "text": "Ask one question of every arrow in your system:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fneej",
+            "text": "does the next step actually read the previous output",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9n516",
+            "text": "or does it just happen to be written underneath it",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ei69m",
+            "text": "Cut every arrow that fails that test.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8oa20",
+            "text": "Most people find they have three real dependencies inside a chain of twelve.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fbge1",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4uqoo",
+            "text": "Step 2 - a node you cannot describe is a node you cannot route",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1adjt",
+            "text": "Once work is parallel, something has to decide where each result goes. That decision needs to read the result, which means the result has to have a shape.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "29rju",
+            "text": "A node that returns prose forces the next node to interpret it. Interpretation is another model call, another sample, another chance to be wrong about something that was already known.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d135c",
+            "text": "Every node in a working graph has four properties.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "19m6m",
+            "text": "One job, small enough to name in three words.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "761ct",
+            "text": "An explicit input, so you know what it needs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "639uc",
+            "text": "A structured output, so the graph can branch on it without asking a model what it means.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "69chp",
+            "text": "A named failure state, so a failure is a value and not an exception.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "40fhb",
+            "text": "That last one matters more than it sounds. When a node can return not_found as data, the graph routes it. When it throws, the graph stops.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1627q",
+            "text": "Contracts also make nodes swappable. Change the model, change the prompt, change the tool, and as long as the shape of the output holds, nothing downstream needs to know.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "f7rpn",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2fo1u",
+            "text": "Step 3 - four shapes cover almost everything",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5f500",
+            "text": "You do not need a pattern library. Production graphs are combinations of four things.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ctn1",
+            "text": "The chain, where each step genuinely needs the last. Rare, and usually shorter than people think.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9oj9d",
+            "text": "The fan, where one job splits into independent branches that run together and merge at the end. This is the workhorse: research, review, audit, comparison, anything with breadth.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a9ieg",
+            "text": "The router, where the system inspects the request and picks a path. Small work takes the short one. Risky work earns the long one.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7urhn",
+            "text": "The controlled cycle, where a node repeats until evidence says it is done. Not until it feels done.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5vf2k",
+            "text": "The fan is the one that produces the number in the title. A hundred agents is not a hundred different roles. It is one role, instantiated a hundred times, each with its own slice of the problem and its own context window, all reporting to the same join.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6bh2f",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8v7qr",
+            "text": "Step 4 - a join is a decision, not a formality",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2m3m8",
+            "text": "Parallelism is easy to add and easy to abuse. The mistake is putting a barrier after every stage, which quietly turns your fan back into a chain.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5rv7k",
+            "text": "A join is worth waiting for only when the next node needs the complete set.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "rk5u",
+            "text": "It is needed when you are deduplicating across sources, ranking all candidates against each other, comparing alternatives, or deciding whether coverage is sufficient.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "77sdo",
+            "text": "It is not needed when each result can move on by itself. In that case, keep it streaming.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1t3gf",
+            "text": "And when you do join, one failed branch should not take the other ninety-nine with it. Collect what settled, note what did not, and let the graph decide whether that is enough to continue.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3dkap",
+            "text": "The topology, not the number of agents, is what decides where your system waits.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4fnh6",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b2rg8",
+            "text": "Step 5 - let the model judge, let the graph decide",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "48pgd",
+            "text": "Routing is where people give away more control than they meant to.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "29k32",
+            "text": "A model classifying a request is fine. It is good at that. A model choosing what the system is allowed to do next is a different thing entirely.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5p61f",
+            "text": "Split it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "46f43",
+            "text": "The classifier is probabilistic and returns a label. The route table is deterministic and maps labels to paths. Low risk goes to the quick path. High risk goes to the full audit. Anything unrecognised goes to a human.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7p5si",
+            "text": "You get the model's flexibility on the judgement and none of its improvisation on the authority.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6s1mb",
+            "text": "This also makes the system explainable. When something went the wrong way, you can point at a label and a table instead of guessing at a paragraph of reasoning that no longer exists.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "78hha",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9l5g5",
+            "text": "Step 6 - the most valuable node produces nothing",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a15cf",
+            "text": "In every graph that survives contact with production, the highest-leverage node is a verifier. It adds no content. Its entire job is to stop weak work from moving downstream.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "foshs",
+            "text": "A verifier can check whether every claim carries a source, whether the source actually supports the claim, whether the output matches the schema, whether the tests pass, whether a second independent path reached the same conclusion.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bkjru",
+            "text": "Put it on the edge, between the generator and everything after it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "epk9n",
+            "text": "And do not ask one agent to produce, approve, and publish in the same context. It will approve. The review is drawn from the same distribution that produced the work, which is why a self-check catches formatting and misses being wrong.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "27hkc",
+            "text": "Separate the roles. Separate the prompts. Separate the failure boundaries.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ri29",
+            "text": "This is the same gate logic as merging code: something outside the worker decides whether the work is allowed to continue.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "d9pf8",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2rt79",
+            "text": "Step 7 - state is the part the diagram hides",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d11f5",
+            "text": "Boxes and arrows look clean until the run dies halfway through and you find out the system has no idea what already happened.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "45cr0",
+            "text": "A graph that runs in production keeps durable state: which node is current, which have completed, what artifacts exist, what decisions were made and on what evidence, what budget is left, how many retries have been spent, which human approvals are recorded.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ag65c",
+            "text": "Two rules make this survivable.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7442l",
+            "text": "Do not pass transcripts between nodes. Pass references. A research node stores its report and returns an identifier. The reviewer reads the artifact directly instead of receiving a summary that has been through three retellings.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ntqb",
+            "text": "Make writes idempotent, so a retry does not create a second copy of something that already exists.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "98ir0",
+            "text": "At any moment the graph should be able to answer three questions: what has already happened, why was this route taken, and where can execution safely resume.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "amut2",
+            "text": "If it cannot answer all three, it is a demo with good diagrams.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "c5t81",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "506s2",
+            "text": "Step 8 - the shape is your cost model",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fmk15",
+            "text": "A graph is not automatically cheaper. It is usually more expensive, and the honest version of this course says so.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "arjsa",
+            "text": "Anthropic reported that their multi-agent research system outperformed a single agent by a wide margin on breadth-first work, and that it consumed roughly fifteen times the tokens of a normal chat interaction.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1udes",
+            "text": "That is the trade. Parallel breadth costs money.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "flvkg",
+            "text": "So the shape has to earn it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cttv0",
+            "text": "- cheap models for bounded extraction, classification, and formatting",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dphhd",
+            "text": "- strong models for decomposition, synthesis, and hard verification",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6c0u0",
+            "text": "- short paths for simple requests",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f4ps2",
+            "text": "- the full graph only for work whose value justifies the coordination",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3iov7",
+            "text": "A hundred agents is the right answer when the task is genuinely wide, when the branches are independent, and when the result is worth the spend.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a6n70",
+            "text": "It is the wrong answer when one context could have held the whole problem.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "42q5i",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e6b",
+            "text": "When a graph is the wrong tool",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "efe6l",
+            "text": "Keep one agent in one loop when the task is short, when a single context holds everything relevant, when there are no independent branches, when failure is cheap, and when a person can check the result in a minute.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "389vv",
+            "text": "Reach for a graph when work can genuinely run in parallel, when different nodes need different tools or permissions, when outputs need independent verification, when the run has to survive an interruption, or when cost and authority need to be controlled by route.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bdgbp",
+            "text": "Start with the loop. Draw the graph when the dependencies force you to, not before.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1np7h",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "i5jk",
+            "text": "The layers, in order",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a6m7p",
+            "text": "Prompt engineering improves the message.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "16ou4",
+            "text": "Context engineering controls what the model sees.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9soif",
+            "text": "Harness engineering builds the machinery around the call.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4bgh5",
+            "text": "Loop engineering makes one unit of work improve through feedback.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b703n",
+            "text": "Graph engineering coordinates the whole job.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3qvh9",
+            "text": "The model is one node in that picture. Everything that makes it reliable, fast, and affordable is the system you built around it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eohjf",
+            "text": "Going from one prompt to a hundred agents is not a matter of spawning more.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "457nj",
+            "text": "It is a matter of knowing which arrows were never real.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "ep4kk",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 127,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6pc2p",
+            "text": "I put the full agent engineering course together separately, covering all five layers with the templates and the rollout order.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 16,
+                "style": "Bold"
+              },
+              {
+                "length": 81,
+                "offset": 35,
+                "style": "Bold"
+              }
+            ],
+            "key": "ci9to",
+            "text": "DM me the word \"Agent\" to get it.\n\nAlso follow me for more on agent internals, and subscribe to my Telegram channel:",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 0,
+                  "text": "https://t.me/+75nMf005jRpjMDU1",
+                  "toIndex": 30
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "973b5",
+            "text": "https://t.me/+75nMf005jRpjMDU1",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "entityKey": "7787fc60-425a-4d98-b88d-f7a3ee7e81e4"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "entityKey": "caea5608-b018-4b3c-9b9e-7539d9e94105",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2087162418845589504"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "entityKey": "234618fb-68c3-4586-84df-4cc4242dfe15",
+                "mediaItems": [
+                  {
+                    "localMediaId": "7",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2087163063510179840"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "entityKey": "f9ff4866-e453-4fff-b6d9-691aed2bc126"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "entityKey": "1eeb9320-6610-4abb-a8b4-8b5de8688857"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "entityKey": "65799704-dc8e-4f86-8e65-eb5b44f901be"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "ceaa65cb-674d-4342-81ee-3f00f7d173e7",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2087162120097968128"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "b0765eee-d8a0-4dae-a236-6956c07de5bd"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "04c5e694-7b2e-47b1-8a03-285fec89e6f0"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "entityKey": "41ed8c50-262b-4d7e-875f-1fe7caa3cb37",
+                "mediaItems": [
+                  {
+                    "localMediaId": "5",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2087162718008557568"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "a224b4e2-678a-483e-bf73-a7f9a86c76d5"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHPcW49UXMAAKAAIQXliT2NeQAQAA",
+          "media_id": "2087162120097968128",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 98.65,
+                  "rgb": {
+                    "blue": 224,
+                    "green": 235,
+                    "red": 240
+                  }
+                },
+                {
+                  "percentage": 0.63,
+                  "rgb": {
+                    "blue": 108,
+                    "green": 116,
+                    "red": 121
+                  }
+                },
+                {
+                  "percentage": 0.44,
+                  "rgb": {
+                    "blue": 185,
+                    "green": 205,
+                    "red": 186
+                  }
+                },
+                {
+                  "percentage": 0.28,
+                  "rgb": {
+                    "blue": 132,
+                    "green": 159,
+                    "red": 213
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1800,
+            "original_img_url": "https://pbs.twimg.com/media/HPcW49UXMAAaxsc.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2087162120097968128"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHPcXKWPWIAAKAAIQXliT2NeQAQAA",
+          "media_id": "2087162418845589504",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 96.53,
+                  "rgb": {
+                    "blue": 21,
+                    "green": 16,
+                    "red": 14
+                  }
+                },
+                {
+                  "percentage": 1.27,
+                  "rgb": {
+                    "blue": 70,
+                    "green": 93,
+                    "red": 32
+                  }
+                },
+                {
+                  "percentage": 0.52,
+                  "rgb": {
+                    "blue": 53,
+                    "green": 31,
+                    "red": 35
+                  }
+                },
+                {
+                  "percentage": 0.31,
+                  "rgb": {
+                    "blue": 31,
+                    "green": 57,
+                    "red": 74
+                  }
+                },
+                {
+                  "percentage": 0.28,
+                  "rgb": {
+                    "blue": 61,
+                    "green": 41,
+                    "red": 34
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1800,
+            "original_img_url": "https://pbs.twimg.com/media/HPcXKWPWIAAXLHM.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2087162418845589504"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHPcXbwtWwAAKAAIQXliT2NeQAQAA",
+          "media_id": "2087162718008557568",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 99.24,
+                  "rgb": {
+                    "blue": 239,
+                    "green": 243,
+                    "red": 244
+                  }
+                },
+                {
+                  "percentage": 0.38,
+                  "rgb": {
+                    "blue": 115,
+                    "green": 120,
+                    "red": 123
+                  }
+                },
+                {
+                  "percentage": 0.28,
+                  "rgb": {
+                    "blue": 130,
+                    "green": 156,
+                    "red": 212
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1800,
+            "original_img_url": "https://pbs.twimg.com/media/HPcXbwtWwAAkso-.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2087162718008557568"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHPcXv3zXIAAKAAIQXliT2NeQAQAA",
+          "media_id": "2087163063510179840",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 97,
+                  "rgb": {
+                    "blue": 28,
+                    "green": 22,
+                    "red": 20
+                  }
+                },
+                {
+                  "percentage": 1.47,
+                  "rgb": {
+                    "blue": 110,
+                    "green": 111,
+                    "red": 111
+                  }
+                },
+                {
+                  "percentage": 1.11,
+                  "rgb": {
+                    "blue": 51,
+                    "green": 54,
+                    "red": 113
+                  }
+                },
+                {
+                  "percentage": 0.18,
+                  "rgb": {
+                    "blue": 71,
+                    "green": 91,
+                    "red": 36
+                  }
+                },
+                {
+                  "percentage": 0.16,
+                  "rgb": {
+                    "blue": 52,
+                    "green": 99,
+                    "red": 128
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1800,
+            "original_img_url": "https://pbs.twimg.com/media/HPcXv3zXIAAufoh.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2087163063510179840"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

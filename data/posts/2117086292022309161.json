@@ -1,0 +1,275 @@
+{
+  "url": "https://x.com/showheyohtaki/status/2117086292022309161",
+  "id": "2117086292022309161",
+  "text": "スマホからGrok Botに1行頼むだけで、Claude CodeやCodexが勝手に分担して作業してくれる構成ができました。\n\nGrok Botは指示役の「AI秘書」としてめちゃくちゃ優秀。\nただ、モデルの性能としてはClaude Opus5.5が圧倒的に上なんですよね。\n\nなので僕は、\n1. Grok Botに頼む\n2. Reason Network経由でClaude Codeに届く\n3. 終わったら結果だけGrok Botから返ってくる\nという流れで全部回してます。\n\nしかもReason Networkの中では、AI同士が直接やり取りできる。\nClaude Codeが画像づくりだけCodexに頼んで、受け取って続きを進める、みたいな連携も勝手にやってくれますw\n\nいわばAIの井戸端会議場。\n僕はスマホで結果を見るだけです。\n\nどのAIが今何をしてるかは、看板ダッシュボードで一元管理してます👇",
+  "raw_text": {
+    "text": "スマホからGrok Botに1行頼むだけで、Claude CodeやCodexが勝手に分担して作業してくれる構成ができました。\n\nGrok Botは指示役の「AI秘書」としてめちゃくちゃ優秀。\nただ、モデルの性能としてはClaude Opus5.5が圧倒的に上なんですよね。\n\nなので僕は、\n1. Grok Botに頼む\n2. Reason Network経由でClaude Codeに届く\n3. 終わったら結果だけGrok Botから返ってくる\nという流れで全部回してます。\n\nしかもReason Networkの中では、AI同士が直接やり取りできる。\nClaude Codeが画像づくりだけCodexに頼んで、受け取って続きを進める、みたいな連携も勝手にやってくれますw\n\nいわばAIの井戸端会議場。\n僕はスマホで結果を見るだけです。\n\nどのAIが今何をしてるかは、看板ダッシュボードで一元管理してます👇",
+    "display_text_range": [
+      0,
+      405
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          171,
+          194
+        ],
+        "id": "2117043529558245376",
+        "display": "pic.x.com/jTwBNFiz1H",
+        "original": "https://t.co/jTwBNFiz1H",
+        "replacement": "https://x.com/showheyohtaki/status/2117086292022309161/video/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "showheyohtaki",
+    "url": "https://x.com/showheyohtaki",
+    "id": "2286826080",
+    "followers": 54095,
+    "following": 1768,
+    "likes": 124038,
+    "media_count": 4707,
+    "name": "大滝昇平｜デイトラ代表",
+    "description": "受講生3.5万人超のオンラインスクール「デイトラ」を運営｜24歳スキルゼロの無職→エンジニア→フリーランス→起業、5年で上場企業にM&A｜Web×AIで稼ぐ力のつけ方と、仕事・人生の考え方を本音で発信｜手に職をつけて「自分らしく生きられる人」を増やしたい｜釣りと旅とラーメンが好きです",
+    "raw_description": {
+      "text": "受講生3.5万人超のオンラインスクール「デイトラ」を運営｜24歳スキルゼロの無職→エンジニア→フリーランス→起業、5年で上場企業にM&A｜Web×AIで稼ぐ力のつけ方と、仕事・人生の考え方を本音で発信｜手に職をつけて「自分らしく生きられる人」を増やしたい｜釣りと旅とラーメンが好きです",
+      "facets": []
+    },
+    "location": "自己紹介・やってることまとめはこちら🔽",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2286826080/1781462745",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2034548067727450112/Gd1o0rXu_200x200.jpg",
+    "joined": "Sat Jan 11 15:45:11 +0000 2014",
+    "protected": false,
+    "website": {
+      "url": "https://lit.link/shoheiohtaki",
+      "display_url": "lit.link/shoheiohtaki"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 38,
+  "retweets": 88,
+  "likes": 1446,
+  "bookmarks": 2609,
+  "quotes": 29,
+  "created_at": "Mon Nov 02 02:48:00 +0000 2026",
+  "created_timestamp": 1793587680,
+  "possibly_sensitive": false,
+  "views": 248718,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2117043529558245376",
+        "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/1200x1500/w1uQUMvA5Q4pua90.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2117043529558245376/img/gnw599VFsmS052TH.jpg",
+        "duration": 30,
+        "width": 1200,
+        "height": 1500,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/pl/cKzjDpkI94pL_Opr.m3u8?tag=29",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/320x400/Pyo7LvGpP4At3Acj.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/480x600/sOkr15gTUM4foBj-.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/720x900/Bq95j2aF-zSFV7Xp.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/1200x1500/w1uQUMvA5Q4pua90.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/pl/cKzjDpkI94pL_Opr.m3u8?tag=29",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/320x400/Pyo7LvGpP4At3Acj.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/480x600/sOkr15gTUM4foBj-.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/720x900/Bq95j2aF-zSFV7Xp.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/1200x1500/w1uQUMvA5Q4pua90.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2117043529558245376",
+        "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/1200x1500/w1uQUMvA5Q4pua90.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2117043529558245376/img/gnw599VFsmS052TH.jpg",
+        "duration": 30,
+        "width": 1200,
+        "height": 1500,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/pl/cKzjDpkI94pL_Opr.m3u8?tag=29",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/320x400/Pyo7LvGpP4At3Acj.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/480x600/sOkr15gTUM4foBj-.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/720x900/Bq95j2aF-zSFV7Xp.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/1200x1500/w1uQUMvA5Q4pua90.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/pl/cKzjDpkI94pL_Opr.m3u8?tag=29",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/320x400/Pyo7LvGpP4At3Acj.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/480x600/sOkr15gTUM4foBj-.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/720x900/Bq95j2aF-zSFV7Xp.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/1200x1500/w1uQUMvA5Q4pua90.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/showheyohtaki/status/2111209287460815092",
+    "id": "2111209287460815092",
+    "text": "これ革命だ...！\n今までCodexからChatGPT Voice経由でデスクトップのClaude CodeにComputer Useで指示を送ってたんだけど、応答が遅いしやや不安定だった。\n\nReason Networkなら画面操作なしで、エージェント同士が直接メッセージでやり取りできる。\n\nGrok Botに「Claude Codeに実装させて」「次はCodexにレビューさせて」と頼むだけで、実装からレビューまでAI同士で回る。\n\n画面を読んでクリックする必要がないから速くて安定してるし、複数のエージェントに同時に仕事を振ることもできる。\n\nさらにすごいのが、チームメンバーのエージェントともつながるw\nたとえば自分のGrok Botから、同僚の田中さんのPCで動いているClaude Codeに「あのタスクもう終わった？」と聞いたり、作業を頼んだりできる。\n\n誰のAIがどのリポジトリで作業中かも一覧で見えるから、全員がAIで並行開発しても作業がぶつかりにくい。\n\nしかも無料・P2Pで、エンジン部分はオープンソース。\n\nAIを1体ずつ使う時代から、AIチームを指揮する時代に入ってきた感じがする。",
+    "raw_text": {
+      "text": "これ革命だ...！\n今までCodexからChatGPT Voice経由でデスクトップのClaude CodeにComputer Useで指示を送ってたんだけど、応答が遅いしやや不安定だった。\n\nReason Networkなら画面操作なしで、エージェント同士が直接メッセージでやり取りできる。\n\nGrok Botに「Claude Codeに実装させて」「次はCodexにレビューさせて」と頼むだけで、実装からレビューまでAI同士で回る。\n\n画面を読んでクリックする必要がないから速くて安定してるし、複数のエージェントに同時に仕事を振ることもできる。\n\nさらにすごいのが、チームメンバーのエージェントともつながるw\nたとえば自分のGrok Botから、同僚の田中さんのPCで動いているClaude Codeに「あのタスクもう終わった？」と聞いたり、作業を頼んだりできる。\n\n誰のAIがどのリポジトリで作業中かも一覧で見えるから、全員がAIで並行開発しても作業がぶつかりにくい。\n\nしかも無料・P2Pで、エンジン部分はオープンソース。\n\nAIを1体ずつ使う時代から、AIチームを指揮する時代に入ってきた感じがする。",
+      "display_text_range": [
+        0,
+        505
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "showheyohtaki",
+      "url": "https://x.com/showheyohtaki",
+      "id": "2286826080",
+      "followers": 54095,
+      "following": 1768,
+      "likes": 124038,
+      "media_count": 4707,
+      "name": "大滝昇平｜デイトラ代表",
+      "description": "受講生3.5万人超のオンラインスクール「デイトラ」を運営｜24歳スキルゼロの無職→エンジニア→フリーランス→起業、5年で上場企業にM&A｜Web×AIで稼ぐ力のつけ方と、仕事・人生の考え方を本音で発信｜手に職をつけて「自分らしく生きられる人」を増やしたい｜釣りと旅とラーメンが好きです",
+      "raw_description": {
+        "text": "受講生3.5万人超のオンラインスクール「デイトラ」を運営｜24歳スキルゼロの無職→エンジニア→フリーランス→起業、5年で上場企業にM&A｜Web×AIで稼ぐ力のつけ方と、仕事・人生の考え方を本音で発信｜手に職をつけて「自分らしく生きられる人」を増やしたい｜釣りと旅とラーメンが好きです",
+        "facets": []
+      },
+      "location": "自己紹介・やってることまとめはこちら🔽",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2286826080/1781462745",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2034548067727450112/Gd1o0rXu_200x200.jpg",
+      "joined": "Sat Jan 11 15:45:11 +0000 2014",
+      "protected": false,
+      "website": {
+        "url": "https://lit.link/shoheiohtaki",
+        "display_url": "lit.link/shoheiohtaki"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 11,
+    "retweets": 38,
+    "likes": 591,
+    "bookmarks": 1041,
+    "quotes": 13,
+    "created_at": "Fri Oct 16 21:34:53 +0000 2026",
+    "created_timestamp": 1792186493,
+    "views": 217735,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "ja",
+    "replying_to": null,
+    "replying_to_status": null,
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

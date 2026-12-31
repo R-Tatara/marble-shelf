@@ -1,0 +1,293 @@
+{
+  "url": "https://x.com/tkz_aiart/status/2115690302740877416",
+  "id": "2115690302740877416",
+  "text": "AIに動画を作らせるなら揃えたいオープンソース20選\n\nコードで動かせるからAIエージェントと相性抜群。\n\nアニメ・3D・物理・音・書き出しまで一式そろう。\n\n🎞 動画エンジン\n01 Remotion：Reactで動画を作る\nhttps://github.com/remotion-dev/remotion\n\n02 HyperFrames：HTMLを動画に書き出す\nhttps://github.com/heygen-com/hyperframes\n\n✨ アニメーション\n03 Anime.js：タイムラインでアニメ制御\nhttps://github.com/juliangarnier/anime\n\n04 React Spring：バネのような自然な動き\nhttps://github.com/pmndrs/react-spring\n\n🖌 2D描画\n05 PixiJS：GPUで速い2D描画\nhttps://github.com/pixijs/pixijs\n\n06 p5.js：ジェネラティブな映像\nhttps://github.com/processing/p5.js\n\n07 Paper.js：ベクターのパス描画\nhttps://github.com/paperjs/paper.js\n\n🧊 3D・物理\n08 Matter.js：2D物理\nhttps://github.com/liabru/matter-js\n\n09 Three.js：3Dシーン\nhttps://github.com/mrdoob/three.js\n\n10 Rapier：3Dの当たり判定\nhttps://github.com/dimforge/rapier\n\n🎨 エフェクト・素材\n11 OGL：自作シェーダー\nhttps://github.com/oframe/ogl\n\n12 tsParticles：パーティクル演出\nhttps://github.com/tsparticles/tsparticles\n\n13 glTF Transform：3D素材の軽量化\nhttps://github.com/donmccurdy/glTF-Transform\n\n14 GL Transitions：シェーダーのトランジション\nhttps://github.com/gl-transitions/gl-transitions\n\n🔊 収録・音・字幕\n15 OBS Studio：画面収録\nhttps://github.com/obsproject/obs-studio\n\n16 Chatterbox：AIナレーション\nhttps://github.com/resemble-ai/chatterbox\n\n17 Tone.js：シンセと効果音\nhttps://github.com/Tonejs/Tone.js\n\n18 faster-whisper：文字起こし・字幕\nhttps://github.com/SYSTRAN/faster-whisper\n\n🎬 編集・書き出し\n19 OpenCut：タイムライン編集\nhttps://github.com/OpenCut-app/OpenCut\n\n20 FFmpeg：エンコードと書き出し\nhttps://github.com/FFmpeg/FFmpeg\n\n全部無料で使えます。\n保存しておくと便利です📌",
+  "raw_text": {
+    "text": "AIに動画を作らせるなら揃えたいオープンソース20選\n\nコードで動かせるからAIエージェントと相性抜群。\n\nアニメ・3D・物理・音・書き出しまで一式そろう。\n\n🎞 動画エンジン\n01 Remotion：Reactで動画を作る\nhttps://t.co/3eK0B1eWHq\n\n02 HyperFrames：HTMLを動画に書き出す\nhttps://t.co/KZfBDpe2ms\n\n✨ アニメーション\n03 Anime.js：タイムラインでアニメ制御\nhttps://t.co/c6aN1zBEtS\n\n04 React Spring：バネのような自然な動き\nhttps://t.co/HIRVYaeCk7\n\n🖌 2D描画\n05 PixiJS：GPUで速い2D描画\nhttps://t.co/SEWgF6Wige\n\n06 p5.js：ジェネラティブな映像\nhttps://t.co/ygncCkvi1g\n\n07 Paper.js：ベクターのパス描画\nhttps://t.co/CKBDTbh4Wc\n\n🧊 3D・物理\n08 Matter.js：2D物理\nhttps://t.co/lp7rWk9J2X\n\n09 Three.js：3Dシーン\nhttps://t.co/3K6wA65WEd\n\n10 Rapier：3Dの当たり判定\nhttps://t.co/ZZOWqo1NYd\n\n🎨 エフェクト・素材\n11 OGL：自作シェーダー\nhttps://t.co/DZJvOD2hqQ\n\n12 tsParticles：パーティクル演出\nhttps://t.co/SIAxHON5km\n\n13 glTF Transform：3D素材の軽量化\nhttps://t.co/sHUVKsSCQt\n\n14 GL Transitions：シェーダーのトランジション\nhttps://t.co/UWnJgn4JHl\n\n🔊 収録・音・字幕\n15 OBS Studio：画面収録\nhttps://t.co/TSPOduWj6E\n\n16 Chatterbox：AIナレーション\nhttps://t.co/1Yh9FsQjTD\n\n17 Tone.js：シンセと効果音\nhttps://t.co/kGzFkQagt7\n\n18 faster-whisper：文字起こし・字幕\nhttps://t.co/pajBkLOrD7\n\n🎬 編集・書き出し\n19 OpenCut：タイムライン編集\nhttps://t.co/BYdSTiI6lh\n\n20 FFmpeg：エンコードと書き出し\nhttps://t.co/BHBxbVKNUr\n\n全部無料で使えます。\n保存しておくと便利です📌",
+    "display_text_range": [
+      0,
+      1125
+    ],
+    "facets": [
+      {
+        "type": "url",
+        "indices": [
+          113,
+          136
+        ],
+        "original": "https://t.co/3eK0B1eWHq",
+        "replacement": "https://github.com/remotion-dev/remotion",
+        "display": "github.com/remotion-dev/r…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          166,
+          189
+        ],
+        "original": "https://t.co/KZfBDpe2ms",
+        "replacement": "https://github.com/heygen-com/hyperframes",
+        "display": "github.com/heygen-com/hyp…"
+      },
+      {
+        "type": "media",
+        "indices": [
+          190,
+          213
+        ],
+        "id": "2115690272269246464",
+        "display": "pic.x.com/Aq7pc6M5IX",
+        "original": "https://t.co/Aq7pc6M5IX",
+        "replacement": "https://x.com/tkz_aiart/status/2115690302740877416/photo/1"
+      },
+      {
+        "type": "url",
+        "indices": [
+          226,
+          249
+        ],
+        "original": "https://t.co/c6aN1zBEtS",
+        "replacement": "https://github.com/juliangarnier/anime",
+        "display": "github.com/juliangarnier/…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          279,
+          302
+        ],
+        "original": "https://t.co/HIRVYaeCk7",
+        "replacement": "https://github.com/pmndrs/react-spring",
+        "display": "github.com/pmndrs/react-s…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          332,
+          355
+        ],
+        "original": "https://t.co/SEWgF6Wige",
+        "replacement": "https://github.com/pixijs/pixijs",
+        "display": "github.com/pixijs/pixijs"
+      },
+      {
+        "type": "url",
+        "indices": [
+          377,
+          400
+        ],
+        "original": "https://t.co/ygncCkvi1g",
+        "replacement": "https://github.com/processing/p5.js",
+        "display": "github.com/processing/p5.…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          424,
+          447
+        ],
+        "original": "https://t.co/CKBDTbh4Wc",
+        "replacement": "https://github.com/paperjs/paper.js",
+        "display": "github.com/paperjs/paper.…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          475,
+          498
+        ],
+        "original": "https://t.co/lp7rWk9J2X",
+        "replacement": "https://github.com/liabru/matter-js",
+        "display": "github.com/liabru/matter-…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          518,
+          541
+        ],
+        "original": "https://t.co/3K6wA65WEd",
+        "replacement": "https://github.com/mrdoob/three.js",
+        "display": "github.com/mrdoob/three.js"
+      },
+      {
+        "type": "url",
+        "indices": [
+          562,
+          585
+        ],
+        "original": "https://t.co/ZZOWqo1NYd",
+        "replacement": "https://github.com/dimforge/rapier",
+        "display": "github.com/dimforge/rapier"
+      },
+      {
+        "type": "url",
+        "indices": [
+          613,
+          636
+        ],
+        "original": "https://t.co/DZJvOD2hqQ",
+        "replacement": "https://github.com/oframe/ogl",
+        "display": "github.com/oframe/ogl"
+      },
+      {
+        "type": "url",
+        "indices": [
+          662,
+          685
+        ],
+        "original": "https://t.co/SIAxHON5km",
+        "replacement": "https://github.com/tsparticles/tsparticles",
+        "display": "github.com/tsparticles/ts…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          714,
+          737
+        ],
+        "original": "https://t.co/sHUVKsSCQt",
+        "replacement": "https://github.com/donmccurdy/glTF-Transform",
+        "display": "github.com/donmccurdy/glT…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          771,
+          794
+        ],
+        "original": "https://t.co/UWnJgn4JHl",
+        "replacement": "https://github.com/gl-transitions/gl-transitions",
+        "display": "github.com/gl-transitions…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          825,
+          848
+        ],
+        "original": "https://t.co/TSPOduWj6E",
+        "replacement": "https://github.com/obsproject/obs-studio",
+        "display": "github.com/obsproject/obs…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          873,
+          896
+        ],
+        "original": "https://t.co/1Yh9FsQjTD",
+        "replacement": "https://github.com/resemble-ai/chatterbox",
+        "display": "github.com/resemble-ai/ch…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          917,
+          940
+        ],
+        "original": "https://t.co/kGzFkQagt7",
+        "replacement": "https://github.com/Tonejs/Tone.js",
+        "display": "github.com/Tonejs/Tone.js"
+      },
+      {
+        "type": "url",
+        "indices": [
+          969,
+          992
+        ],
+        "original": "https://t.co/pajBkLOrD7",
+        "replacement": "https://github.com/SYSTRAN/faster-whisper",
+        "display": "github.com/SYSTRAN/faster…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1024,
+          1047
+        ],
+        "original": "https://t.co/BYdSTiI6lh",
+        "replacement": "https://github.com/OpenCut-app/OpenCut",
+        "display": "github.com/OpenCut-app/Op…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1070,
+          1093
+        ],
+        "original": "https://t.co/BHBxbVKNUr",
+        "replacement": "https://github.com/FFmpeg/FFmpeg",
+        "display": "github.com/FFmpeg/FFmpeg"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "tkz_aiart",
+    "url": "https://x.com/tkz_aiart",
+    "id": "1655908026136793089",
+    "followers": 7372,
+    "following": 1378,
+    "likes": 17745,
+    "media_count": 1715,
+    "name": "たくぞー｜AI動画ツール実測レビュー",
+    "description": "AI動画ツールを自腹で課金→「課金したのに使えない」を減らすための実測帳\n失敗したツールも全部出す｜オープンチャットに特典あり\nバーチャル歌姫運営｜サンクチュアリ出版登\nアイコン若いけど実はおっちゃん｜特典↓",
+    "raw_description": {
+      "text": "AI動画ツールを自腹で課金→「課金したのに使えない」を減らすための実測帳\n失敗したツールも全部出す｜オープンチャットに特典あり\nバーチャル歌姫運営｜サンクチュアリ出版登\nアイコン若いけど実はおっちゃん｜特典↓",
+      "facets": []
+    },
+    "location": "日本",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1655908026136793089/1790502966",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2101270366207479809/4JHT8XGm_200x200.jpg",
+    "joined": "Tue May 09 12:11:50 +0000 2023",
+    "protected": false,
+    "website": {
+      "url": "https://bit.ly/3Vf1yvv",
+      "display_url": "bit.ly/3Vf1yvv"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 8,
+  "retweets": 76,
+  "likes": 691,
+  "bookmarks": 960,
+  "quotes": 1,
+  "created_at": "Thu Oct 29 06:20:50 +0000 2026",
+  "created_timestamp": 1793254850,
+  "possibly_sensitive": false,
+  "views": 41706,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "type": "photo",
+        "id": "2115690272269246464",
+        "url": "https://pbs.twimg.com/media/HVxxF91boAA4AYz.jpg?name=orig",
+        "width": 2400,
+        "height": 3000
+      }
+    ],
+    "photos": [
+      {
+        "type": "photo",
+        "id": "2115690272269246464",
+        "url": "https://pbs.twimg.com/media/HVxxF91boAA4AYz.jpg?name=orig",
+        "width": 2400,
+        "height": 3000
+      }
+    ]
+  },
+  "twitter_card": "summary_large_image",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

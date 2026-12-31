@@ -1,0 +1,3475 @@
+{
+  "url": "https://x.com/choopyplug1/status/2121733991342522651",
+  "id": "2121733991342522651",
+  "text": "AFTER EFFECTS HAS A NEW ENEMY\n\nFable 5.2 + 14 free GitHub repos = a full motion studio\n\nanimation. 3D. AI video. sound. all of it for $0 ↓\n\n01 anime.js → the animation engine behind half the slick sites you scroll past\nhttp://github.com/juliangarnier/anime\n\n02 react-spring → spring physics, so every UI move feels real\nhttp://github.com/pmndrs/react-spring\n\n03 PixiJS → the fastest 2D WebGL renderer for particles, FX and 60fps scenes\nhttp://github.com/pixijs/pixijs\n\n04 p5.js → creative coding: generative art and visuals in a few lines\nhttp://github.com/processing/p5.js\n\n05 matter-js → real 2D physics: drops, bounces, collisions\nhttp://github.com/liabru/matter-js\n\n06 D3 → animated charts and data stories, the tool behind newsroom visuals\nhttp://github.com/d3/d3\n\n07 OpenToonz → full 2D animation studio, built on Studio Ghibli's own toolkit\nhttp://github.com/opentoonz/opentoonz\n\n08 Hunyuan3D-2 → turns one image into a textured 3D model\nhttp://github.com/Tencent-Hunyuan/Hunyuan3D-2\n\n09 TRELLIS → Microsoft's open 3D generator, from image to 3D asset\nhttp://github.com/microsoft/TRELLIS\n\n10 LTX-2 → open audio + video generation up to 4K, in one model\nhttp://github.com/Lightricks/LTX-2\n\n11 LivePortrait → makes a still portrait talk, blink and move\nhttp://github.com/KwaiVGI/LivePortrait\n\n12 RIFE → generates frames in between for smooth slow-mo and 60fps\nhttp://github.com/hzwer/ECCV2022-RIFE\n\n13 MusicGen → text to music: describe the vibe, get the soundtrack\nhttp://github.com/facebookresearch/audiocraft\n\n14 Tone.js → synths, beats and sound design right in the browser\nhttp://github.com/Tonejs/Tone.js\n\nanimate → simulate → chart → draw → go 3D → generate → score\n\nno subscription. no Adobe. no render farm\n\nsave this and make something worth watching tonight ↓",
+  "raw_text": {
+    "text": "AFTER EFFECTS HAS A NEW ENEMY\n\nFable 5.2 + 14 free GitHub repos = a full motion studio\n\nanimation. 3D. AI video. sound. all of it for $0 ↓\n\n01 anime.js → the animation engine behind half the slick sites you scroll past\nhttps://t.co/rMcezc5YO8\n\n02 react-spring → spring physics, so every UI move feels real\nhttps://t.co/8YMv8zZ3rI\n\n03 PixiJS → the fastest 2D WebGL renderer for particles, FX and 60fps scenes\nhttps://t.co/2awCuQ3uK0\n\n04 p5.js → creative coding: generative art and visuals in a few lines\nhttps://t.co/YxZ977xlwd\n\n05 matter-js → real 2D physics: drops, bounces, collisions\nhttps://t.co/Kxr4woL9pP\n\n06 D3 → animated charts and data stories, the tool behind newsroom visuals\nhttps://t.co/Y5qcCZsiI8\n\n07 OpenToonz → full 2D animation studio, built on Studio Ghibli's own toolkit\nhttps://t.co/Y0009zSHiD\n\n08 Hunyuan3D-2 → turns one image into a textured 3D model\nhttps://t.co/QCWNyc7RSu\n\n09 TRELLIS → Microsoft's open 3D generator, from image to 3D asset\nhttps://t.co/T4dvR8XdT4\n\n10 LTX-2 → open audio + video generation up to 4K, in one model\nhttps://t.co/huhxqlFttk\n\n11 LivePortrait → makes a still portrait talk, blink and move\nhttps://t.co/9riVh08iZ0\n\n12 RIFE → generates frames in between for smooth slow-mo and 60fps\nhttps://t.co/ngtrMuEoxT\n\n13 MusicGen → text to music: describe the vibe, get the soundtrack\nhttps://t.co/I5yZTMpn03\n\n14 Tone.js → synths, beats and sound design right in the browser\nhttps://t.co/Kvm8CLfXiN\n\nanimate → simulate → chart → draw → go 3D → generate → score\n\nno subscription. no Adobe. no render farm\n\nsave this and make something worth watching tonight ↓",
+    "display_text_range": [
+      0,
+      1598
+    ],
+    "facets": [
+      {
+        "type": "url",
+        "indices": [
+          219,
+          242
+        ],
+        "original": "https://t.co/rMcezc5YO8",
+        "replacement": "http://github.com/juliangarnier/anime",
+        "display": "github.com/juliangarnier/…"
+      },
+      {
+        "type": "media",
+        "indices": [
+          278,
+          301
+        ],
+        "id": "2121733778003369984",
+        "display": "pic.x.com/yEgveTvnia",
+        "original": "https://t.co/yEgveTvnia",
+        "replacement": "https://x.com/choopyplug1/status/2121733991342522651/video/1"
+      },
+      {
+        "type": "url",
+        "indices": [
+          306,
+          329
+        ],
+        "original": "https://t.co/8YMv8zZ3rI",
+        "replacement": "http://github.com/pmndrs/react-spring",
+        "display": "github.com/pmndrs/react-s…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          408,
+          431
+        ],
+        "original": "https://t.co/2awCuQ3uK0",
+        "replacement": "http://github.com/pixijs/pixijs",
+        "display": "github.com/pixijs/pixijs"
+      },
+      {
+        "type": "url",
+        "indices": [
+          503,
+          526
+        ],
+        "original": "https://t.co/YxZ977xlwd",
+        "replacement": "http://github.com/processing/p5.js",
+        "display": "github.com/processing/p5.…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          587,
+          610
+        ],
+        "original": "https://t.co/Kxr4woL9pP",
+        "replacement": "http://github.com/liabru/matter-js",
+        "display": "github.com/liabru/matter-…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          687,
+          710
+        ],
+        "original": "https://t.co/Y5qcCZsiI8",
+        "replacement": "http://github.com/d3/d3",
+        "display": "github.com/d3/d3"
+      },
+      {
+        "type": "url",
+        "indices": [
+          790,
+          813
+        ],
+        "original": "https://t.co/Y0009zSHiD",
+        "replacement": "http://github.com/opentoonz/opentoonz",
+        "display": "github.com/opentoonz/open…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          873,
+          896
+        ],
+        "original": "https://t.co/QCWNyc7RSu",
+        "replacement": "http://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+        "display": "github.com/Tencent-Hunyua…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          965,
+          988
+        ],
+        "original": "https://t.co/T4dvR8XdT4",
+        "replacement": "http://github.com/microsoft/TRELLIS",
+        "display": "github.com/microsoft/TREL…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1054,
+          1077
+        ],
+        "original": "https://t.co/huhxqlFttk",
+        "replacement": "http://github.com/Lightricks/LTX-2",
+        "display": "github.com/Lightricks/LTX…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1141,
+          1164
+        ],
+        "original": "https://t.co/9riVh08iZ0",
+        "replacement": "http://github.com/KwaiVGI/LivePortrait",
+        "display": "github.com/KwaiVGI/LivePo…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1233,
+          1256
+        ],
+        "original": "https://t.co/ngtrMuEoxT",
+        "replacement": "http://github.com/hzwer/ECCV2022-RIFE",
+        "display": "github.com/hzwer/ECCV2022…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1325,
+          1348
+        ],
+        "original": "https://t.co/I5yZTMpn03",
+        "replacement": "http://github.com/facebookresearch/audiocraft",
+        "display": "github.com/facebookresear…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1415,
+          1438
+        ],
+        "original": "https://t.co/Kvm8CLfXiN",
+        "replacement": "http://github.com/Tonejs/Tone.js",
+        "display": "github.com/Tonejs/Tone.js"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "choopyplug1",
+    "url": "https://x.com/choopyplug1",
+    "id": "1833752157834686464",
+    "followers": 6909,
+    "following": 451,
+    "likes": 9635,
+    "media_count": 283,
+    "name": "chuplung",
+    "description": "Сontent creator | AI research & agentic systems",
+    "raw_description": {
+      "text": "Сontent creator | AI research & agentic systems",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1833752157834686464/1781090017",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2064666513806680066/euANXdH-_200x200.jpg",
+    "joined": "Wed Sep 11 06:19:28 +0000 2024",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 41,
+  "retweets": 280,
+  "likes": 2243,
+  "bookmarks": 3055,
+  "quotes": 9,
+  "created_at": "Sat Nov 14 22:36:18 +0000 2026",
+  "created_timestamp": 1794695778,
+  "possibly_sensitive": false,
+  "views": 133614,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2121733778003369984",
+        "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/1080x1350/6Xc45IOGMmd882tf.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121733778003369984/img/rg3EsUReKMxN8vu0.jpg",
+        "duration": 31.8,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/pl/tLXOpEtDJxOGIdDp.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/320x400/w4R9YU-VnW6cv9Kt.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/480x600/BeqVcgvXEs5Awn8o.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/720x900/mTOjTByr60k6yyvd.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/1080x1350/6Xc45IOGMmd882tf.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/pl/tLXOpEtDJxOGIdDp.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/320x400/w4R9YU-VnW6cv9Kt.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/480x600/BeqVcgvXEs5Awn8o.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/720x900/mTOjTByr60k6yyvd.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/1080x1350/6Xc45IOGMmd882tf.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2121733778003369984",
+        "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/1080x1350/6Xc45IOGMmd882tf.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121733778003369984/img/rg3EsUReKMxN8vu0.jpg",
+        "duration": 31.8,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/pl/tLXOpEtDJxOGIdDp.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/320x400/w4R9YU-VnW6cv9Kt.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/480x600/BeqVcgvXEs5Awn8o.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/720x900/mTOjTByr60k6yyvd.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/1080x1350/6Xc45IOGMmd882tf.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/pl/tLXOpEtDJxOGIdDp.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/320x400/w4R9YU-VnW6cv9Kt.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/480x600/BeqVcgvXEs5Awn8o.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/720x900/mTOjTByr60k6yyvd.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/1080x1350/6Xc45IOGMmd882tf.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/choopyplug1/status/2119833611499127166",
+    "id": "2119833611499127166",
+    "text": "your Claude Code limit isn't small. it's leaking\n\nevery message re-sends your whole chat. on a 100k Opus chat: $0.02 from cache, $0.80 after one break\n\n9 things break it without you noticing. here's each one and the copy-paste fix ↓ https://x.com/i/article/2119516678199365632",
+    "raw_text": {
+      "text": "your Claude Code limit isn't small. it's leaking\n\nevery message re-sends your whole chat. on a 100k Opus chat: $0.02 from cache, $0.80 after one break\n\n9 things break it without you noticing. here's each one and the copy-paste fix ↓ https://t.co/4t10bak3N2",
+      "display_text_range": [
+        0,
+        256
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            233,
+            256
+          ],
+          "original": "https://t.co/4t10bak3N2",
+          "replacement": "https://x.com/i/article/2119516678199365632",
+          "display": "x.com/i/article/2119…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "choopyplug1",
+      "url": "https://x.com/choopyplug1",
+      "id": "1833752157834686464",
+      "followers": 6909,
+      "following": 451,
+      "likes": 9635,
+      "media_count": 283,
+      "name": "chuplung",
+      "description": "Сontent creator | AI research & agentic systems",
+      "raw_description": {
+        "text": "Сontent creator | AI research & agentic systems",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1833752157834686464/1781090017",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2064666513806680066/euANXdH-_200x200.jpg",
+      "joined": "Wed Sep 11 06:19:28 +0000 2024",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 14,
+    "retweets": 16,
+    "likes": 182,
+    "bookmarks": 413,
+    "quotes": 11,
+    "created_at": "Mon Nov 09 16:44:52 +0000 2026",
+    "created_timestamp": 1794242692,
+    "possibly_sensitive": false,
+    "views": 327665,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-11-09T16:44:52.000Z",
+      "modified_at": "2026-11-09T16:44:52.000Z",
+      "id": "2119516678199365632",
+      "title": "Claude Code Token Usage: How to Stop Burning Your Limit 40x Faster",
+      "preview_text": "Most of your limit isn't spent on new work. It's spent re-reading the same chat. 9 leaks, and the fix for each.\n \nTwo hours into a session, and half your limit is gone. Sound familiar?\nWhatever plan",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHWsdZ8+WgAAKAAIZcsvfNdewAAAA",
+        "media_id": "2119820381309534208",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 85.66,
+                "rgb": {
+                  "blue": 253,
+                  "green": 252,
+                  "red": 253
+                }
+              },
+              {
+                "percentage": 3.25,
+                "rgb": {
+                  "blue": 70,
+                  "green": 124,
+                  "red": 238
+                }
+              },
+              {
+                "percentage": 2.59,
+                "rgb": {
+                  "blue": 49,
+                  "green": 49,
+                  "red": 49
+                }
+              },
+              {
+                "percentage": 1.61,
+                "rgb": {
+                  "blue": 117,
+                  "green": 161,
+                  "red": 243
+                }
+              },
+              {
+                "percentage": 0.7,
+                "rgb": {
+                  "blue": 7,
+                  "green": 99,
+                  "red": 252
+                }
+              }
+            ]
+          },
+          "original_img_height": 816,
+          "original_img_url": "https://pbs.twimg.com/media/HWsdZ8-WgAAQyDS.jpg",
+          "original_img_width": 2040
+        },
+        "media_key": "3_2119820381309534208"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bfreb",
+            "text": "Most of your limit isn't spent on new work. It's spent re-reading the same chat. 9 leaks, and the fix for each.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "934md",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ampke",
+            "text": "Two hours into a session, and half your limit is gone. Sound familiar?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5nnub",
+            "text": "Whatever plan you're on, the limit is fixed. What you control is how much of it you waste.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 95,
+                "style": "Bold"
+              }
+            ],
+            "key": "5nquo",
+            "text": "Every message in Claude Code re-sends your whole chat. Normally the repeat part comes from the prompt cache, at a fraction of the price. Break the cache, and the next message pays full price for everything.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "75iqs",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d2dut",
+            "text": "Most of the time there's no error. Just a meter that moves faster than your work.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9j9s9",
+            "text": "And it's not one big mistake. It's 9 everyday moves: switching models, a long lunch, compacting at the wrong moment. Each one takes a minute to fix:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5k9pb",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fqv0r",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a0jqc",
+            "text": "\nHow the cache works",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 72,
+                "style": "Bold"
+              }
+            ],
+            "key": "4bavh",
+            "text": "Each request is built in layers. The cache matches the start of it, the prefix, exactly. Change something near the top, and everything below it is recomputed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "46h9d",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bnoio",
+            "text": "The Claude Code team builds the whole product around this.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dic24",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 54,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4tifr",
+            "text": "Your limit doesn't burn on work. It burns on rebuilds.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4taci",
+            "text": "Before reading on, let Claude Code find your own leaks:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1r7jh",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6cvhf",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eph1b",
+            "text": "\nLeak 01",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e3ml4",
+            "text": "Switching models mid-session",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "49rsc",
+            "text": "Each model has its own cache. One /model switch, and the next request reads your whole history with zero cache hits.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7asjs",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4lo4f",
+            "text": "Claude Code warns you while the cache is still warm. Read that warning as a price tag.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "199dp",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "c0bnt",
+            "text": "The fix: pick the model when you launch, and keep it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "8l69e",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fvig8",
+            "text": "Need another model for one task? Open a new session for it. If you must switch anyway, do it right after a break, when the cache has already expired.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cfui9",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "krco",
+            "text": "\nLeak 02",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "edlpn",
+            "text": "The switches you didn't make",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3d5h5",
+            "text": "Three things switch models without you typing /model.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 12,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5pqb3",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cu8a",
+            "text": "The skill case has a clean fix. Add context: fork, and the model runs in a subagent. Your main cache stays untouched:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 13,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "a1s1o",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 14,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "b0bkv",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 15,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "340q5",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9gr19",
+            "text": "\nLeak 03",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6lof3",
+            "text": "Fast mode turned on late",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eeaha",
+            "text": "Fast mode is part of the cache key. The first request with it on re-reads the whole chat, at fast mode rates. That cost is paid once, so the only question is when.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 16,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1lr3b",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5liq4",
+            "text": "The fix: decide before your first message. Turning it off later keeps the cache.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 17,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "13q3m",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 18,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "evudj",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "65nub",
+            "text": "\nLeak 04",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ndmd",
+            "text": "Walking away too long",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 66,
+                "style": "Bold"
+              }
+            ],
+            "key": "3kann",
+            "text": "On a subscription, within your plan, the main conversation gets a one-hour cache. Every hit resets the timer. A 90-minute lunch doesn't.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 19,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dn45j",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4nceh",
+            "text": "Not everything gets the hour:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 20,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9d2c3",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cqohp",
+            "text": "You can set both lifetimes yourself:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 21,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7dijf",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "asmmj",
+            "text": "A one-hour write costs 2x, a five-minute write 1.25x. Longer only pays off when your work has real gaps.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 22,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "8hq3l",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f8ohc",
+            "text": "\nLeak 05",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9f63c",
+            "text": "Compacting a cold session",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 32,
+                "offset": 98,
+                "style": "Bold"
+              }
+            ],
+            "key": "6das8",
+            "text": "/compact sends your whole history plus a \"summarize this\" request. Warm cache: cheap. Cold cache: your full history at full price.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 23,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fnitc",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "cglpb",
+            "text": "The fix: compact at a natural break while you're still working. Tell it what to keep:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 24,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4oekf",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "djngm",
+            "text": "Went down a wrong path? /rewind instead. It goes back to a prefix that's already cached.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bgpfh",
+            "text": "Claude Code can also compact an idle session right before its cache expires. To control that yourself:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 25,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "h6a3",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 26,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "d6f84",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "crku1",
+            "text": "\nLeak 06",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5jkei",
+            "text": "The screenshot pile-up",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ij0v",
+            "text": "Claude Code caps images per request. Past the cap, it drops the oldest batch, and the chat rebuilds from the earliest changed message onward.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 27,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "59s6i",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "nkj4",
+            "text": "The fix: crop to what matters. New visual task, new session.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 28,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "98bhl",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "t49k",
+            "text": "\nLeak 07",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3f1q4",
+            "text": "Sessions that can't share a cache",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d7vqm",
+            "text": "The cache belongs to one machine and one directory.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 29,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7867g",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bom3b",
+            "text": "Upgrades reset it too: a new version usually changes the system prompt. Updates apply on the next launch, never mid-session. To pick the moment yourself:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 30,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "b1su5",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 31,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "90q6e",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a7hsv",
+            "text": "\nLeak 08",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e57sp",
+            "text": "Tool changes with tool search off",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 46,
+                "style": "Bold"
+              }
+            ],
+            "key": "22vnk",
+            "text": "Tools sit at the very top of the prefix. With tool search on (the default on supported models), MCP tools are deferred, so connecting a server mid-session is safe.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3bi1h",
+            "text": "With it off, as on some gateways and cloud setups, one new MCP server or one whole-tool deny rule rebuilds everything.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 32,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "f2g1n",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7i0cn",
+            "text": "Scope your deny rules. They protect the same commands and keep the cache:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 33,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "58adu",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 34,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "93a2b",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9puau",
+            "text": "\nLeak 09",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2544s",
+            "text": "A gateway that strips cache markers",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3643l",
+            "text": "Behind an LLM gateway or a custom ANTHROPIC_BASE_URL, everything depends on Claude Code's cache_control markers.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 35,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2v31n",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bmqko",
+            "text": "The silent one is the killer: success responses, and your entire history billed as uncached input on every turn. Test it in 10 seconds. Run this twice:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 36,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2o2q",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 53,
+                "offset": 34,
+                "style": "Bold"
+              }
+            ],
+            "key": "cr3eu",
+            "text": "The second run should show reads. If reads stay at 0, your gateway is eating the cache.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 37,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "85kb2",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aq72f",
+            "text": "\nThe cache-friendly session",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4akt6",
+            "text": "All 9 fixes, as one shape:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 38,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "524on",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "48ikd",
+            "text": "Keep this on hand:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 39,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7eblt",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c1rkf",
+            "text": "And these are safe. Half the advice online gets them wrong:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 40,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cqt95",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6gvhc",
+            "text": "One catch: a CLAUDE.md edit keeps the cache, but only applies after /clear, /compact or a restart.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 41,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6pd6k",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "13v73",
+            "text": "\nWatch your cache live",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 16,
+                "style": "Bold"
+              }
+            ],
+            "key": "3dc5m",
+            "text": "Run /usage. The Prompt cache (main) line shows hit ratio, misses, whether the cache is warm, and the likely cause of the last miss.\n",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 42,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "bbjeb",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7sggq",
+            "text": "For a live view, put it in your status line:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 43,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5q7ba",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 44,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1umqm",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 71,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "25i6d",
+            "text": "The cold line tells you what the next message costs before you send it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "df7s0",
+            "text": "On an API key? The Claude Console has a prompt caching dashboard with your read ratio over time.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 45,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "56pgs",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 46,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "hmo8",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3rplk",
+            "text": "\nWhat The Hype Skips",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3sppf",
+            "text": "\"40x\" is a gap per rebuild, not a promise. A rebuild on a 10k chat is cheap. On a 150k chat, it's where your week goes.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 47,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cod88",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "afs8g",
+            "text": "Longer cache lifetimes cost more per write. And a bloated CLAUDE.md or one endless session still costs tokens, even fully cached.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 48,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4ik2i",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 49,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "86kjg",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dmicr",
+            "text": "\nConclusion",
+            "type": "header-one"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d01k6",
+            "text": "Your limit doesn't run out because Claude works too hard. It runs out because the same chat gets re-read at full price.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "afo20",
+            "text": "Pick your model and fast mode at launch. Compact at breaks, never cold. Rewind instead of arguing. Keep screenshot-heavy work in its own session. Scope your deny rules, and test your gateway once.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4630a",
+            "text": "Then put the cache in your status line, and you'll see every rebuild before you pay for it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ji22",
+            "text": "Keep the cache warm. Keep the limit.",
+            "type": "header-two"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "45",
+            "value": {
+              "data": {
+                "tweetId": "2046648501950713973"
+              },
+              "mutability": "Immutable",
+              "type": "TWEET"
+            }
+          },
+          {
+            "key": "34",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "12",
+            "value": {
+              "data": {
+                "entityKey": "47d0172d-4164-4138-a562-67a463f0c834",
+                "mediaItems": [
+                  {
+                    "localMediaId": "54",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119830739181080576"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "entityKey": "183b972b-2e56-4928-8a7d-a17763f3606b",
+                "mediaItems": [
+                  {
+                    "localMediaId": "16",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119824423494557697"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "19",
+            "value": {
+              "data": {
+                "entityKey": "ccc33e56-6c09-4bed-b7b9-0e2ffb532f88",
+                "mediaItems": [
+                  {
+                    "localMediaId": "28",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119825692535787520"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "23",
+            "value": {
+              "data": {
+                "entityKey": "d8992e13-7d21-4bcc-8abb-b94065b2123a",
+                "mediaItems": [
+                  {
+                    "localMediaId": "32",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119826056253181952"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "entityKey": "47079dbd-ae88-47d1-8043-55616d079858",
+                "mediaItems": [
+                  {
+                    "localMediaId": "4",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119820958705811456"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "40",
+            "value": {
+              "data": {
+                "entityKey": "57b2153a-7dd3-4d0a-be65-e749d13b571f",
+                "mediaItems": [
+                  {
+                    "localMediaId": "44",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119827797824737280"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "15",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "entityKey": "6477abaa-76ca-489c-a2f3-85e06e494b99",
+                "mediaItems": [
+                  {
+                    "localMediaId": "18",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119824457267060736"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "44",
+            "value": {
+              "data": {
+                "markdown": "```json\n{\n  \"statusLine\": {\n    \"type\": \"command\",\n    \"command\": \"~/.claude/statusline.sh\"\n  }\n}\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "33",
+            "value": {
+              "data": {
+                "markdown": "```json\n{\n  \"permissions\": {\n    \"deny\": [\n      \"Bash(rm -rf *)\",\n      \"Bash(git push *)\",\n      \"Read(./.env)\"\n    ]\n  }\n}\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "22",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "26",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "37",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "13",
+            "value": {
+              "data": {
+                "markdown": "```markdown\n---\nname: deep-review\ndescription: Use when asked for a deep code review of the current changes.\nmodel: opus\ncontext: fork\n---\n\n# Deep review\n\nReview the current diff for correctness, risk and missing tests.\nReturn a short list: fails, risks, suggested fixes.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "46",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "24",
+            "value": {
+              "data": {
+                "markdown": "```plaintext\n/compact keep decisions, file paths, failing tests and open TODOs\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "35",
+            "value": {
+              "data": {
+                "entityKey": "e73d0b13-744c-4871-a6d9-ef090ba31327",
+                "mediaItems": [
+                  {
+                    "localMediaId": "56",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119830862317355008"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "16",
+            "value": {
+              "data": {
+                "entityKey": "ba4cbb9f-efbb-4eae-b100-7d986d25f5c5",
+                "mediaItems": [
+                  {
+                    "localMediaId": "26",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119825406660321280"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "tweetId": "2024638793719177291"
+              },
+              "mutability": "Immutable",
+              "type": "TWEET"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "markdown": "```bash\nclaude --model opus\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "48",
+            "value": {
+              "data": {
+                "entityKey": "6c8f5a8b-f6f8-46ee-9273-9c13206b4265",
+                "mediaItems": [
+                  {
+                    "localMediaId": "58",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119830953157632000"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "21",
+            "value": {
+              "data": {
+                "markdown": "```json\n{\n  \"promptCacheTtl\": \"1h\",\n  \"subagentPromptCacheTtl\": \"1h\"\n}\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "43",
+            "value": {
+              "data": {
+                "markdown": "```bash\n#!/bin/bash\n# ~/.claude/statusline.sh\ninput=$(cat)\n\nif [ \"$(echo \"$input\" | jq '.prompt_cache != null')\" = \"true\" ]; then\n  WARM=$(echo \"$input\" | jq -r '.prompt_cache.warm')\n  PCT=$(echo \"$input\" | jq -r '(.prompt_cache.hit_ratio // 0) * 100 | floor')\n  COLD_K=$(echo \"$input\" | jq -r '(.prompt_cache.recache_tokens_if_cold // 0) / 1000 | floor')\n\n  if [ \"$WARM\" = \"true\" ]; then\n    echo \"cache warm · ${PCT}% hits\"\n  else\n    echo \"cache cold · next message re-reads ~${COLD_K}k tokens\"\n  fi\nelse\n  echo \"cache: waiting for first response\"\nfi\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "32",
+            "value": {
+              "data": {
+                "entityKey": "d2323302-340b-4dd4-90cb-3a49c1cd9a42",
+                "mediaItems": [
+                  {
+                    "localMediaId": "38",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119826889388728320"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "49",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "markdown": "```\nAudit my Claude Code setup for prompt cache breakers. Read:\n~/.claude/settings.json, .claude/settings.json, .claude/settings.local.json,\n.mcp.json, and every SKILL.md and command file under ~/.claude and .claude.\n\nFlag:\n1. Skills or commands with a model: field and no context: fork\n2. Deny rules on a whole tool (like \"Bash\"), not scoped ones\n3. A custom ANTHROPIC_BASE_URL or LLM gateway\n4. Anything that turns off tool search\n5. My promptCacheTtl and subagentPromptCacheTtl values\n\nReturn a table: file, line, issue, cache impact, fix.\nChange nothing.\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "36",
+            "value": {
+              "data": {
+                "markdown": "```bash\nclaude -p \"hello\" --output-format json \\\n  | jq '.usage | {cache_read_input_tokens, cache_creation_input_tokens}'\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "19b46cb1-0a62-4299-adff-ce58d247dcb2",
+                "mediaItems": [
+                  {
+                    "localMediaId": "10",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119823050245890048"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "39",
+            "value": {
+              "data": {
+                "markdown": "```plaintext\nclaude --model opus     launch with the model you'll keep\n/compact <what to keep> at a natural break, never cold\n/rewind                 when a path goes wrong\n/clear                  new task, new prefix\n/usage                  when the meter moves too fast\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "17",
+            "value": {
+              "data": {
+                "markdown": "```plaintext\n/fast\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "25",
+            "value": {
+              "data": {
+                "markdown": "```json\n{\n  \"idleCompaction\": false\n}\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "14",
+            "value": {
+              "data": {
+                "entityKey": "259aa109-c288-4226-9ba8-c33922c92758",
+                "mediaItems": [
+                  {
+                    "localMediaId": "24",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119825143966900224"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "47",
+            "value": {
+              "data": {
+                "entityKey": "e5af4703-ebad-4fad-a159-80df75eeddff",
+                "mediaItems": [
+                  {
+                    "localMediaId": "50",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119828706386407425"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "31",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "42",
+            "value": {
+              "data": {
+                "entityKey": "d4cddb0c-77fb-4421-94db-90f8c83670ac",
+                "mediaItems": [
+                  {
+                    "localMediaId": "46",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119828150305562624"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "20",
+            "value": {
+              "data": {
+                "entityKey": "a1eadbad-dd64-425b-9066-50884df0d44b",
+                "mediaItems": [
+                  {
+                    "localMediaId": "30",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119825769572478976"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "27",
+            "value": {
+              "data": {
+                "entityKey": "4bc04a17-63d6-44ef-986f-8c68f04f3e73",
+                "mediaItems": [
+                  {
+                    "localMediaId": "34",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119826432406736897"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "ebb12a09-b0c0-4ec6-8ac2-f23e20c288f1",
+                "mediaItems": [
+                  {
+                    "localMediaId": "12",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119823267263365120"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "38",
+            "value": {
+              "data": {
+                "entityKey": "6b375d3b-5618-44f8-908c-28cc17186ef7",
+                "mediaItems": [
+                  {
+                    "localMediaId": "42",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119827625694674944"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "18",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "30",
+            "value": {
+              "data": {
+                "markdown": "```json\n{\n  \"env\": {\n    \"DISABLE_AUTOUPDATER\": \"1\"\n  }\n}\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "29",
+            "value": {
+              "data": {
+                "entityKey": "53ba40d6-3c0a-4af9-8162-2064e0b94666",
+                "mediaItems": [
+                  {
+                    "localMediaId": "36",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2119826644395286528"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "41",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "28",
+            "value": {
+              "data": {},
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWshFPSXIAEKAAIZcsvfNdewAAAA",
+          "media_id": "2119824423494557697",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 75.48,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 15.37,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 7.59,
+                  "rgb": {
+                    "blue": 86,
+                    "green": 138,
+                    "red": 48
+                  }
+                },
+                {
+                  "percentage": 0.45,
+                  "rgb": {
+                    "blue": 165,
+                    "green": 167,
+                    "red": 234
+                  }
+                },
+                {
+                  "percentage": 0.38,
+                  "rgb": {
+                    "blue": 187,
+                    "green": 209,
+                    "red": 172
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1066,
+            "original_img_url": "https://pbs.twimg.com/media/HWshFPSXIAEFT54.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119824423494557697"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWskeKvWIAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119828150305562624",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 63.77,
+                  "rgb": {
+                    "blue": 18,
+                    "green": 18,
+                    "red": 18
+                  }
+                },
+                {
+                  "percentage": 32.96,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 3.8,
+                  "rgb": {
+                    "blue": 111,
+                    "green": 111,
+                    "red": 111
+                  }
+                },
+                {
+                  "percentage": 0.11,
+                  "rgb": {
+                    "blue": 73,
+                    "green": 95,
+                    "red": 63
+                  }
+                }
+              ]
+            },
+            "original_img_height": 964,
+            "original_img_url": "https://pbs.twimg.com/media/HWskeKvWIAAXwML.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119828150305562624"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsh+d3WIAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119825406660321280",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 77.27,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 19.7,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 1.41,
+                  "rgb": {
+                    "blue": 91,
+                    "green": 97,
+                    "red": 221
+                  }
+                },
+                {
+                  "percentage": 0.52,
+                  "rgb": {
+                    "blue": 166,
+                    "green": 169,
+                    "red": 237
+                  }
+                },
+                {
+                  "percentage": 0.42,
+                  "rgb": {
+                    "blue": 218,
+                    "green": 229,
+                    "red": 210
+                  }
+                }
+              ]
+            },
+            "original_img_height": 712,
+            "original_img_url": "https://pbs.twimg.com/media/HWsh-d3WIAABKLJ.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119825406660321280"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsd7j8WgAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119820958705811456",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 78.99,
+                  "rgb": {
+                    "blue": 250,
+                    "green": 251,
+                    "red": 254
+                  }
+                },
+                {
+                  "percentage": 16.59,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 1.42,
+                  "rgb": {
+                    "blue": 194,
+                    "green": 195,
+                    "red": 242
+                  }
+                },
+                {
+                  "percentage": 1.03,
+                  "rgb": {
+                    "blue": 121,
+                    "green": 163,
+                    "red": 93
+                  }
+                },
+                {
+                  "percentage": 0.43,
+                  "rgb": {
+                    "blue": 104,
+                    "green": 110,
+                    "red": 222
+                  }
+                }
+              ]
+            },
+            "original_img_height": 938,
+            "original_img_url": "https://pbs.twimg.com/media/HWsd7j8WgAAJtMs.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119820958705811456"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsi6LEWUAEKAAIZcsvfNdewAAAA",
+          "media_id": "2119826432406736897",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 79.49,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 19.04,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.85,
+                  "rgb": {
+                    "blue": 128,
+                    "green": 128,
+                    "red": 128
+                  }
+                },
+                {
+                  "percentage": 0.65,
+                  "rgb": {
+                    "blue": 150,
+                    "green": 156,
+                    "red": 223
+                  }
+                }
+              ]
+            },
+            "original_img_height": 750,
+            "original_img_url": "https://pbs.twimg.com/media/HWsi6LEWUAEpoXy.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119826432406736897"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsm8BxWAAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119830862317355008",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 81.71,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 16.46,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.31,
+                  "rgb": {
+                    "blue": 208,
+                    "green": 61,
+                    "red": 45
+                  }
+                },
+                {
+                  "percentage": 0.19,
+                  "rgb": {
+                    "blue": 163,
+                    "green": 179,
+                    "red": 231
+                  }
+                },
+                {
+                  "percentage": 0.16,
+                  "rgb": {
+                    "blue": 197,
+                    "green": 214,
+                    "red": 181
+                  }
+                }
+              ]
+            },
+            "original_img_height": 840,
+            "original_img_url": "https://pbs.twimg.com/media/HWsm8BxWAAAF9t3.jpg",
+            "original_img_width": 1456
+          },
+          "media_key": "3_2119830862317355008"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsjGgyW4AAKAAIZcsvfNdewAAAA",
+          "media_id": "2119826644395286528",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 70.17,
+                  "rgb": {
+                    "blue": 245,
+                    "green": 246,
+                    "red": 252
+                  }
+                },
+                {
+                  "percentage": 27.23,
+                  "rgb": {
+                    "blue": 13,
+                    "green": 13,
+                    "red": 13
+                  }
+                },
+                {
+                  "percentage": 0.42,
+                  "rgb": {
+                    "blue": 189,
+                    "green": 209,
+                    "red": 177
+                  }
+                },
+                {
+                  "percentage": 0.22,
+                  "rgb": {
+                    "blue": 176,
+                    "green": 179,
+                    "red": 230
+                  }
+                },
+                {
+                  "percentage": 0.21,
+                  "rgb": {
+                    "blue": 26,
+                    "green": 27,
+                    "red": 66
+                  }
+                }
+              ]
+            },
+            "original_img_height": 940,
+            "original_img_url": "https://pbs.twimg.com/media/HWsjGgyW4AAp6aP.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119826644395286528"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsgB7/XQAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119823267263365120",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 85.2,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 14.01,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.68,
+                  "rgb": {
+                    "blue": 140,
+                    "green": 140,
+                    "red": 140
+                  }
+                },
+                {
+                  "percentage": 0.1,
+                  "rgb": {
+                    "blue": 157,
+                    "green": 160,
+                    "red": 233
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1238,
+            "original_img_url": "https://pbs.twimg.com/media/HWsgB7_XQAA_gKd.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119823267263365120"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWskJppXkAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119827797824737280",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 84.31,
+                  "rgb": {
+                    "blue": 250,
+                    "green": 252,
+                    "red": 248
+                  }
+                },
+                {
+                  "percentage": 15.03,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.64,
+                  "rgb": {
+                    "blue": 136,
+                    "green": 140,
+                    "red": 136
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1100,
+            "original_img_url": "https://pbs.twimg.com/media/HWskJppXkAAEOfE.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119827797824737280"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsj/oaXQAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119827625694674944",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 79.29,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 18.6,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 1.63,
+                  "rgb": {
+                    "blue": 135,
+                    "green": 135,
+                    "red": 135
+                  }
+                },
+                {
+                  "percentage": 0.83,
+                  "rgb": {
+                    "blue": 96,
+                    "green": 126,
+                    "red": 220
+                  }
+                }
+              ]
+            },
+            "original_img_height": 786,
+            "original_img_url": "https://pbs.twimg.com/media/HWsj_oaXQAAGKuu.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119827625694674944"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsf1TiXYAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119823050245890048",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 71.26,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 19.53,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 7.56,
+                  "rgb": {
+                    "blue": 61,
+                    "green": 69,
+                    "red": 213
+                  }
+                },
+                {
+                  "percentage": 0.89,
+                  "rgb": {
+                    "blue": 183,
+                    "green": 186,
+                    "red": 240
+                  }
+                },
+                {
+                  "percentage": 0.21,
+                  "rgb": {
+                    "blue": 135,
+                    "green": 172,
+                    "red": 108
+                  }
+                }
+              ]
+            },
+            "original_img_height": 800,
+            "original_img_url": "https://pbs.twimg.com/media/HWsf1TiXYAAx3HW.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119823050245890048"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsjUxdWIAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119826889388728320",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 82.96,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 16.2,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.4,
+                  "rgb": {
+                    "blue": 130,
+                    "green": 130,
+                    "red": 130
+                  }
+                },
+                {
+                  "percentage": 0.27,
+                  "rgb": {
+                    "blue": 194,
+                    "green": 212,
+                    "red": 184
+                  }
+                },
+                {
+                  "percentage": 0.22,
+                  "rgb": {
+                    "blue": 175,
+                    "green": 180,
+                    "red": 229
+                  }
+                }
+              ]
+            },
+            "original_img_height": 976,
+            "original_img_url": "https://pbs.twimg.com/media/HWsjUxdWIAA_uEL.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119826889388728320"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsikRyWkAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119826056253181952",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 80.38,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 16.64,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 1.12,
+                  "rgb": {
+                    "blue": 65,
+                    "green": 72,
+                    "red": 214
+                  }
+                },
+                {
+                  "percentage": 0.64,
+                  "rgb": {
+                    "blue": 175,
+                    "green": 179,
+                    "red": 237
+                  }
+                },
+                {
+                  "percentage": 0.34,
+                  "rgb": {
+                    "blue": 192,
+                    "green": 212,
+                    "red": 178
+                  }
+                }
+              ]
+            },
+            "original_img_height": 932,
+            "original_img_url": "https://pbs.twimg.com/media/HWsikRyWkAApXn7.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119826056253181952"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsiPG1XkAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119825692535787520",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 81.85,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 17.03,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.4,
+                  "rgb": {
+                    "blue": 120,
+                    "green": 161,
+                    "red": 90
+                  }
+                },
+                {
+                  "percentage": 0.23,
+                  "rgb": {
+                    "blue": 205,
+                    "green": 208,
+                    "red": 244
+                  }
+                }
+              ]
+            },
+            "original_img_height": 902,
+            "original_img_url": "https://pbs.twimg.com/media/HWsiPG1XkAA72GZ.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119825692535787520"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsk+iTWcAEKAAIZcsvfNdewAAAA",
+          "media_id": "2119828706386407425",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 71.57,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 14.92,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 12.16,
+                  "rgb": {
+                    "blue": 91,
+                    "green": 98,
+                    "red": 225
+                  }
+                },
+                {
+                  "percentage": 0.9,
+                  "rgb": {
+                    "blue": 154,
+                    "green": 159,
+                    "red": 235
+                  }
+                },
+                {
+                  "percentage": 0.6,
+                  "rgb": {
+                    "blue": 136,
+                    "green": 136,
+                    "red": 136
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1114,
+            "original_img_url": "https://pbs.twimg.com/media/HWsk-iTWcAEcH99.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119828706386407425"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsnBULWoAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119830953157632000",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 82.46,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 16.27,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 0.32,
+                  "rgb": {
+                    "blue": 175,
+                    "green": 200,
+                    "red": 157
+                  }
+                },
+                {
+                  "percentage": 0.27,
+                  "rgb": {
+                    "blue": 158,
+                    "green": 164,
+                    "red": 232
+                  }
+                }
+              ]
+            },
+            "original_img_height": 840,
+            "original_img_url": "https://pbs.twimg.com/media/HWsnBULWoAAFLFX.jpg",
+            "original_img_width": 1418
+          },
+          "media_key": "3_2119830953157632000"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsiTl0WMAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119825769572478976",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 78.23,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 17.04,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 2.39,
+                  "rgb": {
+                    "blue": 86,
+                    "green": 138,
+                    "red": 48
+                  }
+                },
+                {
+                  "percentage": 0.74,
+                  "rgb": {
+                    "blue": 164,
+                    "green": 168,
+                    "red": 235
+                  }
+                },
+                {
+                  "percentage": 0.48,
+                  "rgb": {
+                    "blue": 71,
+                    "green": 78,
+                    "red": 215
+                  }
+                }
+              ]
+            },
+            "original_img_height": 900,
+            "original_img_url": "https://pbs.twimg.com/media/HWsiTl0WMAARpf9.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119825769572478976"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWsm03DXkAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119830739181080576",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 81.08,
+                  "rgb": {
+                    "blue": 246,
+                    "green": 246,
+                    "red": 246
+                  }
+                },
+                {
+                  "percentage": 17.53,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                }
+              ]
+            },
+            "original_img_height": 789,
+            "original_img_url": "https://pbs.twimg.com/media/HWsm03DXkAAM3ef.jpg",
+            "original_img_width": 1512
+          },
+          "media_key": "3_2119830739181080576"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWshHNGWoAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119824457267060736",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 61.9,
+                  "rgb": {
+                    "blue": 18,
+                    "green": 18,
+                    "red": 18
+                  }
+                },
+                {
+                  "percentage": 33.3,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 1.17,
+                  "rgb": {
+                    "blue": 55,
+                    "green": 57,
+                    "red": 103
+                  }
+                },
+                {
+                  "percentage": 0.64,
+                  "rgb": {
+                    "blue": 70,
+                    "green": 54,
+                    "red": 45
+                  }
+                },
+                {
+                  "percentage": 0.33,
+                  "rgb": {
+                    "blue": 34,
+                    "green": 73,
+                    "red": 84
+                  }
+                }
+              ]
+            },
+            "original_img_height": 942,
+            "original_img_url": "https://pbs.twimg.com/media/HWshHNGWoAAL8Jo.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119824457267060736"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHWshvLQWoAAKAAIZcsvfNdewAAAA",
+          "media_id": "2119825143966900224",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 79.11,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 16.26,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 1.75,
+                  "rgb": {
+                    "blue": 144,
+                    "green": 179,
+                    "red": 120
+                  }
+                },
+                {
+                  "percentage": 0.57,
+                  "rgb": {
+                    "blue": 128,
+                    "green": 133,
+                    "red": 228
+                  }
+                },
+                {
+                  "percentage": 0.57,
+                  "rgb": {
+                    "blue": 211,
+                    "green": 68,
+                    "red": 52
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1006,
+            "original_img_url": "https://pbs.twimg.com/media/HWshvLQWoAAVeSi.jpg",
+            "original_img_width": 1640
+          },
+          "media_key": "3_2119825143966900224"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

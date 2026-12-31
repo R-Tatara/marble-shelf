@@ -1,0 +1,94 @@
+{
+  "url": "https://x.com/gigazine/status/2113208821296296303",
+  "id": "2113208821296296303",
+  "text": "IKEAの家具の組み立て説明書を3Dアニメーションでわかりやすく表示する「Flat Pack, Step by Step」が登場",
+  "raw_text": {
+    "text": "IKEAの家具の組み立て説明書を3Dアニメーションでわかりやすく表示する「Flat Pack, Step by Step」が登場 https://t.co/6NLcmanyn9",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          65,
+          88
+        ],
+        "id": "2113208819362787328",
+        "display": "pic.x.com/6NLcmanyn9",
+        "original": "https://t.co/6NLcmanyn9",
+        "replacement": "https://x.com/gigazine/status/2113208821296296303/photo/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "gigazine",
+    "url": "https://x.com/gigazine",
+    "id": "9334242",
+    "followers": 611806,
+    "following": 16,
+    "likes": 47,
+    "media_count": 27307,
+    "name": "GIGAZINE(ギガジン)",
+    "description": "ニュースサイト「GIGAZINE」（ギガジン）公式アカウント。最新ニュースを速報中。365日年中無休で更新しています。誤字脱字指摘や記事ネタの連絡はGIGAZINEページ一番下にあるメールフォームへのリンクから送ってくれると助かります。",
+    "raw_description": {
+      "text": "ニュースサイト「GIGAZINE」（ギガジン）公式アカウント。最新ニュースを速報中。365日年中無休で更新しています。誤字脱字指摘や記事ネタの連絡はGIGAZINEページ一番下にあるメールフォームへのリンクから送ってくれると助かります。",
+      "facets": []
+    },
+    "location": "日本",
+    "banner_url": "https://pbs.twimg.com/profile_banners/9334242/1461292998",
+    "avatar_url": "https://pbs.twimg.com/profile_images/876998955627827204/IuoxMaM2_200x200.jpg",
+    "joined": "Tue Oct 09 18:50:45 +0000 2007",
+    "protected": false,
+    "website": {
+      "url": "http://gigazine.net/",
+      "display_url": "gigazine.net"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 2,
+  "retweets": 5,
+  "likes": 12,
+  "bookmarks": 9,
+  "quotes": 2,
+  "created_at": "Thu Oct 22 10:00:19 +0000 2026",
+  "created_timestamp": 1792663219,
+  "possibly_sensitive": false,
+  "views": 8678,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "type": "photo",
+        "id": "2113208819362787328",
+        "url": "https://pbs.twimg.com/media/HVOgOZZXcAA_gC-.jpg?name=orig",
+        "width": 1385,
+        "height": 779
+      }
+    ],
+    "photos": [
+      {
+        "type": "photo",
+        "id": "2113208819362787328",
+        "url": "https://pbs.twimg.com/media/HVOgOZZXcAA_gC-.jpg?name=orig",
+        "width": 1385,
+        "height": 779
+      }
+    ]
+  },
+  "source": "Buffer",
+  "twitter_card": "summary_large_image",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

@@ -1,0 +1,772 @@
+{
+  "url": "https://x.com/vineerpasam/status/2128862314304823655",
+  "id": "2128862314304823655",
+  "text": "I have been collecting the words that stop AI from building ugly UIs",
+  "raw_text": {
+    "text": "I have been collecting the words that stop AI from building ugly UIs https://t.co/3xgLjkyvJh",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862137133277184",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/1"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862158058553344",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/2"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862172289921024",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/3"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862182591074305",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/4"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862192225378304",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/5"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862203977867264",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/6"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862211850571776",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/7"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862221946241024",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/8"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862232469729280",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/9"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862245400788992",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/10"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862255429386240",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/11"
+      },
+      {
+        "type": "media",
+        "indices": [
+          69,
+          92
+        ],
+        "id": "2128862265273438208",
+        "display": "pic.x.com/3xgLjkyvJh",
+        "original": "https://t.co/3xgLjkyvJh",
+        "replacement": "https://x.com/vineerpasam/status/2128862314304823655/photo/12"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "vineerpasam",
+    "url": "https://x.com/vineerpasam",
+    "id": "1898964956202385408",
+    "followers": 16258,
+    "following": 656,
+    "likes": 40275,
+    "media_count": 897,
+    "name": "Vineer",
+    "description": "Software engineer. Writing about AI agents, coding and tech \nhttp://underlayx.com (50K+ users)",
+    "raw_description": {
+      "text": "Software engineer. Writing about AI agents, coding and tech \nhttps://t.co/Dib16tDbw4 (50K+ users)",
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            61,
+            84
+          ],
+          "original": "https://t.co/Dib16tDbw4",
+          "replacement": "http://underlayx.com",
+          "display": "underlayx.com"
+        }
+      ]
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1898964956202385408/1763820281",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1994309162935926784/Me0Z-qor_200x200.jpg",
+    "joined": "Mon Mar 10 05:11:58 +0000 2025",
+    "protected": false,
+    "website": {
+      "url": "http://vineer.dev",
+      "display_url": "vineer.dev"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 36,
+  "retweets": 135,
+  "likes": 2446,
+  "bookmarks": 4068,
+  "quotes": 7,
+  "created_at": "Fri Dec 04 14:41:42 +0000 2026",
+  "created_timestamp": 1796395302,
+  "possibly_sensitive": false,
+  "views": 133576,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "type": "photo",
+        "id": "2128862137133277184",
+        "url": "https://pbs.twimg.com/media/HYs81aOboAAnmb-.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862158058553344",
+        "url": "https://pbs.twimg.com/media/HYs82oLaAAAF2uB.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862172289921024",
+        "url": "https://pbs.twimg.com/media/HYs83dMbcAAywAl.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862182591074305",
+        "url": "https://pbs.twimg.com/media/HYs84DkakAE_yj1.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862192225378304",
+        "url": "https://pbs.twimg.com/media/HYs84ndaYAASgx2.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862203977867264",
+        "url": "https://pbs.twimg.com/media/HYs85TPbIAAuPxF.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862211850571776",
+        "url": "https://pbs.twimg.com/media/HYs85wkbEAAZzvs.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862221946241024",
+        "url": "https://pbs.twimg.com/media/HYs86WLawAA05VP.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862232469729280",
+        "url": "https://pbs.twimg.com/media/HYs869YacAAKJho.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862245400788992",
+        "url": "https://pbs.twimg.com/media/HYs87tjawAAo-Lg.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862255429386240",
+        "url": "https://pbs.twimg.com/media/HYs88S6bAAATxjR.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862265273438208",
+        "url": "https://pbs.twimg.com/media/HYs883lbUAARs73.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      }
+    ],
+    "photos": [
+      {
+        "type": "photo",
+        "id": "2128862137133277184",
+        "url": "https://pbs.twimg.com/media/HYs81aOboAAnmb-.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862158058553344",
+        "url": "https://pbs.twimg.com/media/HYs82oLaAAAF2uB.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862172289921024",
+        "url": "https://pbs.twimg.com/media/HYs83dMbcAAywAl.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862182591074305",
+        "url": "https://pbs.twimg.com/media/HYs84DkakAE_yj1.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862192225378304",
+        "url": "https://pbs.twimg.com/media/HYs84ndaYAASgx2.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862203977867264",
+        "url": "https://pbs.twimg.com/media/HYs85TPbIAAuPxF.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862211850571776",
+        "url": "https://pbs.twimg.com/media/HYs85wkbEAAZzvs.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862221946241024",
+        "url": "https://pbs.twimg.com/media/HYs86WLawAA05VP.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862232469729280",
+        "url": "https://pbs.twimg.com/media/HYs869YacAAKJho.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862245400788992",
+        "url": "https://pbs.twimg.com/media/HYs87tjawAAo-Lg.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862255429386240",
+        "url": "https://pbs.twimg.com/media/HYs88S6bAAATxjR.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      },
+      {
+        "type": "photo",
+        "id": "2128862265273438208",
+        "url": "https://pbs.twimg.com/media/HYs883lbUAARs73.png?name=orig",
+        "width": 2400,
+        "height": 3000
+      }
+    ],
+    "mosaic": {
+      "type": "mosaic_photo",
+      "formats": {
+        "jpeg": "https://mosaic.fxtwitter.com/jpeg/2128862314304823655/HYs81aOboAAnmb-/HYs82oLaAAAF2uB/HYs83dMbcAAywAl/HYs84DkakAE_yj1",
+        "webp": "https://mosaic.fxtwitter.com/webp/2128862314304823655/HYs81aOboAAnmb-/HYs82oLaAAAF2uB/HYs83dMbcAAywAl/HYs84DkakAE_yj1"
+      }
+    }
+  },
+  "quote": {
+    "url": "https://x.com/vineerpasam/status/2128536866387636702",
+    "id": "2128536866387636702",
+    "text": "I have been collecting the words that turn AI slop into production code",
+    "raw_text": {
+      "text": "I have been collecting the words that turn AI slop into production code https://t.co/QPORggfLqG",
+      "display_text_range": [
+        0,
+        71
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536855675387905",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536033780547584",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/2"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536054529695744",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/3"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536072758181889",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/4"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536088067338240",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/5"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536161773891584",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/6"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536183072505856",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/7"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536334788886528",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/8"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536387679035392",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/9"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536400261992448",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/10"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536412505149440",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/11"
+        },
+        {
+          "type": "media",
+          "indices": [
+            72,
+            95
+          ],
+          "id": "2128536508969963520",
+          "display": "pic.x.com/QPORggfLqG",
+          "original": "https://t.co/QPORggfLqG",
+          "replacement": "https://x.com/vineerpasam/status/2128536866387636702/photo/12"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "vineerpasam",
+      "url": "https://x.com/vineerpasam",
+      "id": "1898964956202385408",
+      "followers": 16258,
+      "following": 656,
+      "likes": 40275,
+      "media_count": 897,
+      "name": "Vineer",
+      "description": "Software engineer. Writing about AI agents, coding and tech \nhttp://underlayx.com (50K+ users)",
+      "raw_description": {
+        "text": "Software engineer. Writing about AI agents, coding and tech \nhttps://t.co/Dib16tDbw4 (50K+ users)",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              61,
+              84
+            ],
+            "original": "https://t.co/Dib16tDbw4",
+            "replacement": "http://underlayx.com",
+            "display": "underlayx.com"
+          }
+        ]
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1898964956202385408/1763820281",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1994309162935926784/Me0Z-qor_200x200.jpg",
+      "joined": "Mon Mar 10 05:11:58 +0000 2025",
+      "protected": false,
+      "website": {
+        "url": "http://vineer.dev",
+        "display_url": "vineer.dev"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 62,
+    "retweets": 245,
+    "likes": 4012,
+    "bookmarks": 6369,
+    "quotes": 15,
+    "created_at": "Thu Dec 03 17:08:29 +0000 2026",
+    "created_timestamp": 1796317709,
+    "possibly_sensitive": false,
+    "views": 338114,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2128536855675387905",
+          "url": "https://pbs.twimg.com/media/HYoU_iXbwAEjFn0.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536033780547584",
+          "url": "https://pbs.twimg.com/media/HYoUPskbwAAWl-y.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536054529695744",
+          "url": "https://pbs.twimg.com/media/HYoUQ53aoAAfcEY.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536072758181889",
+          "url": "https://pbs.twimg.com/media/HYoUR9xbQAEzY0k.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536088067338240",
+          "url": "https://pbs.twimg.com/media/HYoUS2zacAA-dWX.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536161773891584",
+          "url": "https://pbs.twimg.com/media/HYoUXJYbMAA-uYR.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536183072505856",
+          "url": "https://pbs.twimg.com/media/HYoUYYuaQAAwWlZ.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536334788886528",
+          "url": "https://pbs.twimg.com/media/HYoUhN6agAAiONz.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536387679035392",
+          "url": "https://pbs.twimg.com/media/HYoUkS8aIAAzvDI.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536400261992448",
+          "url": "https://pbs.twimg.com/media/HYoUlB0a0AAo5Lk.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536412505149440",
+          "url": "https://pbs.twimg.com/media/HYoUlvbakAAFAhx.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536508969963520",
+          "url": "https://pbs.twimg.com/media/HYoUrWya0AAeZTf.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2128536855675387905",
+          "url": "https://pbs.twimg.com/media/HYoU_iXbwAEjFn0.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536033780547584",
+          "url": "https://pbs.twimg.com/media/HYoUPskbwAAWl-y.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536054529695744",
+          "url": "https://pbs.twimg.com/media/HYoUQ53aoAAfcEY.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536072758181889",
+          "url": "https://pbs.twimg.com/media/HYoUR9xbQAEzY0k.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536088067338240",
+          "url": "https://pbs.twimg.com/media/HYoUS2zacAA-dWX.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536161773891584",
+          "url": "https://pbs.twimg.com/media/HYoUXJYbMAA-uYR.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536183072505856",
+          "url": "https://pbs.twimg.com/media/HYoUYYuaQAAwWlZ.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536334788886528",
+          "url": "https://pbs.twimg.com/media/HYoUhN6agAAiONz.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536387679035392",
+          "url": "https://pbs.twimg.com/media/HYoUkS8aIAAzvDI.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536400261992448",
+          "url": "https://pbs.twimg.com/media/HYoUlB0a0AAo5Lk.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536412505149440",
+          "url": "https://pbs.twimg.com/media/HYoUlvbakAAFAhx.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        },
+        {
+          "type": "photo",
+          "id": "2128536508969963520",
+          "url": "https://pbs.twimg.com/media/HYoUrWya0AAeZTf.png?name=orig",
+          "width": 2400,
+          "height": 3000
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2128536866387636702/HYoU_iXbwAEjFn0/HYoUPskbwAAWl-y/HYoUQ53aoAAfcEY/HYoUR9xbQAEzY0k",
+          "webp": "https://mosaic.fxtwitter.com/webp/2128536866387636702/HYoU_iXbwAEjFn0/HYoUPskbwAAWl-y/HYoUQ53aoAAfcEY/HYoUR9xbQAEzY0k"
+        }
+      }
+    },
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "summary_large_image",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

@@ -1,0 +1,2536 @@
+{
+  "url": "https://x.com/okapi_fukugyo/status/2128270720874758226",
+  "id": "2128270720874758226",
+  "text": "MuseでUI/UXデザインをするなら、この17個を入れておけばだいたい作れる。\n\n全部GitHubで無料公開。\n\n01 UI UX Pro Max → デザインシステムを自動で作る\nhttp://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n02 Excalidraw → 手描き風のワイヤーフレーム\nhttp://github.com/excalidraw/excalidraw\n\n03 shadcn/ui → 完成済みの部品を自分好みに直す\nhttp://github.com/shadcn-ui/ui\n\n04 Radix UI → 誰でも操作しやすい部品\nhttp://github.com/radix-ui/primitives\n\n05 Tailwind CSS → 画面サイズに合わせたレイアウト\nhttp://github.com/tailwindlabs/tailwindcss\n\n06 Lucide → 線のそろったアイコン\nhttp://github.com/lucide-icons/lucide\n\n07 Motion → レイアウトと操作の動き\nhttp://github.com/motiondivision/motion\n\n08 Magic UI → 光る枠などの動くUI\nhttp://github.com/magicuidesign/magicui\n\n09 Floating UI → ツールチップやポップアップの位置合わせ\nhttp://github.com/floating-ui/floating-ui\n\n10 cmdk → 検索できるコマンドメニュー\nhttp://github.com/dip/cmdk\n\n11 Sonner → トースト通知\nhttp://github.com/emilkowalski/sonner\n\n12 Embla Carousel → スワイプできるギャラリー\nhttp://github.com/davidjerleke/embla-carousel\n\n13 dnd kit → カードをドラッグで並べ替え\nhttp://github.com/clauderic/dnd-kit\n\n14 Recharts → 動くグラフ\nhttp://github.com/recharts/recharts\n\n15 Storybook → 部品の状態を一覧で確認\nhttp://github.com/storybookjs/storybook\n\n16 axe-core → アクセシビリティの問題を見つける\nhttp://github.com/dequelabs/axe-core\n\n17 Playwright → 複数のブラウザでテスト\nhttp://github.com/microsoft/playwright\n\n構想 → 試作 → 組み立て → 動き → 検証 → 公開。\n\nあとで使うので保存推奨。\n\nそして、『Muse』の力を最大限に引き出すにはこちら👇\nhttps://x.com/okapi_fukugyo/status/2127009714898669758?a=FVGbjiDV77BOrMFCwtE&s=46\n※先行公開は期限があるのでお早めに",
+  "raw_text": {
+    "text": "MuseでUI/UXデザインをするなら、この17個を入れておけばだいたい作れる。\n\n全部GitHubで無料公開。\n\n01 UI UX Pro Max → デザインシステムを自動で作る\nhttps://t.co/f74l6jH8f1\n\n02 Excalidraw → 手描き風のワイヤーフレーム\nhttps://t.co/R1s6tWCPrr\n\n03 shadcn/ui → 完成済みの部品を自分好みに直す\nhttps://t.co/tyw8DSlWrG\n\n04 Radix UI → 誰でも操作しやすい部品\nhttps://t.co/vW6ta1eUCf\n\n05 Tailwind CSS → 画面サイズに合わせたレイアウト\nhttps://t.co/GKjTsd5ugG\n\n06 Lucide → 線のそろったアイコン\nhttps://t.co/2OOYzOK8fg\n\n07 Motion → レイアウトと操作の動き\nhttps://t.co/xSkSQPzRec\n\n08 Magic UI → 光る枠などの動くUI\nhttps://t.co/L7pSSYdpp7\n\n09 Floating UI → ツールチップやポップアップの位置合わせ\nhttps://t.co/4ezegflXuI\n\n10 cmdk → 検索できるコマンドメニュー\nhttps://t.co/8cWG6ly57g\n\n11 Sonner → トースト通知\nhttps://t.co/fVmcW4SrEE\n\n12 Embla Carousel → スワイプできるギャラリー\nhttps://t.co/BlRSv41Nap\n\n13 dnd kit → カードをドラッグで並べ替え\nhttps://t.co/jYnJbmZjYW\n\n14 Recharts → 動くグラフ\nhttps://t.co/LtrGADVG6U\n\n15 Storybook → 部品の状態を一覧で確認\nhttps://t.co/WJFILFjW8l\n\n16 axe-core → アクセシビリティの問題を見つける\nhttps://t.co/FHU65EYVk6\n\n17 Playwright → 複数のブラウザでテスト\nhttps://t.co/1z5nRisSDq\n\n構想 → 試作 → 組み立て → 動き → 検証 → 公開。\n\nあとで使うので保存推奨。\n\nそして、『Muse』の力を最大限に引き出すにはこちら👇\nhttps://t.co/ntbb9Owg93\n※先行公開は期限があるのでお早めに",
+    "display_text_range": [
+      0,
+      1072
+    ],
+    "facets": [
+      {
+        "type": "url",
+        "indices": [
+          92,
+          115
+        ],
+        "original": "https://t.co/f74l6jH8f1",
+        "replacement": "http://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "display": "github.com/nextlevelbuild…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          147,
+          170
+        ],
+        "original": "https://t.co/R1s6tWCPrr",
+        "replacement": "http://github.com/excalidraw/excalidraw",
+        "display": "github.com/excalidraw/exc…"
+      },
+      {
+        "type": "media",
+        "indices": [
+          187,
+          210
+        ],
+        "id": "2128270679057584129",
+        "display": "pic.x.com/dxtIhFKXn1",
+        "original": "https://t.co/dxtIhFKXn1",
+        "replacement": "https://x.com/okapi_fukugyo/status/2128270720874758226/video/1"
+      },
+      {
+        "type": "url",
+        "indices": [
+          203,
+          226
+        ],
+        "original": "https://t.co/tyw8DSlWrG",
+        "replacement": "http://github.com/shadcn-ui/ui",
+        "display": "github.com/shadcn-ui/ui"
+      },
+      {
+        "type": "url",
+        "indices": [
+          254,
+          277
+        ],
+        "original": "https://t.co/vW6ta1eUCf",
+        "replacement": "http://github.com/radix-ui/primitives",
+        "display": "github.com/radix-ui/primi…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          313,
+          336
+        ],
+        "original": "https://t.co/GKjTsd5ugG",
+        "replacement": "http://github.com/tailwindlabs/tailwindcss",
+        "display": "github.com/tailwindlabs/t…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          361,
+          384
+        ],
+        "original": "https://t.co/2OOYzOK8fg",
+        "replacement": "http://github.com/lucide-icons/lucide",
+        "display": "github.com/lucide-icons/l…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          410,
+          433
+        ],
+        "original": "https://t.co/xSkSQPzRec",
+        "replacement": "http://github.com/motiondivision/motion",
+        "display": "github.com/motiondivision…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          460,
+          483
+        ],
+        "original": "https://t.co/L7pSSYdpp7",
+        "replacement": "http://github.com/magicuidesign/magicui",
+        "display": "github.com/magicuidesign/…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          522,
+          545
+        ],
+        "original": "https://t.co/4ezegflXuI",
+        "replacement": "http://github.com/floating-ui/floating-ui",
+        "display": "github.com/floating-ui/fl…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          571,
+          594
+        ],
+        "original": "https://t.co/8cWG6ly57g",
+        "replacement": "http://github.com/dip/cmdk",
+        "display": "github.com/dip/cmdk"
+      },
+      {
+        "type": "url",
+        "indices": [
+          615,
+          638
+        ],
+        "original": "https://t.co/fVmcW4SrEE",
+        "replacement": "http://github.com/emilkowalski/sonner",
+        "display": "github.com/emilkowalski/s…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          673,
+          696
+        ],
+        "original": "https://t.co/BlRSv41Nap",
+        "replacement": "http://github.com/davidjerleke/embla-carousel",
+        "display": "github.com/davidjerleke/e…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          725,
+          748
+        ],
+        "original": "https://t.co/jYnJbmZjYW",
+        "replacement": "http://github.com/clauderic/dnd-kit",
+        "display": "github.com/clauderic/dnd-…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          770,
+          793
+        ],
+        "original": "https://t.co/LtrGADVG6U",
+        "replacement": "http://github.com/recharts/recharts",
+        "display": "github.com/recharts/recha…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          822,
+          845
+        ],
+        "original": "https://t.co/WJFILFjW8l",
+        "replacement": "http://github.com/storybookjs/storybook",
+        "display": "github.com/storybookjs/st…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          878,
+          901
+        ],
+        "original": "https://t.co/FHU65EYVk6",
+        "replacement": "http://github.com/dequelabs/axe-core",
+        "display": "github.com/dequelabs/axe-…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          931,
+          954
+        ],
+        "original": "https://t.co/1z5nRisSDq",
+        "replacement": "http://github.com/microsoft/playwright",
+        "display": "github.com/microsoft/play…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1030,
+          1053
+        ],
+        "original": "https://t.co/ntbb9Owg93",
+        "replacement": "https://x.com/okapi_fukugyo/status/2127009714898669758?a=FVGbjiDV77BOrMFCwtE&s=46",
+        "display": "x.com/okapi_fukugyo/…"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "okapi_fukugyo",
+    "url": "https://x.com/okapi_fukugyo",
+    "id": "1994397706962538496",
+    "followers": 8302,
+    "following": 1173,
+    "likes": 18057,
+    "media_count": 521,
+    "name": "おかぴ🦒⚡️｜AIニュース解説",
+    "description": "生成AIの最新ニュースと業界トレンドを発信｜OpenAI・Google・Anthropicの動向をウォッチ｜新モデル・新機能・注目AIツールをわかりやすく解説｜AIで仕事と副業はどう変わる？を40代会社員の視点で深掘り｜AI時代に乗り遅れたくない人へ🦒",
+    "raw_description": {
+      "text": "生成AIの最新ニュースと業界トレンドを発信｜OpenAI・Google・Anthropicの動向をウォッチ｜新モデル・新機能・注目AIツールをわかりやすく解説｜AIで仕事と副業はどう変わる？を40代会社員の視点で深掘り｜AI時代に乗り遅れたくない人へ🦒",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1994397706962538496/1764428528",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1994400174953889792/OWCgxv1r_200x200.jpg",
+    "joined": "Fri Nov 28 13:27:44 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 15,
+  "retweets": 98,
+  "likes": 1212,
+  "bookmarks": 2731,
+  "quotes": 5,
+  "created_at": "Wed Dec 02 23:30:55 +0000 2026",
+  "created_timestamp": 1796254255,
+  "possibly_sensitive": false,
+  "views": 268274,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2128270679057584129",
+        "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/1080x1350/Qd9xzCSObreAGcLX.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128270679057584129/img/ZC3qyIrA9pUh3DHn.jpg",
+        "duration": 20,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/pl/eD6KCqaRDVpTUaiA.m3u8?tag=29&tp=1",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/320x400/Z7SDcNWl5QxJrpDJ.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/480x600/TmCA-RQF_3xpjIhy.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/720x900/mIzuLEbuD54ZX8Lh.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/1080x1350/Qd9xzCSObreAGcLX.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/pl/eD6KCqaRDVpTUaiA.m3u8?tag=29&tp=1",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/320x400/Z7SDcNWl5QxJrpDJ.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/480x600/TmCA-RQF_3xpjIhy.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/720x900/mIzuLEbuD54ZX8Lh.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/1080x1350/Qd9xzCSObreAGcLX.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2128270679057584129",
+        "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/1080x1350/Qd9xzCSObreAGcLX.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128270679057584129/img/ZC3qyIrA9pUh3DHn.jpg",
+        "duration": 20,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/pl/eD6KCqaRDVpTUaiA.m3u8?tag=29&tp=1",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/320x400/Z7SDcNWl5QxJrpDJ.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/480x600/TmCA-RQF_3xpjIhy.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/720x900/mIzuLEbuD54ZX8Lh.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/1080x1350/Qd9xzCSObreAGcLX.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/pl/eD6KCqaRDVpTUaiA.m3u8?tag=29&tp=1",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/320x400/Z7SDcNWl5QxJrpDJ.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/480x600/TmCA-RQF_3xpjIhy.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/720x900/mIzuLEbuD54ZX8Lh.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/1080x1350/Qd9xzCSObreAGcLX.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/okapi_fukugyo/status/2127009714898669758",
+    "id": "2127009714898669758",
+    "text": "https://x.com/i/article/2126948905300746240",
+    "raw_text": {
+      "text": "https://t.co/Vi8helUtW3",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/Vi8helUtW3",
+          "replacement": "https://x.com/i/article/2126948905300746240",
+          "display": "x.com/i/article/2126…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "okapi_fukugyo",
+      "url": "https://x.com/okapi_fukugyo",
+      "id": "1994397706962538496",
+      "followers": 8302,
+      "following": 1173,
+      "likes": 18057,
+      "media_count": 521,
+      "name": "おかぴ🦒⚡️｜AIニュース解説",
+      "description": "生成AIの最新ニュースと業界トレンドを発信｜OpenAI・Google・Anthropicの動向をウォッチ｜新モデル・新機能・注目AIツールをわかりやすく解説｜AIで仕事と副業はどう変わる？を40代会社員の視点で深掘り｜AI時代に乗り遅れたくない人へ🦒",
+      "raw_description": {
+        "text": "生成AIの最新ニュースと業界トレンドを発信｜OpenAI・Google・Anthropicの動向をウォッチ｜新モデル・新機能・注目AIツールをわかりやすく解説｜AIで仕事と副業はどう変わる？を40代会社員の視点で深掘り｜AI時代に乗り遅れたくない人へ🦒",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1994397706962538496/1764428528",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1994400174953889792/OWCgxv1r_200x200.jpg",
+      "joined": "Fri Nov 28 13:27:44 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 0,
+    "retweets": 1,
+    "likes": 70,
+    "bookmarks": 111,
+    "quotes": 1,
+    "created_at": "Sun Nov 29 12:00:08 +0000 2026",
+    "created_timestamp": 1795953608,
+    "possibly_sensitive": false,
+    "views": 369385,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-11-29T12:00:08.000Z",
+      "modified_at": "2026-12-10T14:48:30.000Z",
+      "id": "2126948905300746240",
+      "title": "Grok Bot × Meta Muse × Gemini 4 Hydrogen「朝5分承認」半自動マネーマシンの全設計図【先行5,000円公開】",
+      "preview_text": "【30秒でわかるこの記事の結論】\nAIを複数契約しているのに楽にならない原因は、「1つのAIに全部やらせて利用枠を溶かす」か「人間がAI同士のコピペ係（伝書鳩）をしている」のどちらかです。\nGemini 4 Hydrogen",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHYRyOoBbYAAKAAIbrYYl0FsQAAAA",
+        "media_id": "2126950519612858368",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 20.63,
+                "rgb": {
+                  "blue": 228,
+                  "green": 109,
+                  "red": 69
+                }
+              },
+              {
+                "percentage": 17.86,
+                "rgb": {
+                  "blue": 249,
+                  "green": 196,
+                  "red": 205
+                }
+              },
+              {
+                "percentage": 9.91,
+                "rgb": {
+                  "blue": 248,
+                  "green": 162,
+                  "red": 105
+                }
+              },
+              {
+                "percentage": 6.23,
+                "rgb": {
+                  "blue": 50,
+                  "green": 34,
+                  "red": 43
+                }
+              },
+              {
+                "percentage": 5.39,
+                "rgb": {
+                  "blue": 236,
+                  "green": 237,
+                  "red": 249
+                }
+              }
+            ]
+          },
+          "original_img_height": 410,
+          "original_img_url": "https://pbs.twimg.com/media/HYRyOoBbYAAJ24E.jpg",
+          "original_img_width": 1024
+        },
+        "media_key": "3_2126950519612858368"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ntaj",
+            "text": "",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "222r5",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "7c1l3",
+            "text": "【30秒でわかるこの記事の結論】",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 46,
+                "offset": 23,
+                "style": "Bold"
+              }
+            ],
+            "key": "75mbp",
+            "text": "AIを複数契約しているのに楽にならない原因は、「1つのAIに全部やらせて利用枠を溶かす」か「人間がAI同士のコピペ係（伝書鳩）をしている」のどちらかです。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 17,
+                "offset": 37,
+                "style": "Bold"
+              },
+              {
+                "length": 6,
+                "offset": 65,
+                "style": "Bold"
+              },
+              {
+                "length": 41,
+                "offset": 74,
+                "style": "Bold"
+              }
+            ],
+            "key": "asv2l",
+            "text": "Gemini 4 Hydrogen の「先頭4,096トークン固定で入力 95%OFF（$0.075/1M）」＋「夜間Batch 50%OFF」と、Grok Bot（市場偵察）× Meta Muse（画像/動画・Sentinel） を中央3タブのGoogleスプレッドシートで連結。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 41,
+                "style": "Bold"
+              }
+            ],
+            "key": "2501k",
+            "text": "深夜にAIが95%の仕込みを終わらせ、人間は毎朝07:55にコーヒーを飲みながら 「5分の承認スイッチ」 を押すだけ。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 171,
+                "offset": 0,
+                "style": "Strikethrough"
+              },
+              {
+                "length": 75,
+                "offset": 6,
+                "style": "Bold"
+              },
+              {
+                "length": 35,
+                "offset": 126,
+                "style": "Bold"
+              }
+            ],
+            "key": "dglqc",
+            "text": "さらに最新 v3.0（無料Gmailで動くカスタム関数 `=TRIAI_AI()`・1ファイル統合GAS＋初期設定ウィザード・ノーコード30分直販テンプレート付） へ進化させた総収録74万文字超・総額528,000円相当の『7大実装資産パッケージ』を、第1弾先行価格【5,000円（最終定価50,000円の90%OFF）】 で公開しています。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "apmpk",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 28,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 28,
+                "offset": 0,
+                "style": "Strikethrough"
+              }
+            ],
+            "key": "d36s1",
+            "text": "▼ まず全体像と収録資産を今すぐ確認したい方はこちら ▼",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 1
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 48,
+                "offset": 2,
+                "style": "Strikethrough"
+              }
+            ],
+            "key": "22heu",
+            "text": "\n▶5,000円 先行特別オファーページを見る（定価50,000円 ➔ 今だけ45,000円OFF）",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "abc3i",
+            "text": "突然ですが、今この瞬間、あなたのパソコンやスマホの裏ではいくつのAIタブが開いていますか？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5tm2s",
+            "text": "Grok、ChatGPT、Gemini、Canva、Googleスプレッドシート、XやInstagramの下書き画面……。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "72sit",
+            "text": "毎日「AIを使って時間とお金を生み出したい！」と本気で課金しているはずなのに、気づけば夜中の1時まで、",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "kle9",
+            "text": "AのAIでXの伸びている投稿を探してコピーし、",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e34v7",
+            "text": "BのAIに貼り付けて投稿文や記事の構成を考えさせ、",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7q3od",
+            "text": "画像生成AIにプロンプトを打ち直してダウンロードし、",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fhkvd",
+            "text": "できあがった文章と画像をスプレッドシートやSNS予約画面に手動で貼り付ける——。",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 23,
+                "offset": 4,
+                "style": "Bold"
+              }
+            ],
+            "key": "cli3l",
+            "text": "そんな 「AIの合間を人間が走り回る『伝書鳩ワーク』」 で、むしろ1年前より画面に張り付く時間が増えていませんか？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6k1th",
+            "text": "「自動化したはずなのに、なんでこんなに疲れているんだろう……」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 25,
+                "offset": 29,
+                "style": "Bold"
+              }
+            ],
+            "key": "ab99j",
+            "text": "もし1ミリでもそう感じているなら、はっきりお伝えします。\nあなたのセンスや努力が足りないわけではありません。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 43,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "dgjt3",
+            "text": "「AIに仕事を任せる設計図（分業ルールとつなぎ方）」が、最初から間違っているだけです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bo360",
+            "text": "今日は、僕が現場で検証と失敗を繰り返してたどり着いた、",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "87bgf",
+            "text": "月額数万円のAIサブスクを溶かさず（Gemini 4 Hydrogen API実費は月数百円〜1,500円台）、",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4anu8",
+            "text": "2026年改定済みのX・Meta規約でアカウント凍結やムダ課金を踏み抜かず、",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 12,
+                "style": "Bold"
+              }
+            ],
+            "key": "8osfo",
+            "text": "しかも非エンジニアでも 週末4日（ノーコード直販なら最短30分） で自分の手元に再現できる",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 25,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "64gbr",
+            "text": "「実務95%分業 × 朝5分承認スイッチ」の設計図 を、出し惜しみなしで公開します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6j0q9",
+            "text": "1. AI自動化に挑んだ99%の人がハマる「4つの地獄」",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 48,
+                "style": "Bold"
+              }
+            ],
+            "key": "3imi8",
+            "text": "今の時代、「AIにプロンプトを投げれば稼げる」という甘い言葉に乗った人の99%は、例外なく次の 4つの壁 で止まります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6o4je",
+            "text": "地獄①：トークン破産（高いAIに雑用をやらせる罠）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 27,
+                "offset": 15,
+                "style": "Bold"
+              },
+              {
+                "length": 41,
+                "offset": 100,
+                "style": "Bold"
+              },
+              {
+                "length": 10,
+                "offset": 161,
+                "style": "Bold"
+              }
+            ],
+            "key": "e4ra0",
+            "text": "月額$30〜$200クラスの Grok Bot（SpaceXSI / Cursor） に、リサーチも、長文要約も、投稿の大量生成も、コードの無限修正も全部丸投げしてしまうパターンです。\nGrok系は 同一アカウント内でGrok / Bot / Cursorが週間利用枠を共有する仕様 のため、重い生成作業をさせるとわずか 3日で週間上限ロック がかかります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8lbm7",
+            "text": "地獄②：BAN＆気づかぬ従量課金（無監視自動投稿の罠）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 54,
+                "style": "Bold"
+              },
+              {
+                "length": 50,
+                "offset": 111,
+                "style": "Bold"
+              }
+            ],
+            "key": "4fn4h",
+            "text": "「寝ている間にSNSを完全自動投稿！」に手を出して、反応ゼロのシャドウバンへ直行するパターンです。\nしかも 2026年4月改定済みのX API規約 では、自動いいね・自動フォロー・自動引用リポストはすでに廃止済み。さらに 外部リンク（LPのURLなど）を含んだポストをAPI自動投稿すると1件あたり `$0.20` の課金 が発生するうえ、表示インプレッションまで落とされます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c2utr",
+            "text": "地獄③：セキュリティ大事故（共有PC＆無料枠の罠）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9l0cj",
+            "text": "実は見落とされがちですが、これが一番怖い地雷です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 40,
+                "style": "Bold"
+              }
+            ],
+            "key": "dfabg",
+            "text": "Grok Botで複数Bot（分析役と制作役など）を同じアカウント内で動かすと 同じクラウドPC環境を共有する ため、Stripeの本番秘密鍵（`sk_live_...`）などを平文で置くと別サイト巡回時の間接プロンプトインジェクション等で漏洩リスクが跳ね上がります。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b51km",
+            "text": "Google AI Studioの無料枠（Free Tier）のまま顧客の注文データや未公開原稿を流すと、Google側のモデル学習・製品改善利用リスクが残ります。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8fjba",
+            "text": "地獄④：結局、人間が一番忙しい「伝書鳩ワーク」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9hkq2",
+            "text": "上記①〜③を恐れて慎重になるほど、結局「人間がプロンプトを毎回ゼロからコピペして繋ぐ」状態に戻ります。しかも売る場所が他社プラットフォーム頼みだと、規約変更や急なAI遮断で売上が一瞬で消える不安定さも抱えたままです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dp0pq",
+            "text": "2. 解決策は「無人の三ツ星レストラン＋総料理長の朝5分味見」",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "agect",
+            "text": "では、どうすればいいのか？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 69,
+                "offset": 11,
+                "style": "Bold"
+              }
+            ],
+            "key": "9bk9q",
+            "text": "答えはシンプルです。\n「1つのAIに全部やらせる」のをやめ、「3つのAIの得意分野だけを、真ん中の『3タブGoogleスプレッドシート』で疎結合につなぐ」こと。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ce83",
+            "text": "レストランの厨房でイメージすると一瞬で腑に落ちます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "84oaf",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 23,
+                "offset": 27,
+                "style": "Bold"
+              }
+            ],
+            "key": "25etf",
+            "text": "なぜ、AI同士を裏側で直接つなぐのではなく、真ん中に 「Googleスプレッドシート（3タブ構成）」 を挟むのか？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "efqbc",
+            "text": "理由は3つあります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "avokc",
+            "text": "どこで止まったか目で見て1秒でわかるから（非エンジニアが黒いログ画面とにらめっこせずに済む）",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 44,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ehdj1",
+            "text": "「今日はこの切り口を優先したい」と思ったらセルを1文字直すだけでAIへ指示変更できるから",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 34,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8b55e",
+            "text": "万が一1つのAIやX側の調子が悪くても、他の工程が一切止まらないから",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cvrn",
+            "text": "3. なぜ維持費が「月数百円〜1,500円」で回るのか？── 95%OFFキャッシュとBatch 50%OFFの構造証明",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1cne3",
+            "text": "「でも、毎日AIをAPIで自動稼働させたら、毎月のAPI請求額が恐ろしいことになりませんか？」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 39,
+                "style": "Bold"
+              }
+            ],
+            "key": "f0tes",
+            "text": "ここが一番気になるところだと思います。\n僕も最初はそう疑っていました。しかし Gemini 4 Hydrogen の料金仕様を正しく設計すると、世界が一変します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2e4g6",
+            "text": "ポイントはたった2つの組み合わせです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8kv1u",
+            "text": "① 先頭4,096トークン以上固定 ➔ 入力コスト【95% OFF】",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 51,
+                "style": "Bold"
+              },
+              {
+                "length": 50,
+                "offset": 144,
+                "style": "Bold"
+              }
+            ],
+            "key": "643bt",
+            "text": "Gemini 4 Hydrogen は、リクエストの先頭（`systemInstruction`）に 4,096トークン以上 の「1文字も変わらない固定知識（役割憲法・53種スキル辞書・7軸採点基準・出力JSONルール）」を配置し、後ろにだけ「今日のリサーチ生データ」を渡す構造にすると、2回目以降の先頭固定部分の入力単価が `$1.50/1M` ➔ `$0.075/1M`（95%割引） へ自動で落ちます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ff68b",
+            "text": "② 深夜のABテスト解析は Batch API ➔ 全単価【50% OFF】",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 45,
+                "offset": 68,
+                "style": "Bold"
+              }
+            ],
+            "key": "bqhpu",
+            "text": "急ぎではない「前日までの投稿結果（保存率・LP遷移率・成約数）の一括要因分析」は、リアルタイムで叩く必要がありません。深夜02:00に Batch API（入力 `$0.75/1M` / 出力 `$3.75/1M` ＝ 半額） へJSONLでまとめ投げし、朝までに自動回収します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 37,
+                "offset": 48,
+                "style": "Bold"
+              }
+            ],
+            "key": "ap4s5",
+            "text": "1日30件の生ネタを採点・構造化し、下書きを作り、夜間にABテスト分析まで回した実際の試算でも、1日あたり約20〜37円 ➔ 1ヶ月フル稼働しても約600〜1,100円台（小規模テストなら月額150〜300円台）。\n※しかも `thinkingLevel` には旧世代モデル用の `\"minimal\"`（これを指定するとHydrogenは即エラーで止まります）を自動補正するガードまでコードに内蔵済みです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "aj3km",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "897m8",
+            "text": "4. 「完全放置」をあえて設計しない理由 ── 毎朝07:55、5分間のデータパイプライン",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 55,
+                "offset": 38,
+                "style": "Bold"
+              }
+            ],
+            "key": "4mk33",
+            "text": "僕が紹介しているシステムは、危険な「完全放置スパムボット」ではありません。\n「人間の判断が要らない95%の下準備を深夜に終わらせ、最後のリスク防衛とクオリティ決定の5分だけを人間が握る」 設計です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "chree",
+            "text": "開通後の1日24時間は、裏側でこのように回ります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 17,
+                "offset": 77,
+                "style": "Bold"
+              }
+            ],
+            "key": "e3mg2",
+            "text": "23:30〜23:40（夜間偵察）\nGrok（`Routines` または手動貼付メニュー）がXの生の顧客ペイン・競合LPの弱点を収集し、シートのタブ1 `01_Research_Raw` へ自動格納（ステータス：`NEW`）。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 17,
+                "offset": 95,
+                "style": "Bold"
+              },
+              {
+                "length": 16,
+                "offset": 204,
+                "style": "Bold"
+              }
+            ],
+            "key": "dqkbb",
+            "text": "01:00（深夜の仕込み＆95%OFF生成）\nGAS定時トリガーが起動。まず `thinking_level: \"low\"` の最安コストで7軸ルーブリック採点（`S/A/B/C`）を行い、お宝の `S`/`A` ランクだけ を53種スキル辞書（`high`/`medium`）へ通して、X・Instagram 6枚カルーセル・Threads・Shortsの4媒体分の台本＆画像プロンプトへ一括展開。タブ2 `02_Draft_Queue` へ `WAIT_APPROVE` で並べます。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 29,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 21,
+                "offset": 42,
+                "style": "Bold"
+              }
+            ],
+            "key": "67es8",
+            "text": "02:00〜05:30（夜間Batch 50%OFF分析）\n過去の公開結果（タブ3 `03_ABTest_Analytics`）をBatch APIで一括分析し、「次週どのフックを増やすべきか」の改善案を自動書込。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8umaq",
+            "text": "07:45（朝刊ダイジェスト着弾）\nGmail / Slack / Discord に「今朝の承認待ち○件・本日のAPI原価・シート直リンク」が届きます。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 33,
+                "offset": 152,
+                "style": "Bold"
+              }
+            ],
+            "key": "9kvuj",
+            "text": "07:55〜08:00（あなたのコーヒー5分承認）\nシートを開き、OKな行のプルダウンを `APPROVED` に変える（変更した瞬間 `onEdit` で日時が自動打刻され、行がミント緑に光る）。\n列Eに完成している `Meta Muse` 用プロンプトをそのまま投げて画像・動画を確認し承認タップ。\nXは「本文だけ」を投稿し、1分以内に列Fのリプ欄URLを手動返信。（これでAPI `$0.20` 課金も外部リンクのインプ減衰も完全に防げます）",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 36,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "a7u3i",
+            "text": "日中 08:00〜23:00（集客 ➔ 自社LP ➔ Stripe直販）\n投稿を見た見込み客が自社LPへ入り、Stripe直販決済で自動購入・自動納品。他社プラットフォームの規約変更に怯えない収益口が動き続けます。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3h86b",
+            "text": "毎週日曜 21:00（勝ちパターン還流）\n保存率・LP遷移率・成約数で勝った投稿の共通点を抽出してGrok側へフィードバックし、翌週の市場偵察精度を自動で底上げします。",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1o44p",
+            "text": "5. 「コードが書けない初心者でも自走できるのか？」への正直な答えと【v3.0 大改修】",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bcgu6",
+            "text": "実はこの5,000円パッケージ、一度リリースしたあとに自分自身でシビアに見直しました。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 32,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6kr0n",
+            "text": "「これ、非エンジニアの人が本当に最後まで1人で自走しきれるか？」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 72,
+                "style": "Bold"
+              }
+            ],
+            "key": "7stfj",
+            "text": "教材とコードを総点検した結果、初心者が途中で止まりやすい「6つの技術的な段差」が見つかりました。\nそこで今回、5,000円購入者ポータル自体を 【v3.0 完全自走アップデート版】 へ大幅改修し、ポータル内のどの章をどう改善したかもページ冒頭に全公開しています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "hashtags": [
+                {
+                  "fromIndex": 36,
+                  "text": "NAME",
+                  "toIndex": 41
+                }
+              ],
+              "mentions": [
+                {
+                  "fromIndex": 9,
+                  "text": "gmail",
+                  "toIndex": 15
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 54,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 32,
+                "offset": 127,
+                "style": "Bold"
+              }
+            ],
+            "key": "8pe1f",
+            "text": "無料Gmail（`@gmail.com`）で `=AI()` 関数が `#NAME?` エラーになる罠を解消\nGoogle公式の `=AI()` は有料Workspace契約専用です。そこで個人の無料Gmail環境でも同じようにシート上でAI分析が走る 独自カスタム関数 `=TRIAI_AI(\"指示\", セル範囲)` をGASへ標準実装しました（6時間キャッシュで重複課金も防止）。",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 31,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 31,
+                "offset": 44,
+                "style": "Bold"
+              },
+              {
+                "length": 18,
+                "offset": 112,
+                "style": "Bold"
+              },
+              {
+                "length": 13,
+                "offset": 155,
+                "style": "Bold"
+              }
+            ],
+            "key": "3qtc",
+            "text": "「4ファイルのGASを手貼りして黒画面に手入力する摩擦」を解消\n全機能を1つにまとめた `TriAI_Ch5_AllInOne_SelfRun.gs` をポータルからワンクリックでダウンロード可能に。さらにシートメニューに 「0. かんたん初期設定ウィザード」（対話ポップアップに4つ答えるだけで設定完了）と 「11. API疎通診断」、モデル名更新に即応する `GEMINI_MODEL_ID` 上書き対応を搭載しました。",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 27,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 21,
+                "offset": 55,
+                "style": "Bold"
+              }
+            ],
+            "key": "7iqlq",
+            "text": "「cURLコマンドでWebhookテストする壁」を解消\n黒いターミナル画面を開かなくても、ポータル第5章上の 「Webhook 1クリック疎通テスター」 にURLと合言葉を入れてボタンを押すだけで、自分のシートへの着弾確認ができます。",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 47,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 27,
+                "offset": 84,
+                "style": "Bold"
+              },
+              {
+                "length": 24,
+                "offset": 171,
+                "style": "Bold"
+              }
+            ],
+            "key": "3gf0m",
+            "text": "「Day 4のNext.js＋Supabase＋CLI構築が難しすぎる壁」に最短バイパスを新設\n最初から本格サーバー構築に挑んで挫折するのを防ぐため、第6章・第8章に 『Route Lite（ノーコード30分直販ルート）』 を正式追加。同梱の豪華HTMLテンプレート2点（販売LP雛形＋購入者ポータル雛形）とStripeの支払いリンクだけで、コードを1行も書かずに今日30分で直販窓口を公開 し、売上が立ってからNext.js本番環境へ移行できる階段を用意しました。",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4kra",
+            "text": "章間の列定義・コマンド整合を100%統一\n第8章の `03_ABTest_Analytics` 見出し（14列）や `npm install` コマンド抜け、巻頭マップのページ内ジャンプリンク全10箇所まで徹底修復済みです。",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "85hi9",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8mvt",
+            "text": "6. 5,000円（先行価格）で手に入る「7大実装資産パッケージ」全貌",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 33,
+                "style": "Bold"
+              },
+              {
+                "length": 6,
+                "offset": 62,
+                "style": "Bold"
+              }
+            ],
+            "key": "eg829",
+            "text": "今回、第1弾の先行オファーとしてお渡しするパッケージには、以下の 総額528,000円相当・7つの実装資産（ポータル総収録 74万文字超）がすべて買い切りで同梱されています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "cahie",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 37,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b4836",
+            "text": "【実装資産①】95%OFF暗黙キャッシュ完全設計＆53種マーケスキル実物集（単体価値 ¥98,000相当）\nコピペ即発動の `4,096トークン超` 固定プレフィックス実物（Skill-01〜53＋完全7軸ルーブリック）＋ Batch API（50%OFF）JSONLビルダー",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 42,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9flmd",
+            "text": "【実装資産②】Grok Bot『Routines』24時間偵察指令書＆競合監視セット（単体価値 ¥78,000相当）\n毎晩23:30〜23:40の3連偵察コマンド、X外部リンク `$0.20` 回避仕様、Ad Spend Watch人間 `Yes` 承認設定",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 38,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "f0c3h",
+            "text": "【実装資産③】Meta Muse公式連携・6枚カルーセル＆動画プロンプト体系（単体価値 ¥68,000相当）\n日本語画像崩れ防止プロンプト公式、`Muse Image/Video` 指示セット、毎朝07:55承認SOPチェックリスト",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 39,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "elfpl",
+            "text": "【実装資産④】中枢3タブGoogleスプレッドシート＆v3.0 統合GAS一式（単体価値 ¥88,000相当）\n`TriAI_Ch5_AllInOne_SelfRun.gs` 1ファイルDL版＋詳細解説4ファイル版、`=TRIAI_AI()`、設定ウィザード、n8n設計ガイド、ブラウザ直結Webhookテスター",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 53,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "abg2p",
+            "text": "【実装資産⑤】Stripe直販LP＋Next.js/Supabase冪等決済キット＆ノーコードHTML雛形（単体価値 ¥98,000相当）\nRoute Lite（ノーコード30分直販HTMLテンプレート2点付）＋ 本格版Antigravity（Carbon×Hydrogen）設計指示書、二重課金防止 `webhook_events` 実装コード、高CVR 12ブロックLP構成図",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 37,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8at7",
+            "text": "【実装資産⑥】4大セキュリティ防衛＆課金暴走ストッパー25項目監査システム（単体価値 ¥48,000相当）\nGCP月額予算アラート、クラウドPCキー隔離、間接プロンプトインジェクション無害化、緊急停止チェック",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 43,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b4rak",
+            "text": "【実装資産⑦】週末4日間（Day1〜Day4）実装ワークブック＆5業種別カスタマイズ集（単体価値 ¥50,000相当）\nDay1手動 ➔ Day2シート ➔ Day3半自動 ➔ Day4直販公開のステップ表 ＋ 全30件規模のトラブル解決事典・運用拡張設計図",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7d92l",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d4aij",
+            "text": "7. 価格と公開スケジュールについて（今だけ 45,000円OFF）",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 17,
+                "offset": 48,
+                "style": "Bold"
+              }
+            ],
+            "key": "allfo",
+            "text": "正直にお伝えします。\nこれだけの実物コード・プロンプト・直販テンプレートを網羅したパッケージの 最終定価は 50,000円（税込） です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 36,
+                "offset": 81,
+                "style": "Bold"
+              }
+            ],
+            "key": "dsead",
+            "text": "ただ、Gemini 4 Hydrogen とこの「3モデル分業 × 朝5分承認」アーキテクチャの実装テンプレートを最速で実践してくれる仲間の成功事例を広げるため、第1弾の先行公開枠に限り、90%OFFとなる【 5,000円（税込） 】 に設定しました。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 31,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 38,
+                "offset": 0,
+                "style": "Strikethrough"
+              }
+            ],
+            "key": "b6mll",
+            "text": "第1弾 先行公開枠：¥5,000（税込・45,000円OFF） ← いまここ",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dd78",
+            "text": "第2弾 値上げ後：¥14,800",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ilq9",
+            "text": "第3弾 値上げ後：¥29,800",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 12,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3880a",
+            "text": "最終定価：¥50,000",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 2,
+                "style": "Bold"
+              }
+            ],
+            "key": "5qkof",
+            "text": "※ 完全買い切り型 です。5,000円のうちに手に入れておけば、今後定価50,000円へ値上げされたあとも、v3.0のような追加アップデートが加わっても、追加請求は一切ありません。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1kcem",
+            "text": "8. こんな人におすすめ ／ 逆に買わないでほしい人",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aoec5",
+            "text": "ミスマッチを防ぐため、向いている方と向いていない方をはっきり書いておきます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "di9sq",
+            "text": "⭕ 今すぐ5,000円で手に入れるべき方",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "djk2r",
+            "text": "AIへの「人間コピペ係」を今日で終わらせたい方",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f976e",
+            "text": "Xの外部リンク `$0.20` 罠やBANを踏み抜かず、安全に伸びる資産型SNS導線を作りたい方",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cknqs",
+            "text": "APIコスト（95%OFF暗黙キャッシュ＋Batch 50%OFF）を月数百円〜1,000円台に抑えて自動仕込みを回したい方",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d45pl",
+            "text": "他社プラットフォーム頼みを卒業し、自分のLP＋Stripe直販（最短ノーコード30分〜本格Next.js）を持ちたい方",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 53,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5ifmd",
+            "text": "最終定価50,000円へ上がる前の「5,000円（45,000円OFF）」のうちに先行者利益を確保したい方",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4h3sf",
+            "text": "❌ 申し訳ありませんが購入を見送ってほしい方",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "64hj8",
+            "text": "スパム的な「24時間完全無監視・自動いいね/大量BOT投稿」を期待している方（凍結リスクと規約厳守のため、意図的に朝5分の人間承認ゲートを入れています）",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8esng",
+            "text": "Googleアカウントの作成や、ブラウザ画面上のコピペ作業すら1秒もやりたくない方",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f252m",
+            "text": "9. よくある質問（FAQ）",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "c49ab",
+            "text": "Q1. プログラミング経験ゼロですが、本当に動かせるようになりますか？\nA. はい。v3.0アップデートにより、GASは1ファイル統合版をダウンロードして貼り、上部メニューの「かんたん設定ウィザード」に4つ答えるだけにしました。直販ページも難しいサーバー構築なしで、同梱HTML＋Stripe支払いリンクを使う「ノーコード30分 Route Lite」から始められます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "mentions": [
+                {
+                  "fromIndex": 59,
+                  "text": "gmail",
+                  "toIndex": 65
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 39,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2m3sg",
+            "text": "Q2. 有料のGoogle Workspaceアカウントがないと使えませんか？\nA. いいえ、無料の個人Gmail（`@gmail.com`）で動作します。v3.0で追加した独自関数 `=TRIAI_AI()` により、有料版限定の `=AI()` がなくてもシート上でAI分析が使えます。（※Gemini API側のみ、データ学習利用を防ぐためAI Studioでカード登録のPaid Tier＋月額上限$10設定を推奨しています）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 25,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fd07o",
+            "text": "Q3. パソコンの電源を切っても深夜に動きますか？\nA. はい。Googleスプレッドシート（GASのクラウドトリガー）と各クラウドAI側で動く設計のため、あなたのPCを閉じて寝ている間に深夜の仕込み・分析が走ります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 35,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5i4hi",
+            "text": "Q4. 今後50,000円に値上がりしたあと、追加料金はかかりますか？\nA. 一切かかりません。5,000円（税込）の買い切りで、すべての実装資産とポータルを継続利用いただけます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2536r",
+            "text": "最後に ── 「ツールの奴隷」を降りて、「厨房のオーナー」側へ。",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ftj97",
+            "text": "AIの進化スピードはこれからさらに加速します。\n新しいモデルが出るたびに振り回されて、タブを6つ開いてコピペし続ける側にとどまるか。\nそれとも、変化するAIを部品として「自分のスプレッドシート司令塔」に差し替え、毎朝5分の承認スイッチだけで仕組みを回すオーナー側へ回るか。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 31,
+                "offset": 8,
+                "style": "Bold"
+              }
+            ],
+            "key": "1k6u8",
+            "text": "ランチ数回分の 5,000円（最終定価50,000円から45,000円OFF） で、本来なら設計・実装・エラー対策に数十時間かかる全設計図と7大実装資産を手に入れられるのは、この第1弾先行枠のあいだだけです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fu9gh",
+            "text": "ぜひ以下のオファーページから全貌を確認し、今週末からあなたの「朝5分承認パイプライン」を動かし始めてください。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 53,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 53,
+                "offset": 0,
+                "style": "Strikethrough"
+              }
+            ],
+            "key": "c5mld",
+            "text": "▼ 【第1弾 先行価格 ¥5,000（定価¥50,000 ➔ 90%OFF）】詳細＆お申し込みはこちら ▼",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 1,
+                "offset": 1
+              }
+            ],
+            "inlineStyleRanges": [
+              {
+                "length": 49,
+                "offset": 0,
+                "style": "Strikethrough"
+              },
+              {
+                "length": 47,
+                "offset": 2,
+                "style": "Bold"
+              }
+            ],
+            "key": "4quud",
+            "text": "\n▶ Tri-AI 4.0 Hydrogen『実務95%分業×人間5分承認』7大実装資産パッケージ",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 52,
+                "offset": 0,
+                "style": "Strikethrough"
+              }
+            ],
+            "key": "fnn2h",
+            "text": "\n※ 先行枠終了後、¥14,800 ➔ ¥29,800 ➔ 定価 ¥50,000 へ段階値上げされます。",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/2b55.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "entityKey": "477cdb01-0d78-41e8-ad65-5a394137f75f",
+                "mediaItems": [
+                  {
+                    "localMediaId": "18",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2126954475277656064"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/274c.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "entityKey": "c9c64eae-b9e7-4d18-b037-c850ee4f9430",
+                "mediaItems": [
+                  {
+                    "localMediaId": "16",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2126953917582114816"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/25b6.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "entityKey": "0b8e03b5-b03a-40d1-847e-fb4473b33e8a",
+                "mediaItems": [
+                  {
+                    "localMediaId": "14",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2126953128239271936"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "7db5a3fb-9020-4007-a28e-adf5d024e3b8"
+              },
+              "mutability": "Immutable",
+              "type": "DIVIDER"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "b977bcea-255d-4767-afbf-7e105d8b7dca",
+                "mediaItems": [
+                  {
+                    "localMediaId": "1",
+                    "mediaCategory": "AmplifyVideo",
+                    "mediaId": "2126949179637567488"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/25b6.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "entityKey": "2a354696-7eca-454c-85c2-291da8156050",
+                "mediaItems": [
+                  {
+                    "localMediaId": "12",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2126953070458531840"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "33dd147e-2830-4064-ae6c-ae46c80afbcb",
+                "markdown": "| 担当 | レストランでの役割 | 担当するAI／仕組み | 絶対にやらせないこと（禁止領域） |\n| :--- | :--- | :--- | :--- |\n| 仕入れ市場の偵察隊 | いま街で何が流行り、お客さんが何に怒っているか生ネタだけ拾う | Grok Bot（Xリアルタイム検索 / Routines / 競合監視） | 長文記事の生成、コードの重いループ、本番決済キーの保管 |\n| 深夜の下ごしらえ脳 | 拾った生ネタを7軸で採点し、53種のレシピで4媒体の下書き＆翌朝分析を作る | Gemini 4 Hydrogen（Paid Tier＋95%OFFキャッシュ＋Batch 50%OFF） | `thinkingLevel: \"minimal\"` 指定（※エラー停止）、Free Tierへの顧客情報投入 |\n| 盛り付け＆受付窓口 | 縦長カルーセル画像・ショート動画を生成し、コメント/DMを安全監視 | Meta Muse（`Muse Image / Video` ＋ `Sentinel`） | 人間の確認・承認タップなしの無断自動公開、返金や重要連絡の独断送信 |\n| 厨房の連絡ボード | 3AIのデータをすべて受け止める司令塔 | 中枢3タブGoogleスプレッドシート（＋統合GAS） | 手作業の複雑コピペ |\n| 総料理長（あなた） | 出社前にコーヒーを飲みながら、できた料理の最終OKハンコを押す | 人間（毎朝07:55の5分間承認スイッチ） | 一から文章をゼロ書きすること、深夜の張り付き作業 |"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHYR0md6bkAAKAAIbrYYl0FsQAAAA",
+          "media_id": "2126953128239271936",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 66.6,
+                  "rgb": {
+                    "blue": 47,
+                    "green": 29,
+                    "red": 18
+                  }
+                },
+                {
+                  "percentage": 13.83,
+                  "rgb": {
+                    "blue": 87,
+                    "green": 46,
+                    "red": 24
+                  }
+                },
+                {
+                  "percentage": 4.67,
+                  "rgb": {
+                    "blue": 219,
+                    "green": 207,
+                    "red": 203
+                  }
+                },
+                {
+                  "percentage": 2.65,
+                  "rgb": {
+                    "blue": 107,
+                    "green": 40,
+                    "red": 39
+                  }
+                },
+                {
+                  "percentage": 2.51,
+                  "rgb": {
+                    "blue": 55,
+                    "green": 71,
+                    "red": 23
+                  }
+                }
+              ]
+            },
+            "original_img_height": 576,
+            "original_img_url": "https://pbs.twimg.com/media/HYR0md6bkAA1S8O.jpg",
+            "original_img_width": 1024
+          },
+          "media_key": "3_2126953128239271936"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHYR0jGqbcAAKAAIbrYYl0FsQAAAA",
+          "media_id": "2126953070458531840",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 56.96,
+                  "rgb": {
+                    "blue": 70,
+                    "green": 38,
+                    "red": 25
+                  }
+                },
+                {
+                  "percentage": 11.19,
+                  "rgb": {
+                    "blue": 111,
+                    "green": 58,
+                    "red": 37
+                  }
+                },
+                {
+                  "percentage": 8.12,
+                  "rgb": {
+                    "blue": 233,
+                    "green": 216,
+                    "red": 213
+                  }
+                },
+                {
+                  "percentage": 7.16,
+                  "rgb": {
+                    "blue": 155,
+                    "green": 109,
+                    "red": 102
+                  }
+                },
+                {
+                  "percentage": 2.34,
+                  "rgb": {
+                    "blue": 42,
+                    "green": 46,
+                    "red": 40
+                  }
+                }
+              ]
+            },
+            "original_img_height": 576,
+            "original_img_url": "https://pbs.twimg.com/media/HYR0jGqbcAAlXy_.jpg",
+            "original_img_width": 1024
+          },
+          "media_key": "3_2126953070458531840"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHYR1UacbgAAKAAIbrYYl0FsQAAAA",
+          "media_id": "2126953917582114816",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 72.72,
+                  "rgb": {
+                    "blue": 24,
+                    "green": 22,
+                    "red": 11
+                  }
+                },
+                {
+                  "percentage": 8.6,
+                  "rgb": {
+                    "blue": 54,
+                    "green": 70,
+                    "red": 16
+                  }
+                },
+                {
+                  "percentage": 6.73,
+                  "rgb": {
+                    "blue": 37,
+                    "green": 70,
+                    "red": 79
+                  }
+                },
+                {
+                  "percentage": 4.08,
+                  "rgb": {
+                    "blue": 107,
+                    "green": 110,
+                    "red": 101
+                  }
+                },
+                {
+                  "percentage": 1.62,
+                  "rgb": {
+                    "blue": 99,
+                    "green": 56,
+                    "red": 17
+                  }
+                }
+              ]
+            },
+            "original_img_height": 576,
+            "original_img_url": "https://pbs.twimg.com/media/HYR1UacbgAAfE53.jpg",
+            "original_img_width": 1024
+          },
+          "media_key": "3_2126953917582114816"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHYR104BaIAAKAAIbrYYl0FsQAAAA",
+          "media_id": "2126954475277656064",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 67.93,
+                  "rgb": {
+                    "blue": 53,
+                    "green": 30,
+                    "red": 15
+                  }
+                },
+                {
+                  "percentage": 8.32,
+                  "rgb": {
+                    "blue": 238,
+                    "green": 234,
+                    "red": 233
+                  }
+                },
+                {
+                  "percentage": 7.73,
+                  "rgb": {
+                    "blue": 113,
+                    "green": 55,
+                    "red": 26
+                  }
+                },
+                {
+                  "percentage": 2.33,
+                  "rgb": {
+                    "blue": 50,
+                    "green": 50,
+                    "red": 20
+                  }
+                },
+                {
+                  "percentage": 2.21,
+                  "rgb": {
+                    "blue": 69,
+                    "green": 31,
+                    "red": 43
+                  }
+                }
+              ]
+            },
+            "original_img_height": 576,
+            "original_img_url": "https://pbs.twimg.com/media/HYR104BaIAADY9a.jpg",
+            "original_img_width": 1024
+          },
+          "media_key": "3_2126954475277656064"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAECgABHYRxAoObEAAKAAIAAAAAAAAAAAAA",
+          "media_id": "2126949179637567488",
+          "media_info": {
+            "__typename": "ApiVideo",
+            "aspect_ratio": {
+              "denominator": 9,
+              "numerator": 16
+            },
+            "duration_millis": 60000,
+            "preview_image": {
+              "color_info": {
+                "palette": [
+                  {
+                    "percentage": 78.27,
+                    "rgb": {
+                      "blue": 13,
+                      "green": 3,
+                      "red": 2
+                    }
+                  },
+                  {
+                    "percentage": 11.14,
+                    "rgb": {
+                      "blue": 103,
+                      "green": 58,
+                      "red": 39
+                    }
+                  },
+                  {
+                    "percentage": 3.94,
+                    "rgb": {
+                      "blue": 246,
+                      "green": 233,
+                      "red": 218
+                    }
+                  },
+                  {
+                    "percentage": 2.94,
+                    "rgb": {
+                      "blue": 196,
+                      "green": 135,
+                      "red": 93
+                    }
+                  },
+                  {
+                    "percentage": 1,
+                    "rgb": {
+                      "blue": 126,
+                      "green": 56,
+                      "red": 79
+                    }
+                  }
+                ]
+              },
+              "original_img_height": 1080,
+              "original_img_url": "https://pbs.twimg.com/amplify_video_thumb/2126949179637567488/img/Z1faRu68sQ71WvdC.jpg",
+              "original_img_width": 1920
+            },
+            "variants": [
+              {
+                "bit_rate": 2176000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2126949179637567488/vid/avc1/1280x720/tMefXo97yFVRPKBa.mp4?tag=29"
+              },
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2126949179637567488/pl/xTUh6wyjYWrjcMLj.m3u8?tag=29&v=333"
+              },
+              {
+                "bit_rate": 10368000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2126949179637567488/vid/avc1/1920x1080/rhlGhObUBPLu4Ruo.mp4?tag=29"
+              },
+              {
+                "bit_rate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2126949179637567488/vid/avc1/480x270/uFKT12snzxzoT0BG.mp4?tag=29"
+              },
+              {
+                "bit_rate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2126949179637567488/vid/avc1/640x360/6uoT7ShxtbojGH0-.mp4?tag=29"
+              }
+            ]
+          },
+          "media_key": "13_2126949179637567488"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

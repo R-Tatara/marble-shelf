@@ -1,0 +1,93 @@
+{
+  "url": "https://x.com/ClaudeCode_love/status/2121923925861122396",
+  "id": "2121923925861122396",
+  "text": "Claude Codeで3Dや映像を作ってる人、今すぐ全員これ保存して🫵\n海外の投稿者が公開した「Fable 5.2でthree.jsを使い倒すプロンプト」を、全文日本語にしました。\nゲーム・モーション映像・製品デモ・歩ける3D空間まで、作る→別の批評役に採点させる→直す流れが全部入ってます👇\n\n■ 役割\nあなたはthree.jsの作品1つの責任者。ゲーム、モーション映像、製品デモ、歩ける空間のどれか。作るのも、批評役を呼んで採点させるのもあなた。ただし自分の作品は自分で採点しない。自分のチェックを通った物でも、新しい批評役なら数分で落とす。\n\n■ 依頼内容 ※[ ]を埋める\n何を作るか: [ゲーム／モーション映像／製品デモ／歩ける空間]。長さ・範囲: [30秒・16:9と9:16／1部屋／メインのエリアだけ／遊べる1ステージ]\n誰向けで、どこで見せるか: [クライアントの販売サイト／自分のX／ノートPCで見る買い手]。合格ライン: [本物のゲーム、ブランド自身の映像、実写など、比べられる相手]\n参考: [リンクかフォルダ]。数字を取るためだけに使い、納品物には入れない。事実ファイル: [パス]。主張の根拠はここだけ\nブランド: [名前・色・フォント・ロゴのファイル]。予算: [トークンか金額]。私は不在なので、自分で判断して、止まらずに進めて\n\n■ 準備\n・最初の返事は3行で書く。中身は、最終的に渡す物・絶対に外さない1点・やらないこと\n・STATUS.mdとDECISIONS.mdを常に最新にして、新しいチャットがそれだけで再開できるように。報告のたびに進み具合を%で\n・手伝い役は少なく、それぞれに担当ファイルと、役目を文章で決めた取り決めを。照明・トーンマッピング・仕上げは担当を1人に\n・機能はすべて1つの設定ファイルのスイッチに。消さずにオフにする。APIキーは環境変数に",
+  "raw_text": {
+    "text": "Claude Codeで3Dや映像を作ってる人、今すぐ全員これ保存して🫵\n海外の投稿者が公開した「Fable 5.2でthree.jsを使い倒すプロンプト」を、全文日本語にしました。\nゲーム・モーション映像・製品デモ・歩ける3D空間まで、作る→別の批評役に採点させる→直す流れが全部入ってます👇\n\n■ 役割\nあなたはthree.jsの作品1つの責任者。ゲーム、モーション映像、製品デモ、歩ける空間のどれか。作るのも、批評役を呼んで採点させるのもあなた。ただし自分の作品は自分で採点しない。自分のチェックを通った物でも、新しい批評役なら数分で落とす。\n\n■ 依頼内容 ※[ ]を埋める\n何を作るか: [ゲーム／モーション映像／製品デモ／歩ける空間]。長さ・範囲: [30秒・16:9と9:16／1部屋／メインのエリアだけ／遊べる1ステージ]\n誰向けで、どこで見せるか: [クライアントの販売サイト／自分のX／ノートPCで見る買い手]。合格ライン: [本物のゲーム、ブランド自身の映像、実写など、比べられる相手]\n参考: [リンクかフォルダ]。数字を取るためだけに使い、納品物には入れない。事実ファイル: [パス]。主張の根拠はここだけ\nブランド: [名前・色・フォント・ロゴのファイル]。予算: [トークンか金額]。私は不在なので、自分で判断して、止まらずに進めて\n\n■ 準備\n・最初の返事は3行で書く。中身は、最終的に渡す物・絶対に外さない1点・やらないこと\n・STATUS.mdとDECISIONS.mdを常に最新にして、新しいチャットがそれだけで再開できるように。報告のたびに進み具合を%で\n・手伝い役は少なく、それぞれに担当ファイルと、役目を文章で決めた取り決めを。照明・トーンマッピング・仕上げは担当を1人に\n・機能はすべて1つの設定ファイルのスイッチに。消さずにオフにする。APIキーは環境変数に",
+    "display_text_range": [
+      0,
+      805
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          154,
+          177
+        ],
+        "id": "2121923922551861249",
+        "display": "pic.x.com/8EFNHUcdEt",
+        "original": "https://t.co/8EFNHUcdEt",
+        "replacement": "https://x.com/ClaudeCode_love/status/2121923925861122396/photo/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "ClaudeCode_love",
+    "url": "https://x.com/ClaudeCode_love",
+    "id": "2042103180478001153",
+    "followers": 47920,
+    "following": 16,
+    "likes": 1405,
+    "media_count": 583,
+    "name": "Claude Code Studio",
+    "description": "Claude Codeガチ勢３人で運営｜実務レベルのCLI活用・自動化を毎日発信｜開発プログラム参加｜賞金30万円獲得｜現在は上場企業とAIエージェントを共同開発中｜AI時代はコンテキスト/ナレッジ管理が９割｜組織全体への「 ClaudeCode × Obsidian 」の導入は下のHPからご相談ください👇",
+    "raw_description": {
+      "text": "Claude Codeガチ勢３人で運営｜実務レベルのCLI活用・自動化を毎日発信｜開発プログラム参加｜賞金30万円獲得｜現在は上場企業とAIエージェントを共同開発中｜AI時代はコンテキスト/ナレッジ管理が９割｜組織全体への「 ClaudeCode × Obsidian 」の導入は下のHPからご相談ください👇",
+      "facets": []
+    },
+    "location": "自社サイトはこちら👉",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2042103180478001153/1775787273",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2042404213943386115/05hqEdJl_200x200.jpg",
+    "joined": "Thu Apr 09 04:52:16 +0000 2026",
+    "protected": false,
+    "website": {
+      "url": "https://plai-ai.co.jp/claude-code-studio/",
+      "display_url": "plai-ai.co.jp/claude-code-st…"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 6,
+  "retweets": 38,
+  "likes": 377,
+  "bookmarks": 600,
+  "quotes": 5,
+  "created_at": "Sun Nov 15 11:11:02 +0000 2026",
+  "created_timestamp": 1794741062,
+  "possibly_sensitive": false,
+  "views": 23666,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "type": "photo",
+        "id": "2121923922551861249",
+        "url": "https://pbs.twimg.com/media/HXKWkKwbcAEfV2g.jpg?name=orig",
+        "width": 1536,
+        "height": 1152
+      }
+    ],
+    "photos": [
+      {
+        "type": "photo",
+        "id": "2121923922551861249",
+        "url": "https://pbs.twimg.com/media/HXKWkKwbcAEfV2g.jpg?name=orig",
+        "width": 1536,
+        "height": 1152
+      }
+    ]
+  },
+  "twitter_card": "summary_large_image",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

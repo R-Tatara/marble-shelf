@@ -5,7 +5,7 @@
 import { existsSync, mkdirSync, readdirSync, writeFileSync, renameSync } from 'node:fs';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { readJson, root } from './lib.mjs';
+import { readJson, root, sources } from './lib.mjs';
 import { pickMp4 } from './media-url.mjs';
 
 const run = promisify(execFile);
@@ -39,11 +39,12 @@ const tilesOf = (id) => [...new Set(readJson('data/skills.json', []).flatMap((s)
 
 const jobs = readdirSync(root + 'data/posts').flatMap((f) => {
   const post = readJson('data/posts/' + f);
-  return (post.media?.all ?? []).map((m, i) => ({ key: `${post.id}-${i}`, m, start: curation[post.id]?.clipStart ?? 0,
-    grid: curation[post.id]?.grid, tiles: i === 0 ? tilesOf(post.id) : [] }));
+  const c = curation[post.id] ?? {};
+  return sources(post, c.quote).flatMap(({ post: p, media }) => media.map((m, n) => ({ key: `${p.id}-${n}`, m,
+    start: p === post ? c.clipStart ?? 0 : 0, grid: c.grid, tiles: p === post && n === 0 ? tilesOf(post.id) : [] })));
 });
 const failed = [];
-const x264 = ['-an', '-c:v', 'libx264', '-crf', '27', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'];
+const x264 = ['-an', '-c:v', 'libx264', '-crf', '27', '-maxrate', '450k', '-bufsize', '900k', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'];
 const posterOf = (clip, file) => ff(['-i', clip, '-frames:v', '1', '-c:v', 'libwebp', '-quality', '80'], file);
 const work = async ({ key, m, start, grid, tiles }) => {
   for (const t of tiles) {

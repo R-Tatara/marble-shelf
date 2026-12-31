@@ -9,7 +9,8 @@
         "図解・表",
         "ダッシュボード",
         "入力部品",
-        "進捗表示"
+        "進捗表示",
+        "アイコン"
       ]
     },
     {
@@ -20,7 +21,8 @@
         "LP・サイト",
         "商品・料金ページ",
         "資料・スライド",
-        "動画制作"
+        "動画制作",
+        "AIの作業環境"
       ]
     },
     {
@@ -29,11 +31,14 @@
       "tags": [
         "ホバー",
         "ドラッグ",
+        "画面遷移",
         "モーション",
         "カメラワーク",
+        "3D",
         "光・立体感",
         "配色",
-        "情報整理"
+        "情報整理",
+        "デザイン原則"
       ]
     },
     {
@@ -42,12 +47,161 @@
       "tags": [
         "Skill",
         "見本集・ライブラリ",
+        "ツール集",
         "コード付き",
         "Canvas・WebGPU"
       ]
     }
   ],
   "posts": {
+    "2128862314304823655": {
+      "title": "AIにダサいUIを作らせない言葉12語",
+      "url": "https://x.com/vineerpasam/status/2128862314304823655",
+      "text": "I have been collecting the words that stop AI from building ugly UIs",
+      "author": "Vineer",
+      "handle": "vineerpasam",
+      "date": "2026-12-04",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-0-s.webp",
+          "full": "media/2128862314304823655-0.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-1-s.webp",
+          "full": "media/2128862314304823655-1.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-2-s.webp",
+          "full": "media/2128862314304823655-2.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-3-s.webp",
+          "full": "media/2128862314304823655-3.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-4-s.webp",
+          "full": "media/2128862314304823655-4.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-5-s.webp",
+          "full": "media/2128862314304823655-5.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-6-s.webp",
+          "full": "media/2128862314304823655-6.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-7-s.webp",
+          "full": "media/2128862314304823655-7.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-8-s.webp",
+          "full": "media/2128862314304823655-8.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-9-s.webp",
+          "full": "media/2128862314304823655-9.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-10-s.webp",
+          "full": "media/2128862314304823655-10.webp",
+          "w": 2400,
+          "h": 3000
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128862314304823655-11-s.webp",
+          "full": "media/2128862314304823655-11.webp",
+          "w": 2400,
+          "h": 3000
+        }
+      ]
+    },
+    "2128624370528465063": {
+      "title": "自分を維持するセカンドブレインの部品15件：自動で読み、リンクし、更新するvaultの地図",
+      "url": "https://x.com/imryven/status/2128624370528465063",
+      "text": "This is f*cking gold, 15 repos that turn your notes into a second brain that keeps itself up to date\n\nyou stop filing notes. the AI reads, links and updates them for you\n\nthe idea in 3 steps:\n→ drop in anything: articles, PDFs, chats\n→ the agent files it and links it into one graph\n→ you ask a question, it answers from your own notes\n\na second brain you maintain by hand dies in 3 months. one that maintains itself doesn't\n\n15 repos, from simple to advanced. start here ↓\n\nvault that maintains itself:\n\n-> claude-obsidian (by AgriciDaniel)\ndrop any source, Claude reads, links and files it into one graph of plain Markdown (16.9K stars)\nhttp://github.com/AgriciDaniel/claude-obsidian\n\n-> obsidian-second-brain (by eugeniughelbur)\npersistent memory for Claude Code, Codex and other agents, stored in your vault (5.5K stars)\nhttp://github.com/eugeniughelbur/obsidian-second-brain\n\n-> karpathy-llm-wiki (by Astro-Han)\nthe LLM Wiki pattern as one skill: ingest, compile, query, lint (2.2K stars)\nhttp://github.com/Astro-Han/karpathy-llm-wiki\n\n-> obsidian-claude-pkm (by ballred)\na ready PKM setup for Obsidian with Claude Code skills (1.9K stars)\nhttp://github.com/ballred/obsidian-claude-pkm\n\n-> second-brain-os (by undefined-ui)\nfull guide, starter vault, agent skills and scripts (1.1K stars)\nhttp://github.com/undefined-ui/second-brain-os\n\n-> second-brain (by NicholasSpisak)\ndrop sources in a folder, the LLM compiles them into a wiki you browse in Obsidian (792 stars)\nhttp://github.com/NicholasSpisak/second-brain\n\n-> open-second-brain (by itechmeat)\nlocal-first memory in your vault, nightly passes turn repeated corrections into preferences (638 stars)\nhttp://github.com/itechmeat/open-second-brain\n\nmemory for your agents:\n\n-> basic-memory (by basicmachines-co)\na local MCP server whose memory is plain Markdown that reads and writes Obsidian vaults (4.4K stars)\nhttp://github.com/basicmachines-co/basic-memory\n\n-> mem0 (by mem0ai)\na memory layer for agents, the most popular in its class (65K stars)\nhttp://github.com/mem0ai/mem0\n\n-> letta (by letta-ai)\nagents with long-term memory that learn over time (25K stars)\nhttp://github.com/letta-ai/letta\n\n-> hindsight (by vectorize-io)\nagent memory that combines vector search and relationships (23.5K stars)\nhttp://github.com/vectorize-io/hindsight\n\nsearch and graph:\n\n-> khoj (by khoj-ai)\na self-hosted second brain: ask questions over your notes and files (34K+ stars)\nhttp://github.com/khoj-ai/khoj\n\n-> graphiti (by getzep)\na knowledge graph that tracks how facts change over time (31K stars)\nhttp://github.com/getzep/graphiti\n\n-> cognee (by topoteretes)\ngraph plus vector memory in one (31K stars)\nhttp://github.com/topoteretes/cognee\n\n-> LightRAG (by HKUDS)\ngraph-based retrieval over your own documents\nhttp://github.com/HKUDS/LightRAG\n\nstart with the first one, add the rest when you hit a wall. a second brain you don't build in a week is one you never use\n\nsave it so you don't lose it",
+      "author": "Ryven",
+      "handle": "imryven",
+      "date": "2026-12-03",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2128624370528465063-0.webp",
+          "clip": "media/2128624370528465063-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/720x900/yCtq7f7E8tb6cDl3.mp4?tag=29",
+          "w": 2160,
+          "h": 2700
+        }
+      ]
+    },
+    "2128622450447364464": {
+      "title": "Anthropic公式リポジトリ7件：本家のClaude Codeセットアップ一式を設計参考に",
+      "url": "https://x.com/danikkk_wqs/status/2128622450447364464",
+      "text": "This is f*cking wild, the Claude Code setups Anthropic's team uses internally went public 5 days ago, and almost nobody has found them yet\n\n7 free repos, 310K+ stars ↓\n\nClaude Code Playground (just dropped)\nthe configs, hooks and workflows Anthropic's own people actually use, copy one and skip the blank page\nhttp://github.com/anthropics/claude-code-playground\n\nSkills (201.9K stars)\nthe exact skills Claude uses to make Word docs, PDFs, slides and spreadsheets\nhttp://github.com/anthropics/skills\n\nClaude Plugins Official (48.8K stars)\nAnthropic's official plugin directory, every plugin installs with one command\nhttp://github.com/anthropics/claude-plugins-official\n\nFinancial Services (41.1K stars)\nready-made agents for equity research, banking and wealth management, the work junior analysts get hired for\nhttp://github.com/anthropics/financial-services\n\nClaude Quickstarts (17.9K stars)\nready-to-deploy apps, from a support bot to a financial data analyst, fork one and ship it\nhttp://github.com/anthropics/claude-quickstarts\n\nSecurity Review (6.7K stars)\nClaude checks every pull request for security holes before it ships\nhttp://github.com/anthropics/claude-code-security-review\n\nLaunch Your Agent (1K stars)\ninterviews you about your idea, then launches your agent in Anthropic's cloud, so it keeps running even with your laptop closed\nhttp://github.com/anthropics/launch-your-agent\n\nAnthropic's team never starts from an empty chat, so why do you?\n\nsave it, copy their setup tonight and make it yours",
+      "author": "Brucky",
+      "handle": "danikkk_wqs",
+      "date": "2026-12-03",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2128622450447364464-0.webp",
+          "clip": "media/2128622450447364464-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/720x900/owkgvjYLD5AT_S-i.mp4?tag=29",
+          "w": 1080,
+          "h": 1350
+        }
+      ]
+    },
+    "2128270720874758226": {
+      "title": "MuseでUI/UXを作るためのGitHubツール17点：工程順の道具箱リスト",
+      "url": "https://x.com/okapi_fukugyo/status/2128270720874758226",
+      "text": "MuseでUI/UXデザインをするなら、この17個を入れておけばだいたい作れる。\n\n全部GitHubで無料公開。\n\n01 UI UX Pro Max → デザインシステムを自動で作る\nhttp://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n02 Excalidraw → 手描き風のワイヤーフレーム\nhttp://github.com/excalidraw/excalidraw\n\n03 shadcn/ui → 完成済みの部品を自分好みに直す\nhttp://github.com/shadcn-ui/ui\n\n04 Radix UI → 誰でも操作しやすい部品\nhttp://github.com/radix-ui/primitives\n\n05 Tailwind CSS → 画面サイズに合わせたレイアウト\nhttp://github.com/tailwindlabs/tailwindcss\n\n06 Lucide → 線のそろったアイコン\nhttp://github.com/lucide-icons/lucide\n\n07 Motion → レイアウトと操作の動き\nhttp://github.com/motiondivision/motion\n\n08 Magic UI → 光る枠などの動くUI\nhttp://github.com/magicuidesign/magicui\n\n09 Floating UI → ツールチップやポップアップの位置合わせ\nhttp://github.com/floating-ui/floating-ui\n\n10 cmdk → 検索できるコマンドメニュー\nhttp://github.com/dip/cmdk\n\n11 Sonner → トースト通知\nhttp://github.com/emilkowalski/sonner\n\n12 Embla Carousel → スワイプできるギャラリー\nhttp://github.com/davidjerleke/embla-carousel\n\n13 dnd kit → カードをドラッグで並べ替え\nhttp://github.com/clauderic/dnd-kit\n\n14 Recharts → 動くグラフ\nhttp://github.com/recharts/recharts\n\n15 Storybook → 部品の状態を一覧で確認\nhttp://github.com/storybookjs/storybook\n\n16 axe-core → アクセシビリティの問題を見つける\nhttp://github.com/dequelabs/axe-core\n\n17 Playwright → 複数のブラウザでテスト\nhttp://github.com/microsoft/playwright\n\n構想 → 試作 → 組み立て → 動き → 検証 → 公開。\n\nあとで使うので保存推奨。\n\nそして、『Muse』の力を最大限に引き出すにはこちら👇\nhttps://x.com/okapi_fukugyo/status/2127009714898669758?a=FVGbjiDV77BOrMFCwtE&s=46\n※先行公開は期限があるのでお早めに",
+      "author": "おかぴ🦒⚡️｜AIニュース解説",
+      "handle": "okapi_fukugyo",
+      "date": "2026-12-02",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2128270720874758226-0.webp",
+          "clip": "media/2128270720874758226-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2128270679057584129/vid/avc1/720x900/mIzuLEbuD54ZX8Lh.mp4?tag=29",
+          "w": 1080,
+          "h": 1350
+        }
+      ]
+    },
     "2128274277086704089": {
       "title": "ホバーの動き16選と待ち時間の見せ方16選：困りごとをパターン名で頼む辞典の追加分",
       "url": "https://x.com/ClaudeCode_UT/status/2128274277086704089",
@@ -66,6 +220,124 @@
         }
       ]
     },
+    "2128263582370652537": {
+      "title": "引用元の投稿",
+      "url": "https://x.com/UT_Codex/status/2128263582370652537",
+      "text": "これが欲しかった。。。\nCodexでアプリ画面を作るときに\n「読み込みをいい感じにして」で\nうまくいかないなら、待ち時間の見せ方の名前で頼むのがコツ。\n\n・AIの返事が全部そろうまで画面が真っ白 → 「AIの返事はストリーミング表示でできた所から流して出して」\n・保存ボタンを押してから反映まで毎回待たされる → 「追加は楽観的更新で押した瞬間に一覧へ足して、失敗した時だけ戻して」\n・動画の書き出しがいつ終わるか分からず閉じられる → 「書き出し中は残り時間の表示で残りの秒数を出して」\n\nAIにそのまま送れる\n「待ち時間がつらくない動き16選」を\n見本付きで動画にまとめました。\n\n試してみてください❗️",
+      "author": "東大Codex研究所",
+      "handle": "UT_Codex",
+      "date": "2026-12-02",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2128263582370652537-0.webp",
+          "clip": "media/2128263582370652537-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2128263570072965120/vid/avc1/720x900/EEseLW-MWnXSk0WY.mp4?tag=16",
+          "w": 1080,
+          "h": 1350
+        }
+      ]
+    },
+    "2128226433356927211": {
+      "title": "Obsidian CEOの個人ノートシステム一式：本人のvault構成と公式ツール8リポジトリ",
+      "url": "https://x.com/yurshevv/status/2128226433356927211",
+      "text": "Obsidian's CEO put his personal note-taking system on github. 8 repos. 82K+ stars combined. 2 are his own vault and theme, 6 are official Obsidian tools\n\nmost people spend months tweaking their vault. kepano put his working setup online for free\n\n1. kepano-obsidian. 6.3K stars\nthe folder structure and rules he actually uses. skip the trial and error\nhttps://github.com/kepano/kepano-obsidian\n\n2. obsidian-skills. 53.4K stars\nskills that let Claude Code write, link and organize notes in your vault\nhttps://github.com/obsidianmd/obsidian-skills\n\n3. Minimal. 5.4K stars\nthe theme he designed himself. cleanest look for Obsidian\nhttps://github.com/kepano/obsidian-minimal\n\n4. Importer. 1.7K stars\nmigrate notes from Notion, Evernote and 10+ apps\nhttps://github.com/obsidianmd/obsidian-importer\n\n5. Web Clipper. 5.5K stars\nany article becomes a note with one click\nhttps://github.com/obsidianmd/obsidian-clipper\n\n6. JSON Canvas. 3.9K stars\ninfinite canvases in an open format, no app lock-in\nhttps://github.com/obsidianmd/jsoncanvas\n\n7. Obsidian Help. 1.9K stars\nthe official documentation inside your vault\nhttps://github.com/obsidianmd/obsidian-help\n\n8. Sample Plugin. 4.6K stars\nthe official template for building your own plugin\nhttps://github.com/obsidianmd/obsidian-sample-plugin\n\nthe vault he uses daily is in repo 1. the Claude integration is in repo 2. start there",
+      "author": "yurshev",
+      "handle": "yurshevv",
+      "date": "2026-12-02",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2128226433356927211-0.webp",
+          "clip": "media/2128226433356927211-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2128225981047484416/vid/avc1/720x900/qlcwTm2jXblDE-2F.mp4?tag=29",
+          "w": 1080,
+          "h": 1350
+        }
+      ]
+    },
+    "2128178915848106203": {
+      "title": "Addy Osmaniの個人ワークフロー9件とされる画像集と、大手11社のDESIGN.md（未検証）",
+      "url": "https://x.com/Av1dlive/status/2128178915848106203",
+      "text": "holy f*ck… Addy Osmani, member of technical staff at Anthropic, just dropped 9 of his PERSONAL agentic workflows for Opus 5.5 and Fable 5.2\n\nthis is pure f*cking gold\n\n99% of people use Claude Code at 2% of its power… these 9 unlock the other 98%\n\nNo coding. Just paste.\nTime needed: 2 minutes\nActions: send the 9 pages to Claude Code\n\nI am begging you, don't run another agent until you've sent this to yours.\n\nSteal this before everyone starts using it:",
+      "author": "Avid",
+      "handle": "Av1dlive",
+      "date": "2026-12-02",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-0-s.webp",
+          "full": "media/2128178915848106203-0.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-1-s.webp",
+          "full": "media/2128178915848106203-1.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-2-s.webp",
+          "full": "media/2128178915848106203-2.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-3-s.webp",
+          "full": "media/2128178915848106203-3.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-4-s.webp",
+          "full": "media/2128178915848106203-4.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-5-s.webp",
+          "full": "media/2128178915848106203-5.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-6-s.webp",
+          "full": "media/2128178915848106203-6.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-7-s.webp",
+          "full": "media/2128178915848106203-7.webp",
+          "w": 892,
+          "h": 4096
+        },
+        {
+          "type": "photo",
+          "thumb": "media/2128178915848106203-8-s.webp",
+          "full": "media/2128178915848106203-8.webp",
+          "w": 892,
+          "h": 4096
+        }
+      ]
+    },
+    "2128139641991897246": {
+      "title": "作例としての解説動画：抽象的な階層モデルを短尺アニメーションで辿らせる形式",
+      "url": "https://x.com/sakhil_ai/status/2128139641991897246",
+      "text": "",
+      "author": "sakhil_ai",
+      "handle": "sakhil_ai",
+      "media": [],
+      "missing": true
+    },
     "2127918634324635872": {
       "title": "ドラッグが気持ちよくなる動き16選：困りごとからパターン名でAIに指示する",
       "url": "https://x.com/UT_Codex/status/2127918634324635872",
@@ -81,6 +353,66 @@
           "full": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/720x900/RFVi44JdHuDYE1Xb.mp4?tag=16",
           "w": 1080,
           "h": 1350
+        }
+      ]
+    },
+    "2127870355737817511": {
+      "title": "画面が切り替わる動き100選：困りごとからパターン名でCodexに指示する",
+      "url": "https://x.com/Codex_jisen/status/2127870355737817511",
+      "text": "これまじで欲しかった🥹\n\nCodexでアプリを作ってて、\n「画面をいい感じに切り替えて」だと伝わらないときは、動きの名前まで入れて頼むのがコツ。\n\n・どの写真を開いたか見失う →「共有要素遷移で、タップした写真をそのまま詳細画面まで拡大して」\n・詳細を開くたびに一覧に戻るのが面倒 →「ボトムシートで、一覧を残したまま下から詳細を出して」\n・入力があと何回あるか分からない →「ステッパーで、全3ステップの今どこかを見せて」\n\nそのままCodexに送れる指示つきで「画面が切り替わる動き100選」をにまとめました。\n\n保存してください✅",
+      "author": "CodeX 実践塾",
+      "handle": "Codex_jisen",
+      "date": "2026-12-01",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2127870355737817511-0.webp",
+          "clip": "media/2127870355737817511-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2127810004837449728/vid/avc1/720x900/LFpLYDHn55GrjPkO.mp4?tag=29",
+          "w": 1200,
+          "h": 1500
+        },
+        {
+          "type": "video",
+          "poster": "media/2127870355737817511-1.webp",
+          "clip": "media/2127870355737817511-1.mp4",
+          "full": "https://video.twimg.com/amplify_video/2127810004841562112/vid/avc1/720x900/KVSYAitpXjFrIo61.mp4?tag=29",
+          "w": 1200,
+          "h": 1500
+        },
+        {
+          "type": "video",
+          "poster": "media/2127870355737817511-2.webp",
+          "clip": "media/2127870355737817511-2.mp4",
+          "full": "https://video.twimg.com/amplify_video/2127810004837404672/vid/avc1/720x900/K_NxiDRujWPZSbXC.mp4?tag=29",
+          "w": 1200,
+          "h": 1500
+        },
+        {
+          "type": "video",
+          "poster": "media/2127870355737817511-3.webp",
+          "clip": "media/2127870355737817511-3.mp4",
+          "full": "https://video.twimg.com/amplify_video/2127810004829032448/vid/avc1/720x900/kEc2tQO6Z4NwOuul.mp4?tag=29",
+          "w": 1200,
+          "h": 1500
+        }
+      ]
+    },
+    "2083128501402828858": {
+      "title": "Google Fontsのアイコン集を、URLでClaudeに指定して使わせる",
+      "url": "https://x.com/sho_ai_magic/status/2083128501402828858",
+      "text": "生成AIでアプリやスライドを作る人増えていると思いますが、Google Fontsのアイコン集が使いやすくてオススメです。\n\nClaudeにURL教えて、ここのアイコン使うように指示するだけ。\n\nこれが無料で使えるなんてGoogleありがとう",
+      "author": "ショウ｜生成AI活用",
+      "handle": "sho_ai_magic",
+      "date": "2026-07-31",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2083128501402828858-0.webp",
+          "clip": "media/2083128501402828858-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2083128481081393152/vid/avc1/1180x762/y8RJgDP2P_WrHO1y.mp4?tag=29",
+          "w": 1180,
+          "h": 762
         }
       ]
     },
@@ -120,6 +452,95 @@
         }
       ]
     },
+    "2093820993236005271": {
+      "title": "Appleのヒューマンインターフェイスガイドライン：生成UIの「イマイチ」を直す基準",
+      "url": "https://x.com/kawai_design/status/2093820993236005271",
+      "text": "UIデザインにこだわりたい人は\n無料で読めるこのガイドを読もう。\n\nApple が公開している「ヒューマンインターフェイスガイドライン」がボリューム満点かつ美しい画面でUIデザインを学ぶことができます。\n\nAIの生成が何だかイマイチ、と感じた瞬間はチャンス。このガイドを活用してブラッシュアップできるかもしれません。いきなり生成される前に、まずは眺めてみるだけでも楽しいです。",
+      "author": "KAWAI",
+      "handle": "kawai_design",
+      "date": "2026-08-29",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2093820993236005271-0.webp",
+          "clip": "media/2093820993236005271-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2093697461554692096/vid/avc1/742x720/gKYDzmEr9ex7TZPl.mp4?tag=29",
+          "w": 2060,
+          "h": 1994
+        }
+      ]
+    },
+    "2093871600739455294": {
+      "title": "リッチなUI集と「アニメーションの指示は詰めると時間がかかる」という観察",
+      "url": "https://x.com/kgsi/status/2093871600739455294",
+      "text": "最近よく見るリッチなUI集だけど、動きのセンスが良い。\nAIで簡単に作れる...とは言いつつ、アニメーションの指示などを細かく突き詰めていくと、かなり時間を使うし、パーツによってはセンスが問われるので、時短や参考デザインとしても使える。\n",
+      "author": "こぎそ / Kogiso",
+      "handle": "kgsi",
+      "date": "2026-08-30",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2093871600739455294-0.webp",
+          "clip": "media/2093871600739455294-0.mp4",
+          "full": "https://video.twimg.com/ext_tw_video/2093442502195834880/pu/vid/avc1/1040x720/bmxzwJms_liVpOiW.mp4?tag=12",
+          "w": 1560,
+          "h": 1080
+        }
+      ]
+    },
+    "2099855757600756008": {
+      "title": "Inspo：実在832サイトのデザインをエージェントから引けるMCPサーバー",
+      "url": "https://x.com/Codestudiopjbk/status/2099855757600756008",
+      "text": "【もはや事件】\n実在する832サイト分のデザインを、CodexやClaude Codeから直接引ける\nMCPサーバーが公開された😳\nhttps://x.com/nutlope/status/2099547343112564921/video/1\nその名も\nーーー Inspo\nこれ何がヤバいかというと👇\n・実際に公開されている832サイト・2,320ページを収録\n・フォント、配色、レイアウトの組み方まで引ける\n・パソコン版とスマホ版の画面をペアで持っている\n・「こんなLPを作りたい」と頼むと、参考5件と配色案をまとめて返す\n・MCPなのでCodex / Claude Code / Cursorから使える\n・読み取り専用、公開サーバーは無料で登録もいらない\n・npx -y inspo-mcp install で手元のAIツールを見つけて自動設定\nこれまでのAIエージェント👇\n「コードは書ける。でもデザインがそれっぽいだけ」\nでもInspoは違う。\n実在する832サイトの画面データを\nCodexが書く前に参照できる。\n「こんな雰囲気で」と頼むだけで、実在サイトの型を引いてくる。\nつまり\n・ランディングページ\n・料金ページ\n・スマホで見たときのレイアウト\n全部が「実際に出ているサイト」基準になる。\nつまり「AIのデザインはそれっぽいだけ」という前提が根本から変わる。\nしかもこれ、有料SaaSじゃない。\nMITライセンスのOSSで出てくる2026年、\n正直どうかしてる（最大級の賛辞）。\nAIエージェントの弱点だった\"見た目\"がかなり埋まる。\nCodexで画面まで作ってる人、これ入れない理由がない。\nCodexの基本から押さえたい人は、この記事が一番早いです。\nこの下の記事を読むと理解が一気に深まる。マジでおすすめ👇",
+      "author": "Codex Studio",
+      "handle": "Codestudiopjbk",
+      "date": "2026-09-15",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2099855757600756008-0.webp",
+          "clip": "media/2099855757600756008-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1280x720/u8qgUTp237FBVovu.mp4?tag=29",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    "2112101526336364705": {
+      "title": "AIサイトを退屈にしないデザイン参照ツール10点",
+      "url": "https://x.com/VullnetAdemaj/status/2112101526336364705",
+      "text": "Tired of boring AI websites, save these 10 tools 👇\n\n1. http://modulify.ai/templates — Free website templates\n2. http://motionin.design — Motion design inspiration\n3. http://landdding.com — Landing page references\n4. http://wonderlist.design — Premium Figma designs\n5. http://iconly.design — App & web icons\n6. http://fontinlogo.com — Fonts behind iconic logos\n7. http://on.design — Design community\n8. http://godly.website — Award-winning websites\n9. http://60fps.design — Mobile UI animations\n10. http://footer.design — Footer inspiration\n\nStop starting from scratch. Build smarter. ⚡",
+      "author": "Vullnet Ademaj",
+      "handle": "VullnetAdemaj",
+      "date": "2026-10-19",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2112101526336364705-0.webp",
+          "clip": "media/2112101526336364705-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2112101388628979712/vid/avc1/1280x720/tJMfEZPuFirfnfzC.mp4?tag=29",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    "2108616740846420354": {
+      "title": "Opus 5.5でモーション制作を回し、20秒ローンチクリップを売るオファーの作り方",
+      "url": "https://x.com/beamnxw/status/2108616740846420354",
+      "text": "Opus 5.5 can run a whole motion design studio\n\nSell a 20-second launch clip built from real product screens\n\nCopy the motion engineering prompts and delivery process\n\nBuild your offer before the next product launch ↓ https://x.com/i/article/2108585693232455681",
+      "author": "beamnxw",
+      "handle": "beamnxw",
+      "date": "2026-10-09",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2108616740846420354-0-s.webp",
+          "full": "media/2108616740846420354-0.webp",
+          "w": 1983,
+          "h": 793
+        }
+      ]
+    },
     "2111971505420841139": {
       "title": "AI Camera Movements：カメラワーク46種をサンプルとプロンプトで選ぶ",
       "url": "https://x.com/tkz_aiart/status/2111971505420841139",
@@ -156,6 +577,112 @@
         }
       ]
     },
+    "2113045870996578329": {
+      "title": "awesome-opus5-5-videos：完成動画と指示文が対になった703件の事例集",
+      "url": "https://x.com/ai_300/status/2113045870996578329",
+      "text": "これはヤバい…\n\nAI動画の「設計図」が大量公開された\nClaude Opus 5.5の作品集が登場\nプロンプト関連データは703件\n\nそのうち418本は再現動画まで公開\nこれ、映像制作の学び方が変わるレベル\n\n再現方法と公開サイトは👇　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　\n\n公開されたのはGitHubのリポジトリ\n「awesome-opus5-5-videos」\n\n海外で話題になったAI制作動画と\nその制作に使われた指示文を集めた資料\n\n驚くのは動画の完成度だけじゃない\n\n完成した映像と\n実際のプロンプトを確認できる\n\nしかも418本は再現版まで用意されている\n\n専用サイト「Skillry」を開くと\n作品がカテゴリ別に整理されている\n\n・モーショングラフィックス\n・解説アニメーション\n・リアルな3Dシーン\n・インタラクティブなゲーム\n\n使い方もシンプル\n\n① 気になる動画を選択する\n② オリジナルと再現版を比較する\n③ 公開されているプロンプトを確認\n④ Claude Codeに指示を渡す\n⑤ HTML形式のアニメーションを生成する\n\nここで重要なのが制作の仕組み\n\n一般的なAI動画生成とは違う\n\nClaude Opus 5.5が\nHTML・Canvas・SVG・Three.jsなどの\nコードを書いて映像表現を作り出す\n\nつまりAIが映像の設計から\nアニメーションの実装まで担当する\n\n完成したHTMLをブラウザで開けば\nコードで描かれたアニメーションが動く\n\n動画ファイルにする場合は\nその動きを画面収録すればいい\n\n従来なら人間が考えていた\n構成・演出・動き・実装の工程を\nAIと一緒に進められる\n\n例えば商品の紹介アニメーション\nサービスのプロモーション映像\n教育コンテンツの図解動画\nWebサイト用の3D演出など\n\n活用できる領域はかなり広い\n\nしかも優秀なのは\n完成作品だけでなく\n「どう指示したか」まで学べること\n\nプロンプトには一部未公開の箇所もあるが\n制作の発想や指示の組み立て方を研究できる\n\nゼロから試行錯誤する前に\n703件の事例からヒントを探せる\n\nAIを使った映像制作は\n編集スキルだけでなく\nAIへの指示力でも差がつく時代へ\n\nこのリポジトリは保存しておきたい\n\n▼ GitHub（公開リポジトリ）\nhttps://github.com/yihui-dev/awesome-opus5-5-videos\n\n▼ 418本の動画を比較できるサイト\nhttps://skillry.dev/ai-videos/opus-5-5",
+      "author": "鈴木@アナログ営業会社を100日後にAIで売上を300％にする人",
+      "handle": "ai_300",
+      "date": "2026-10-21",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2113045870996578329-0.webp",
+          "clip": "media/2113045870996578329-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2113045806509170688/vid/avc1/1338x720/yi22K_mt_h2yFvE-.mp4?tag=29",
+          "w": 2920,
+          "h": 1570
+        }
+      ]
+    },
+    "2109935491793760438": {
+      "title": "モーショングラフィックスのスキル・ツールを、作例付きで見せる収集サイト",
+      "url": "https://x.com/studio_yebisu/status/2109935491793760438",
+      "text": "最近アツいAIによる、モーショングラフィックス制作に関連するスキルやツールなどをまとめて、\n私の方でそれぞれのスキルを使って作例を作った上で、見やすくしたサイトを作りました。\n\nめちゃくちゃ直感的に用途がわかるかつ、対応のGitHubURLをお使いのAIにぶん投げて指示出すだけで、かなり狙ったグラフィックスが作れるので。\n活用してくれると嬉しいです。\n\n個人的にまとめときたかったっていう面が強いので、定期的に更新しようと思ってます。\nリプライから見てみてください。",
+      "author": "StudioYebisu",
+      "handle": "studio_yebisu",
+      "date": "2026-10-13",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2109935491793760438-0.webp",
+          "clip": "media/2109935491793760438-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2109894495173214208/vid/avc1/1280x720/qMJa7oQ6ik_zerlf.mp4?tag=29",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    "2115159545307619695": {
+      "title": "Bygga：IKEA組み立てを対話型3Dと音声で案内するOSS",
+      "url": "https://x.com/nutlope/status/2115159545307619695",
+      "text": "Introducing Bygga!\n\nIt walks you through assembling IKEA furniture step by step, with interactive 3D & voice instructions.\n\n100% free & open source.",
+      "author": "Hassan",
+      "handle": "nutlope",
+      "date": "2026-10-27",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2115159545307619695-0.webp",
+          "clip": "media/2115159545307619695-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2115159195599220736/vid/avc1/1280x720/y3XOQd3TpgkolUbA.mp4?tag=29",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    "2114466026788192736": {
+      "title": "動画制作ツール20を工程で分ける：土台と、動き・音声・字幕は別道具",
+      "url": "https://x.com/aitech_komoriya/status/2114466026788192736",
+      "text": "",
+      "author": "aitech_komoriya",
+      "handle": "aitech_komoriya",
+      "media": [],
+      "missing": true
+    },
+    "2113208821296296303": {
+      "title": "Flat Pack, Step by Step：IKEAの組み立て説明書を3Dアニメーション化",
+      "url": "https://x.com/gigazine/status/2113208821296296303",
+      "text": "IKEAの家具の組み立て説明書を3Dアニメーションでわかりやすく表示する「Flat Pack, Step by Step」が登場",
+      "author": "GIGAZINE(ギガジン)",
+      "handle": "gigazine",
+      "date": "2026-10-22",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2113208821296296303-0-s.webp",
+          "full": "media/2113208821296296303-0.webp",
+          "w": 1385,
+          "h": 779
+        }
+      ]
+    },
+    "2115690302740877416": {
+      "title": "AI動画制作のオープンソース20選：コードで動かす一式",
+      "url": "https://x.com/tkz_aiart/status/2115690302740877416",
+      "text": "AIに動画を作らせるなら揃えたいオープンソース20選\n\nコードで動かせるからAIエージェントと相性抜群。\n\nアニメ・3D・物理・音・書き出しまで一式そろう。\n\n🎞 動画エンジン\n01 Remotion：Reactで動画を作る\nhttps://github.com/remotion-dev/remotion\n\n02 HyperFrames：HTMLを動画に書き出す\nhttps://github.com/heygen-com/hyperframes\n\n✨ アニメーション\n03 Anime.js：タイムラインでアニメ制御\nhttps://github.com/juliangarnier/anime\n\n04 React Spring：バネのような自然な動き\nhttps://github.com/pmndrs/react-spring\n\n🖌 2D描画\n05 PixiJS：GPUで速い2D描画\nhttps://github.com/pixijs/pixijs\n\n06 p5.js：ジェネラティブな映像\nhttps://github.com/processing/p5.js\n\n07 Paper.js：ベクターのパス描画\nhttps://github.com/paperjs/paper.js\n\n🧊 3D・物理\n08 Matter.js：2D物理\nhttps://github.com/liabru/matter-js\n\n09 Three.js：3Dシーン\nhttps://github.com/mrdoob/three.js\n\n10 Rapier：3Dの当たり判定\nhttps://github.com/dimforge/rapier\n\n🎨 エフェクト・素材\n11 OGL：自作シェーダー\nhttps://github.com/oframe/ogl\n\n12 tsParticles：パーティクル演出\nhttps://github.com/tsparticles/tsparticles\n\n13 glTF Transform：3D素材の軽量化\nhttps://github.com/donmccurdy/glTF-Transform\n\n14 GL Transitions：シェーダーのトランジション\nhttps://github.com/gl-transitions/gl-transitions\n\n🔊 収録・音・字幕\n15 OBS Studio：画面収録\nhttps://github.com/obsproject/obs-studio\n\n16 Chatterbox：AIナレーション\nhttps://github.com/resemble-ai/chatterbox\n\n17 Tone.js：シンセと効果音\nhttps://github.com/Tonejs/Tone.js\n\n18 faster-whisper：文字起こし・字幕\nhttps://github.com/SYSTRAN/faster-whisper\n\n🎬 編集・書き出し\n19 OpenCut：タイムライン編集\nhttps://github.com/OpenCut-app/OpenCut\n\n20 FFmpeg：エンコードと書き出し\nhttps://github.com/FFmpeg/FFmpeg\n\n全部無料で使えます。\n保存しておくと便利です📌",
+      "author": "たくぞー｜AI動画ツール実測レビュー",
+      "handle": "tkz_aiart",
+      "date": "2026-10-29",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2115690302740877416-0-s.webp",
+          "full": "media/2115690302740877416-0.webp",
+          "w": 2400,
+          "h": 3000
+        }
+      ]
+    },
+    "2119625011128619323": {
+      "title": "Astryx：MetaがOSS公開した、AIエージェントが扱う前提のデザインシステム",
+      "url": "https://x.com/vibe_walking/status/2119625011128619323",
+      "text": "おーー\nMetaが社内で8年間開発してきたUIデザインシステム「Astryx」をOSSで公開\nUI部品が150種類以上あるらしい\n\nAIエージェントが扱うことも想定して設計されてるのでとりあえず使ってみてる\n\nhttps://github.com/meta/astryx",
+      "author": "りも（LIMO）",
+      "handle": "vibe_walking",
+      "date": "2026-11-09",
+      "media": []
+    },
     "2119633580569854278": {
       "title": "デザイン指示20選：場面から「型」を選んでAIに頼む",
       "url": "https://x.com/kawai_design/status/2119633580569854278",
@@ -170,6 +697,59 @@
           "full": "media/2119633580569854278-0.webp",
           "w": 2400,
           "h": 2934
+        }
+      ]
+    },
+    "2121923925861122396": {
+      "title": "three.js制作プロンプト：作り手は採点せず、別の批評役に落とさせるループ",
+      "url": "https://x.com/ClaudeCode_love/status/2121923925861122396",
+      "text": "Claude Codeで3Dや映像を作ってる人、今すぐ全員これ保存して🫵\n海外の投稿者が公開した「Fable 5.2でthree.jsを使い倒すプロンプト」を、全文日本語にしました。\nゲーム・モーション映像・製品デモ・歩ける3D空間まで、作る→別の批評役に採点させる→直す流れが全部入ってます👇\n\n■ 役割\nあなたはthree.jsの作品1つの責任者。ゲーム、モーション映像、製品デモ、歩ける空間のどれか。作るのも、批評役を呼んで採点させるのもあなた。ただし自分の作品は自分で採点しない。自分のチェックを通った物でも、新しい批評役なら数分で落とす。\n\n■ 依頼内容 ※[ ]を埋める\n何を作るか: [ゲーム／モーション映像／製品デモ／歩ける空間]。長さ・範囲: [30秒・16:9と9:16／1部屋／メインのエリアだけ／遊べる1ステージ]\n誰向けで、どこで見せるか: [クライアントの販売サイト／自分のX／ノートPCで見る買い手]。合格ライン: [本物のゲーム、ブランド自身の映像、実写など、比べられる相手]\n参考: [リンクかフォルダ]。数字を取るためだけに使い、納品物には入れない。事実ファイル: [パス]。主張の根拠はここだけ\nブランド: [名前・色・フォント・ロゴのファイル]。予算: [トークンか金額]。私は不在なので、自分で判断して、止まらずに進めて\n\n■ 準備\n・最初の返事は3行で書く。中身は、最終的に渡す物・絶対に外さない1点・やらないこと\n・STATUS.mdとDECISIONS.mdを常に最新にして、新しいチャットがそれだけで再開できるように。報告のたびに進み具合を%で\n・手伝い役は少なく、それぞれに担当ファイルと、役目を文章で決めた取り決めを。照明・トーンマッピング・仕上げは担当を1人に\n・機能はすべて1つの設定ファイルのスイッチに。消さずにオフにする。APIキーは環境変数に",
+      "author": "Claude Code Studio",
+      "handle": "ClaudeCode_love",
+      "date": "2026-11-15",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2121923925861122396-0-s.webp",
+          "full": "media/2121923925861122396-0.webp",
+          "w": 1536,
+          "h": 1152
+        }
+      ]
+    },
+    "2121733991342522651": {
+      "title": "無料リポジトリ14点でモーションスタジオ：アニメから3D・動画・音まで",
+      "url": "https://x.com/choopyplug1/status/2121733991342522651",
+      "text": "AFTER EFFECTS HAS A NEW ENEMY\n\nFable 5.2 + 14 free GitHub repos = a full motion studio\n\nanimation. 3D. AI video. sound. all of it for $0 ↓\n\n01 anime.js → the animation engine behind half the slick sites you scroll past\nhttp://github.com/juliangarnier/anime\n\n02 react-spring → spring physics, so every UI move feels real\nhttp://github.com/pmndrs/react-spring\n\n03 PixiJS → the fastest 2D WebGL renderer for particles, FX and 60fps scenes\nhttp://github.com/pixijs/pixijs\n\n04 p5.js → creative coding: generative art and visuals in a few lines\nhttp://github.com/processing/p5.js\n\n05 matter-js → real 2D physics: drops, bounces, collisions\nhttp://github.com/liabru/matter-js\n\n06 D3 → animated charts and data stories, the tool behind newsroom visuals\nhttp://github.com/d3/d3\n\n07 OpenToonz → full 2D animation studio, built on Studio Ghibli's own toolkit\nhttp://github.com/opentoonz/opentoonz\n\n08 Hunyuan3D-2 → turns one image into a textured 3D model\nhttp://github.com/Tencent-Hunyuan/Hunyuan3D-2\n\n09 TRELLIS → Microsoft's open 3D generator, from image to 3D asset\nhttp://github.com/microsoft/TRELLIS\n\n10 LTX-2 → open audio + video generation up to 4K, in one model\nhttp://github.com/Lightricks/LTX-2\n\n11 LivePortrait → makes a still portrait talk, blink and move\nhttp://github.com/KwaiVGI/LivePortrait\n\n12 RIFE → generates frames in between for smooth slow-mo and 60fps\nhttp://github.com/hzwer/ECCV2022-RIFE\n\n13 MusicGen → text to music: describe the vibe, get the soundtrack\nhttp://github.com/facebookresearch/audiocraft\n\n14 Tone.js → synths, beats and sound design right in the browser\nhttp://github.com/Tonejs/Tone.js\n\nanimate → simulate → chart → draw → go 3D → generate → score\n\nno subscription. no Adobe. no render farm\n\nsave this and make something worth watching tonight ↓",
+      "author": "chuplung",
+      "handle": "choopyplug1",
+      "date": "2026-11-14",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2121733991342522651-0.webp",
+          "clip": "media/2121733991342522651-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2121733778003369984/vid/avc1/720x900/mTOjTByr60k6yyvd.mp4?tag=29",
+          "w": 1080,
+          "h": 1350
+        }
+      ]
+    },
+    "2117086292022309161": {
+      "title": "Grok Botを窓口に、エージェント同士が直接連携する「AIチーム」構成",
+      "url": "https://x.com/showheyohtaki/status/2117086292022309161",
+      "text": "スマホからGrok Botに1行頼むだけで、Claude CodeやCodexが勝手に分担して作業してくれる構成ができました。\n\nGrok Botは指示役の「AI秘書」としてめちゃくちゃ優秀。\nただ、モデルの性能としてはClaude Opus5.5が圧倒的に上なんですよね。\n\nなので僕は、\n1. Grok Botに頼む\n2. Reason Network経由でClaude Codeに届く\n3. 終わったら結果だけGrok Botから返ってくる\nという流れで全部回してます。\n\nしかもReason Networkの中では、AI同士が直接やり取りできる。\nClaude Codeが画像づくりだけCodexに頼んで、受け取って続きを進める、みたいな連携も勝手にやってくれますw\n\nいわばAIの井戸端会議場。\n僕はスマホで結果を見るだけです。\n\nどのAIが今何をしてるかは、看板ダッシュボードで一元管理してます👇",
+      "author": "大滝昇平｜デイトラ代表",
+      "handle": "showheyohtaki",
+      "date": "2026-11-02",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2117086292022309161-0.webp",
+          "clip": "media/2117086292022309161-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2117043529558245376/vid/avc1/720x900/Bq95j2aF-zSFV7Xp.mp4?tag=29",
+          "w": 1200,
+          "h": 1500
         }
       ]
     },
@@ -209,6 +789,77 @@
         }
       ]
     },
+    "2089104109936775308": {
+      "title": "障害対応5エージェント：トリアージ→並列調査→相関はコード→原因は単一コミット",
+      "url": "https://x.com/hanakoxbt/status/2089104109936775308",
+      "text": "ANTHROPIC LEAKED A 5-AGENT SETUP THAT TURNS ONE ERROR MESSAGE INTO A FIXED BUG IN 4 MINUTES\n\nsomething breaks at night and nobody opens a dashboard.\n\nwhat comes back is the exact commit that did it, the timeline that proves it, and a patch that already passed.\n\nalert → triage → 3 investigators → correlate → cause → verify → you → back into triage\n\ntriage splits the alert by suspect surface, not by service.\n\nskip it and three agents read the same dashboard and miss the deploy that caused it.\n\n3 investigators run in parallel with separate contexts, one lens each.\n\nlogs, deploys, metrics, and none of them sees what the others found.\n\ncorrelate is code, not an agent - line up three timelines, drop what does not overlap, zero tokens.\n\nthe cause agent has to name one commit, not a list, and attach the line that proves it.\n\na ranked list of suspects is a dashboard, not an answer.\n\nverify tries to reproduce the failure on that commit, and anything that does not comes straight back.\n\nthat hypothesis only, never the whole run.\n\nthe back edge into triage is the whole trick.\n\na confirmed cause becomes a rule, so the next break starts where this one ended.\n\none human step in all of it: approve the fix.\n\n4 minutes instead of 41, and the on-call never woke up.\n\nsave this and read the full graph engineering course below ↓",
+      "author": "Hanako",
+      "handle": "hanakoxbt",
+      "date": "2026-08-16",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2089104109936775308-0.webp",
+          "clip": "media/2089104109936775308-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2089099022736764928/vid/avc1/720x732/puF2-eGBCr6gQLxm.mp4?tag=29",
+          "w": 1800,
+          "h": 1830
+        }
+      ]
+    },
+    "2125367697160732764": {
+      "title": "AI生成UIから「AIっぽさ」を消す無料ツール15点",
+      "url": "https://x.com/okapi_fukugyo/status/2125367697160732764",
+      "text": "Museに作らせたUIから、AIっぽさを消す15個。\n\n紫のグラデーションも、どこかで見たカードも、もう出さない。\n\n全部GitHubで無料公開↓\n\n01 shadcn/ui → 部品をコードごと自分のものにできるUIキット\nhttp://github.com/shadcn-ui/ui\n\n02 Tailwind CSS → クラス名を書くだけで見た目が決まる\nhttp://github.com/tailwindlabs/tailwindcss\n\n03 Magic UI → コピペで使える、動くUI部品\nhttp://github.com/magicuidesign/magicui\n\n04 Lucide → 線のそろったアイコンが2,000個以上\nhttp://github.com/lucide-icons/lucide\n\n05 Leonardo → コントラスト比から配色を作る、Adobe製のツール\nhttp://github.com/adobe/leonardo\n\n06 ui-ux-pro-max → 80のUIスタイル、194の配色、74のフォントの組み合わせ\nhttp://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n07 /frontend-design → AIっぽくないUIを作る、Anthropic公式スキル\nhttp://github.com/anthropics/skills/tree/main/skills/frontend-design\n\n08 /theme-factory → スライド・資料・ページに使える10種類のテーマ（Anthropic公式）\nhttp://github.com/anthropics/skills/tree/main/skills/theme-factory\n\n09 DESIGN.md → 自分のデザインのルールをAIに伝える、Googleの書式\nhttp://github.com/google-labs-code/design.md\n\n10 Astryx → Metaが公開した、AIと一緒に使う前提のデザインシステム\nhttp://github.com/meta/astryx\n\n11 Playwright MCP → AIが自分で作ったページを、人と同じように操作して確かめる\nhttp://github.com/microsoft/playwright-mcp\n\n12 Chrome DevTools MCP → AIが自分のページを開いて、エラーを見つけて直す\nhttp://github.com/ChromeDevTools/chrome-devtools-mcp\n\n13 Excalidraw → 手描き風の図とワイヤーフレーム\nhttp://github.com/excalidraw/excalidraw\n\n14 tldraw → どこまでも広がるキャンバスを作れる\nhttp://github.com/tldraw/tldraw\n\n15 rembg → 1行で画像の背景を消す\nhttp://github.com/danielgatis/rembg\n\n15個すべて、GPUなしのMuseで動作確認済み。\n※tldrawは試すのは無料、本番公開だけライセンスキーが必要です。\n\nプロ級のUIキットが、15個のリンクで合計0円。\n\n保存して、この一覧をMuseに貼って「ランディングページを作り直して」と頼んでみて。",
+      "author": "おかぴ🦒⚡️｜AIニュース解説",
+      "handle": "okapi_fukugyo",
+      "date": "2026-11-24",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2125367697160732764-0.webp",
+          "clip": "media/2125367697160732764-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2125367673492328448/vid/avc1/720x900/Dg5WCFkQibJKiex7.mp4?tag=29",
+          "w": 1440,
+          "h": 1800
+        }
+      ]
+    },
+    "2126527862677409933": {
+      "title": "動画のUIアニメもパターンの「名前」で頼む：UIアニメ20選",
+      "url": "https://x.com/ClaudeCode_UT/status/2126527862677409933",
+      "text": "これClaude Codeに読み込ませたらアニメーション動画のクオリティが10倍上がった。",
+      "author": "東大ClaudeCode研究所",
+      "handle": "ClaudeCode_UT",
+      "date": "2026-11-28",
+      "media": []
+    },
+    "2126525748374888799": {
+      "title": "引用元の投稿",
+      "url": "https://x.com/videoai_otaku/status/2126525748374888799",
+      "text": "これが欲しかった。\n\nAIでアプリ紹介や解説の動画を作るときに\n「画面をいい感じに動かして」で\nうまくいかないならUIアニメの名前で頼むのがコツ。\n\n・押した感じが画面から伝わらない → 「ボタンを押した瞬間だけボタンプレスで少し沈ませて」\n・読み込みの場面が間延びする → 「読み込み中はスケルトンで画面の骨組みを先に出して」\n・一覧から詳細への移動が唐突 → 「一覧の写真を共有要素の拡大で詳細画面まで広げて」\n\nAIにそのまま送れる\n「動画に使えるUIアニメ20選」を\n見本付きで2本の動画にまとめました\n\n保存推奨。",
+      "author": "動画AIオタクちゃん",
+      "handle": "videoai_otaku",
+      "date": "2026-11-28",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2126525748374888799-0.webp",
+          "clip": "media/2126525748374888799-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2126525478723010560/vid/avc1/720x960/-SZfK45Yi6y31eON.mp4?tag=29",
+          "w": 1080,
+          "h": 1440
+        },
+        {
+          "type": "video",
+          "poster": "media/2126525748374888799-1.webp",
+          "clip": "media/2126525748374888799-1.mp4",
+          "full": "https://video.twimg.com/amplify_video/2126525477389258752/vid/avc1/720x960/pQhTVsYpicHU-FKh.mp4?tag=29",
+          "w": 1080,
+          "h": 1440
+        }
+      ]
+    },
     "2127512632416723088": {
       "title": "diagram-design：図解の仕上げを数値ルール化したClaude用スキル",
       "url": "https://x.com/okapi_fukugyo/status/2127512632416723088",
@@ -223,6 +874,24 @@
           "full": "media/2127512632416723088-0.webp",
           "w": 1200,
           "h": 670
+        }
+      ]
+    },
+    "2127236221722386655": {
+      "title": "画面遷移はパターンの「名前」で頼む：Codex向け遷移カタログ16選",
+      "url": "https://x.com/UT_Codex/status/2127236221722386655",
+      "text": "これまじで欲しかった🥹\n\nCodexでアプリの画面を作るときに\n「画面をいい感じに切り替えて」でうまくいかないなら、\n画面遷移の名前で頼むのがコツ。\n\n・詳細を開くとどこから来たか分からない → 「写真をタップしたら共有要素遷移でそのまま拡大して詳細へ」\n・登録画面が長くて途中でやめられる → 「登録を3つの手順に分けてステッパーで進み具合を出して」\n・削除ボタンを毎回探させる → 「一覧の行を左に払ったらスワイプ削除できるようにして」\n\nAIにそのまま送れる\n「画面が切り替わる動き16選」を\n見本付きで動画にまとめました\n\n参考にしてみてください⏬",
+      "author": "東大Codex研究所",
+      "handle": "UT_Codex",
+      "date": "2026-11-30",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2127236221722386655-0.webp",
+          "clip": "media/2127236221722386655-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2127236209483411456/vid/avc1/720x900/_SIqe79bLT4Qbzyr.mp4?tag=16",
+          "w": 1080,
+          "h": 1350
         }
       ]
     }
@@ -249,6 +918,7 @@
           "post": "2121238070427263165",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2121238070427263165-0.webp",
           "clip": "media/2121238070427263165-0.mp4"
         },
@@ -257,12 +927,14 @@
           "media": 0,
           "tile": 13,
           "kind": "photo",
+          "fit": "fit-all",
           "poster": "media/2119633580569854278-0-t13.webp"
         },
         {
           "post": "2114658986423439596",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2114658986423439596-0.webp",
           "clip": "media/2114658986423439596-0.mp4"
         }
@@ -301,6 +973,7 @@
           "media": 0,
           "tile": 1,
           "kind": "video",
+          "fit": "",
           "poster": "media/2127918634324635872-0-t1.webp",
           "clip": "media/2127918634324635872-0-t1.mp4"
         },
@@ -309,6 +982,7 @@
           "media": 0,
           "tile": 15,
           "kind": "photo",
+          "fit": "fit-all",
           "poster": "media/2119633580569854278-0-t15.webp"
         }
       ],
@@ -341,6 +1015,7 @@
           "media": 0,
           "tile": 7,
           "kind": "video",
+          "fit": "",
           "poster": "media/2128274277086704089-0-t7.webp",
           "clip": "media/2128274277086704089-0-t7.mp4"
         },
@@ -348,6 +1023,7 @@
           "post": "2121238070427263165",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2121238070427263165-0.webp",
           "clip": "media/2121238070427263165-0.mp4"
         }
@@ -379,6 +1055,7 @@
           "post": "2127512632416723088",
           "media": 0,
           "kind": "photo",
+          "fit": "fit-all",
           "poster": "media/2127512632416723088-0-s.webp"
         }
       ],
@@ -412,6 +1089,7 @@
           "media": 0,
           "tile": 9,
           "kind": "video",
+          "fit": "",
           "poster": "media/2128274277086704089-0-t9.webp",
           "clip": "media/2128274277086704089-0-t9.mp4"
         }
@@ -448,6 +1126,7 @@
           "post": "2113163447299092663",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2113163447299092663-0.webp",
           "clip": "media/2113163447299092663-0.mp4"
         }
@@ -480,6 +1159,7 @@
           "media": 0,
           "tile": 4,
           "kind": "video",
+          "fit": "",
           "poster": "media/2127918634324635872-0-t4.webp",
           "clip": "media/2127918634324635872-0-t4.mp4"
         }
@@ -507,12 +1187,14 @@
           "media": 0,
           "tile": 5,
           "kind": "photo",
+          "fit": "fit-all",
           "poster": "media/2119633580569854278-0-t5.webp"
         },
         {
           "post": "2127512632416723088",
           "media": 0,
           "kind": "photo",
+          "fit": "fit-all",
           "poster": "media/2127512632416723088-0-s.webp"
         }
       ],
@@ -544,6 +1226,7 @@
           "media": 0,
           "tile": 13,
           "kind": "video",
+          "fit": "",
           "poster": "media/2128274277086704089-0-t13.webp",
           "clip": "media/2128274277086704089-0-t13.mp4"
         }
@@ -565,6 +1248,7 @@
           "post": "2114658986423439596",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2114658986423439596-0.webp",
           "clip": "media/2114658986423439596-0.mp4"
         }
@@ -597,6 +1281,7 @@
           "media": 0,
           "tile": 7,
           "kind": "video",
+          "fit": "",
           "poster": "media/2127918634324635872-0-t7.webp",
           "clip": "media/2127918634324635872-0-t7.mp4"
         }
@@ -625,6 +1310,7 @@
           "media": 0,
           "tile": 3,
           "kind": "video",
+          "fit": "",
           "poster": "media/2128274277086704089-0-t3.webp",
           "clip": "media/2128274277086704089-0-t3.mp4"
         }
@@ -652,6 +1338,7 @@
           "media": 0,
           "tile": 2,
           "kind": "photo",
+          "fit": "fit-all",
           "poster": "media/2119633580569854278-0-t2.webp"
         }
       ],
@@ -679,6 +1366,7 @@
           "media": 0,
           "tile": 11,
           "kind": "video",
+          "fit": "",
           "poster": "media/2128274277086704089-0-t11.webp",
           "clip": "media/2128274277086704089-0-t11.mp4"
         }
@@ -705,6 +1393,7 @@
           "media": 0,
           "tile": 5,
           "kind": "video",
+          "fit": "",
           "poster": "media/2127918634324635872-0-t5.webp",
           "clip": "media/2127918634324635872-0-t5.mp4"
         }
@@ -732,6 +1421,7 @@
           "media": 0,
           "tile": 6,
           "kind": "photo",
+          "fit": "fit-all",
           "poster": "media/2119633580569854278-0-t6.webp"
         }
       ],
@@ -758,6 +1448,7 @@
           "media": 0,
           "tile": 11,
           "kind": "video",
+          "fit": "",
           "poster": "media/2127918634324635872-0-t11.webp",
           "clip": "media/2127918634324635872-0-t11.mp4"
         }
@@ -785,11 +1476,417 @@
           "media": 0,
           "tile": 5,
           "kind": "video",
+          "fit": "",
           "poster": "media/2128274277086704089-0-t5.webp",
           "clip": "media/2128274277086704089-0-t5.mp4"
         }
       ],
       "type": "skill"
+    },
+    {
+      "id": "2128862314304823655",
+      "name": "AIにダサいUIを作らせない言葉12語",
+      "type": "post",
+      "tags": [
+        "LP・サイト",
+        "配色",
+        "情報整理",
+        "デザイン原則"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 0,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-0-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 1,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-1-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 2,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-2-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 3,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-3-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 4,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-4-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 5,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-5-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 6,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-6-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 7,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-7-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 8,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-8-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 9,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-9-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 10,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-10-s.webp"
+        },
+        {
+          "post": "2128862314304823655",
+          "media": 11,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-11-s.webp"
+        }
+      ]
+    },
+    {
+      "id": "2128624370528465063",
+      "name": "自分を維持するセカンドブレインの部品15件：自動で読み、リンクし、更新するvaultの地図",
+      "type": "post",
+      "tags": [
+        "ダッシュボード",
+        "AIの作業環境",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2128624370528465063",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2128624370528465063-0.webp",
+          "clip": "media/2128624370528465063-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2128622450447364464",
+      "name": "Anthropic公式リポジトリ7件：本家のClaude Codeセットアップ一式を設計参考に",
+      "type": "post",
+      "tags": [
+        "ダッシュボード",
+        "AIの作業環境",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2128622450447364464",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2128622450447364464-0.webp",
+          "clip": "media/2128622450447364464-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2128270720874758226",
+      "name": "MuseでUI/UXを作るためのGitHubツール17点：工程順の道具箱リスト",
+      "type": "post",
+      "tags": [
+        "ボタン・カード",
+        "業務アプリ",
+        "モーション",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2128270720874758226",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2128270720874758226-0.webp",
+          "clip": "media/2128270720874758226-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2128274277086704089",
+      "name": "ホバーの動き16選と待ち時間の見せ方16選：困りごとをパターン名で頼む辞典の追加分",
+      "type": "post",
+      "tags": [
+        "ボタン・カード",
+        "進捗表示",
+        "LP・サイト",
+        "商品・料金ページ",
+        "ホバー",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 6,
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2128274277086704089-0.webp",
+          "clip": "media/2128274277086704089-0.mp4"
+        },
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2128263582370652537-0.webp",
+          "clip": "media/2128263582370652537-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2128226433356927211",
+      "name": "Obsidian CEOの個人ノートシステム一式：本人のvault構成と公式ツール8リポジトリ",
+      "type": "post",
+      "tags": [
+        "ダッシュボード",
+        "AIの作業環境",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2128226433356927211",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2128226433356927211-0.webp",
+          "clip": "media/2128226433356927211-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2128178915848106203",
+      "name": "Addy Osmaniの個人ワークフロー9件とされる画像集と、大手11社のDESIGN.md（未検証）",
+      "type": "post",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "AIの作業環境"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2128178915848106203",
+          "media": 0,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-0-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 1,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-1-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 2,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-2-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 3,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-3-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 4,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-4-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 5,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-5-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 6,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-6-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 7,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-7-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 8,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-8-s.webp"
+        }
+      ]
+    },
+    {
+      "id": "2128139641991897246",
+      "name": "作例としての解説動画：抽象的な階層モデルを短尺アニメーションで辿らせる形式",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": []
+    },
+    {
+      "id": "2127918634324635872",
+      "name": "ドラッグが気持ちよくなる動き16選：困りごとからパターン名でAIに指示する",
+      "type": "post",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 5,
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2127918634324635872-0.webp",
+          "clip": "media/2127918634324635872-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2127870355737817511",
+      "name": "画面が切り替わる動き100選：困りごとからパターン名でCodexに指示する",
+      "type": "post",
+      "tags": [
+        "業務アプリ",
+        "画面遷移",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2127870355737817511-0.webp",
+          "clip": "media/2127870355737817511-0.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 1,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2127870355737817511-1.webp",
+          "clip": "media/2127870355737817511-1.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2127870355737817511-2.webp",
+          "clip": "media/2127870355737817511-2.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2127870355737817511-3.webp",
+          "clip": "media/2127870355737817511-3.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2083128501402828858",
+      "name": "Google Fontsのアイコン集を、URLでClaudeに指定して使わせる",
+      "type": "post",
+      "tags": [
+        "アイコン",
+        "業務アプリ",
+        "資料・スライド",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2083128501402828858",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2083128501402828858-0.webp",
+          "clip": "media/2083128501402828858-0.mp4"
+        }
+      ]
     },
     {
       "id": "2091528207962947664",
@@ -801,11 +1898,13 @@
         "モーション"
       ],
       "prompts": [],
+      "skills": 0,
       "examples": [
         {
           "post": "2091528207962947664",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2091528207962947664-0.webp",
           "clip": "media/2091528207962947664-0.mp4"
         }
@@ -823,13 +1922,125 @@
         "見本集・ライブラリ"
       ],
       "prompts": [],
+      "skills": 0,
       "examples": [
         {
           "post": "2093640818212983292",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2093640818212983292-0.webp",
           "clip": "media/2093640818212983292-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2093820993236005271",
+      "name": "Appleのヒューマンインターフェイスガイドライン：生成UIの「イマイチ」を直す基準",
+      "type": "post",
+      "tags": [
+        "業務アプリ",
+        "デザイン原則"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2093820993236005271",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2093820993236005271-0.webp",
+          "clip": "media/2093820993236005271-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2093871600739455294",
+      "name": "リッチなUI集と「アニメーションの指示は詰めると時間がかかる」という観察",
+      "type": "post",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2093871600739455294",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2093871600739455294-0.webp",
+          "clip": "media/2093871600739455294-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2099855757600756008",
+      "name": "Inspo：実在832サイトのデザインをエージェントから引けるMCPサーバー",
+      "type": "post",
+      "tags": [
+        "LP・サイト",
+        "商品・料金ページ",
+        "配色",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2099855757600756008",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2099855757600756008-0.webp",
+          "clip": "media/2099855757600756008-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2112101526336364705",
+      "name": "AIサイトを退屈にしないデザイン参照ツール10点",
+      "type": "post",
+      "tags": [
+        "アイコン",
+        "LP・サイト",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2112101526336364705",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2112101526336364705-0.webp",
+          "clip": "media/2112101526336364705-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2108616740846420354",
+      "name": "Opus 5.5でモーション制作を回し、20秒ローンチクリップを売るオファーの作り方",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2108616740846420354",
+          "media": 0,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2108616740846420354-0-s.webp"
         }
       ]
     },
@@ -843,13 +2054,338 @@
         "見本集・ライブラリ"
       ],
       "prompts": [],
+      "skills": 0,
       "examples": [
         {
           "post": "2111971505420841139",
           "media": 0,
           "kind": "video",
+          "fit": "",
           "poster": "media/2111971505420841139-0.webp",
           "clip": "media/2111971505420841139-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2113045870996578329",
+      "name": "awesome-opus5-5-videos：完成動画と指示文が対になった703件の事例集",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "モーション",
+        "3D",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2113045870996578329",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2113045870996578329-0.webp",
+          "clip": "media/2113045870996578329-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2109935491793760438",
+      "name": "モーショングラフィックスのスキル・ツールを、作例付きで見せる収集サイト",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2109935491793760438",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2109935491793760438-0.webp",
+          "clip": "media/2109935491793760438-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2115159545307619695",
+      "name": "Bygga：IKEA組み立てを対話型3Dと音声で案内するOSS",
+      "type": "post",
+      "tags": [
+        "モーション",
+        "3D",
+        "コード付き"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2115159545307619695",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2115159545307619695-0.webp",
+          "clip": "media/2115159545307619695-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2114466026788192736",
+      "name": "動画制作ツール20を工程で分ける：土台と、動き・音声・字幕は別道具",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": []
+    },
+    {
+      "id": "2113208821296296303",
+      "name": "Flat Pack, Step by Step：IKEAの組み立て説明書を3Dアニメーション化",
+      "type": "post",
+      "tags": [
+        "図解・表",
+        "3D"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2113208821296296303",
+          "media": 0,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2113208821296296303-0-s.webp"
+        }
+      ]
+    },
+    {
+      "id": "2115690302740877416",
+      "name": "AI動画制作のオープンソース20選：コードで動かす一式",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "モーション",
+        "3D",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2115690302740877416",
+          "media": 0,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2115690302740877416-0-s.webp"
+        }
+      ]
+    },
+    {
+      "id": "2119625011128619323",
+      "name": "Astryx：MetaがOSS公開した、AIエージェントが扱う前提のデザインシステム",
+      "type": "post",
+      "tags": [
+        "ボタン・カード",
+        "入力部品",
+        "業務アプリ",
+        "見本集・ライブラリ",
+        "コード付き"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": []
+    },
+    {
+      "id": "2119633580569854278",
+      "name": "デザイン指示20選：場面から「型」を選んでAIに頼む",
+      "type": "post",
+      "tags": [
+        "図解・表",
+        "業務アプリ",
+        "資料・スライド",
+        "情報整理",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 5,
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2119633580569854278-0-s.webp"
+        }
+      ]
+    },
+    {
+      "id": "2121923925861122396",
+      "name": "three.js制作プロンプト：作り手は採点せず、別の批評役に落とさせるループ",
+      "type": "post",
+      "tags": [
+        "図解・表",
+        "動画制作",
+        "3D"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2121923925861122396",
+          "media": 0,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2121923925861122396-0-s.webp"
+        }
+      ]
+    },
+    {
+      "id": "2121733991342522651",
+      "name": "無料リポジトリ14点でモーションスタジオ：アニメから3D・動画・音まで",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "モーション",
+        "3D",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2121733991342522651",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2121733991342522651-0.webp",
+          "clip": "media/2121733991342522651-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2117086292022309161",
+      "name": "Grok Botを窓口に、エージェント同士が直接連携する「AIチーム」構成",
+      "type": "post",
+      "tags": [
+        "ダッシュボード",
+        "AIの作業環境"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2117086292022309161",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2117086292022309161-0.webp",
+          "clip": "media/2117086292022309161-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2089104109936775308",
+      "name": "障害対応5エージェント：トリアージ→並列調査→相関はコード→原因は単一コミット",
+      "type": "post",
+      "tags": [
+        "図解・表",
+        "AIの作業環境"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2089104109936775308",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2089104109936775308-0.webp",
+          "clip": "media/2089104109936775308-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2125367697160732764",
+      "name": "AI生成UIから「AIっぽさ」を消す無料ツール15点",
+      "type": "post",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "配色",
+        "ツール集"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2125367697160732764",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2125367697160732764-0.webp",
+          "clip": "media/2125367697160732764-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2126527862677409933",
+      "name": "動画のUIアニメもパターンの「名前」で頼む：UIアニメ20選",
+      "type": "post",
+      "tags": [
+        "進捗表示",
+        "動画制作",
+        "画面遷移",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2126525748374888799-0.webp",
+          "clip": "media/2126525748374888799-0.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2126525748374888799-1.webp",
+          "clip": "media/2126525748374888799-1.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2127236221722386655",
+      "name": "画面遷移はパターンの「名前」で頼む：Codex向け遷移カタログ16選",
+      "type": "post",
+      "tags": [
+        "業務アプリ",
+        "画面遷移",
+        "モーション",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "skills": 0,
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "kind": "video",
+          "fit": "crop-top",
+          "poster": "media/2127236221722386655-0.webp",
+          "clip": "media/2127236221722386655-0.mp4"
         }
       ]
     }

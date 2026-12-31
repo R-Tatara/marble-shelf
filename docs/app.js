@@ -55,22 +55,23 @@ const I = {
   skill: icon('<path d="M10 4.5a2 2 0 0 1 4 0V6h4v4h1.5a2 2 0 0 1 0 4H18v5H5v-5h1.5a2 2 0 0 0 0-4H5V6h5Z"/>'),
   image: icon('<rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.5"/><path d="m5 18 5-4.5 3 2.5 3-3 4.5 4"/>'),
 };
-const shot = (e) => `<img class="${e.kind === 'photo' ? 'fit' : ''}" src="${e.poster}" alt="" loading="lazy">` +
-  (e.clip ? `<video data-src="${e.clip}" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>` : '');
+const shot = (e, id) => !e ? `<p class="blank">${posts[id].missing ? '元投稿を取得できません' : 'サンプルなし'}</p>` : `<img class="${e.fit}" src="${e.poster}" alt="" loading="lazy">` +
+  (e.clip ? `<video class="${e.fit}" data-src="${e.clip}" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>` : '');
 const source = (id) => `<a class="src" href="${esc(posts[id].url)}" target="_blank" rel="noopener noreferrer" title="${esc(posts[id].author)}" aria-label="@${esc(posts[id].handle)} の元投稿をXで開く">@${esc(posts[id].handle)} <span aria-hidden="true">↗</span></a>`;
 const copyBtn = (text, name) => `<button class="copy" type="button" data-copy="${esc(text)}" aria-label="${esc(name)}をコピー" title="コピー">${I.copy}</button>`;
 const repoName = (url) => url.replace('https://github.com/', '');
 
 const gist = (i) => i.install ? `<p class="needs">${I.skill}<b>Skill</b> ${esc(repoName(i.install.repo))}</p>`
-  : i.prompts.length ? `<p class="say">「${esc(i.prompts[0].text)}」</p>` : '<p class="none">プロンプト未抽出</p>';
+  : i.prompts.length ? `<p class="say">「${esc(i.prompts[0].text)}」</p>` : `<p class="none">${i.skills ? `${i.skills}件のスキルを抽出済み` : 'プロンプト未抽出'}</p>`;
+const PICKS = 4;
 const card = (i) => `<article class="card ${i.type}" data-id="${esc(i.id)}">
-  <div class="shot">${shot(i.examples[0])}</div>
+  <div class="shot">${shot(i.examples[0], i.id)}</div>
   <div class="body">
     <div class="name"><h2><a href="#/s/${encodeURIComponent(i.id)}">${esc(i.name)}</a></h2>
-    ${i.examples.length > 1 ? `<div class="picks" role="group" aria-label="デザイン例 ${i.examples.length}件">${i.examples.map((e, n) =>
-    `<button type="button" data-pick="${n}" aria-pressed="${n === 0}" aria-label="例${n + 1}：@${esc(posts[e.post].handle)}"><img src="${e.poster}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}</div>
+    ${i.examples.length > 1 ? `<div class="picks" role="group" aria-label="デザイン例 ${i.examples.length}件">${i.examples.slice(0, PICKS).map((e, n) =>
+    `<button type="button" data-pick="${n}" aria-pressed="${n === 0}" aria-label="例${n + 1}：@${esc(posts[e.post].handle)}"><img src="${e.poster}" alt="" loading="lazy"></button>`).join('')}${i.examples.length > PICKS ? `<span>+${i.examples.length - PICKS}</span>` : ''}</div>` : ''}</div>
     ${gist(i)}
-    <div class="foot"><span class="src-slot">${source(i.examples[0].post)}</span>${i.prompts.length ? copyBtn(i.prompts[0].text, i.install ? '導入用プロンプト' : 'プロンプト') : ''}</div>
+    <div class="foot"><span class="src-slot">${source(i.examples[0]?.post ?? i.id)}</span>${i.prompts.length ? copyBtn(i.prompts[0].text, i.install ? '導入用プロンプト' : 'プロンプト') : ''}</div>
   </div>
 </article>`;
 
@@ -117,15 +118,17 @@ const slab = ({ install: k, prompts }) => {
     ${k.without ? `<div class="alt"><b>導入しない場合</b><p>${esc(k.without)}</p></div>` : ''}</div>`;
 };
 const renderSkill = (i) => {
-  const from = [...new Set([...i.examples.map((e) => e.post), ...i.prompts.map((p) => p.post)])];
-  const kin = items.filter((x) => x !== i && x.examples.some((e) => from.includes(e.post)));
+  const from = [...new Set([...(i.type === 'post' ? [i.id] : []), ...i.examples.map((e) => e.post), ...i.prompts.map((p) => p.post)])];
+  const kin = items.filter((x) => x !== i && x.type === 'skill' && x.examples.some((e) => from.includes(e.post)));
+  const told = new Set(); // 本文は投稿ごとに1回だけ添える
+  const text = (id, open) => told.has(id) || !posts[id].text ? '' : told.add(id) && `<details ${open ? 'open' : ''}><summary>${esc(posts[id].title)}</summary><p>${esc(posts[id].text)}</p></details>`;
   app.innerHTML = `<article class="page ${i.type}">
     <header><a class="back" href="${esc(listHash(state))}" aria-label="一覧に戻る" title="一覧に戻る">${I.back}</a><h1>${esc(i.name)}</h1></header>
     <div class="tags">${i.tags.map((t) => `<a class="tag" href="${esc(listHash({ tags: [t], q: '' }))}">${esc(t)}</a>`).join('')}</div>
-    <div class="split ${i.examples.length === 1 ? 'one' : ''}">
+    <div class="split ${i.examples.length < 2 ? 'one' : ''}">
       <section><h2 class="sr">デザイン例 ${i.examples.length}件</h2><div class="gallery">${i.examples.map((e, n) => `<figure>
         <button class="shot" type="button" data-view="${n}" aria-label="例${n + 1}の元のサンプルを大きく見る">${shot(e)}</button>
-        <figcaption>${source(e.post)}<details><summary>${esc(posts[e.post].title)}</summary><p>${esc(posts[e.post].text)}</p></details></figcaption></figure>`).join('')}</div></section>
+        <figcaption>${source(e.post)}${text(e.post)}</figcaption></figure>`).join('') || `<figure><div class="shot">${shot(null, i.id)}</div><figcaption>${source(i.id)}${text(i.id, true)}</figcaption></figure>`}</div></section>
       <section class="prompts"><h2 class="sr">プロンプト</h2>${slab(i)}</section>
     </div>
     ${kin.length ? `<section class="more"><h2>同じ投稿から</h2><div class="kin">${kin.map((k) => {

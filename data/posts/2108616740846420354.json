@@ -1,0 +1,3693 @@
+{
+  "url": "https://x.com/beamnxw/status/2108616740846420354",
+  "id": "2108616740846420354",
+  "text": "Opus 5.5 can run a whole motion design studio\n\nSell a 20-second launch clip built from real product screens\n\nCopy the motion engineering prompts and delivery process\n\nBuild your offer before the next product launch ↓ https://x.com/i/article/2108585693232455681",
+  "raw_text": {
+    "text": "Opus 5.5 can run a whole motion design studio\n\nSell a 20-second launch clip built from real product screens\n\nCopy the motion engineering prompts and delivery process\n\nBuild your offer before the next product launch ↓ https://t.co/KjiDrYRDjQ",
+    "display_text_range": [
+      0,
+      240
+    ],
+    "facets": [
+      {
+        "type": "url",
+        "indices": [
+          217,
+          240
+        ],
+        "original": "https://t.co/KjiDrYRDjQ",
+        "replacement": "https://x.com/i/article/2108585693232455681",
+        "display": "x.com/i/article/2108…"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "beamnxw",
+    "url": "https://x.com/beamnxw",
+    "id": "1829032796481888256",
+    "followers": 31383,
+    "following": 910,
+    "likes": 114932,
+    "media_count": 2582,
+    "name": "beamnxw",
+    "description": "hyperfixation on AI | always dyor",
+    "raw_description": {
+      "text": "hyperfixation on AI | always dyor",
+      "facets": []
+    },
+    "location": " Mascotte, FL ",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1829032796481888256/1780253725",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2074793345314861056/3FE1i0oW_200x200.jpg",
+    "joined": "Thu Aug 29 05:46:21 +0000 2024",
+    "protected": false,
+    "website": {
+      "url": "https://celebex.notpeople.ai/beamnxw",
+      "display_url": "celebex.notpeople.ai/beamnxw"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 29,
+  "retweets": 130,
+  "likes": 1110,
+  "bookmarks": 3047,
+  "quotes": 51,
+  "created_at": "Fri Oct 09 17:53:01 +0000 2026",
+  "created_timestamp": 1791568381,
+  "possibly_sensitive": false,
+  "views": 1865940,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "replying_to_status": null,
+  "article": {
+    "created_at": "2026-10-09T17:53:01.000Z",
+    "modified_at": "2026-10-09T17:53:01.000Z",
+    "id": "2108585693232455681",
+    "title": "Motion Engineering with Opus 5.5: Build Launch Videos You Can Sell",
+    "preview_text": "Tell Opus when the card should land, when the product should respond, and how long the headline should stay readable.\nAssign frame numbers to the reveal, entrance, reading hold, and cursor action so",
+    "cover_media": {
+      "id": "QXBpTWVkaWE6DAAFCgABHUMzi+BWsAAKAAIZYgejRNegAAAA",
+      "media_id": "2108585726396772352",
+      "media_info": {
+        "__typename": "ApiImage",
+        "color_info": {
+          "palette": [
+            {
+              "percentage": 90.09,
+              "rgb": {
+                "blue": 246,
+                "green": 248,
+                "red": 248
+              }
+            },
+            {
+              "percentage": 6.04,
+              "rgb": {
+                "blue": 58,
+                "green": 60,
+                "red": 59
+              }
+            },
+            {
+              "percentage": 0.29,
+              "rgb": {
+                "blue": 127,
+                "green": 150,
+                "red": 224
+              }
+            }
+          ]
+        },
+        "original_img_height": 793,
+        "original_img_url": "https://pbs.twimg.com/media/HUMzi-BWsAAcQKq.jpg",
+        "original_img_width": 1983
+      },
+      "media_key": "3_2108585726396772352"
+    },
+    "content": {
+      "blocks": [
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "59a3u",
+          "text": "Tell Opus when the card should land, when the product should respond, and how long the headline should stay readable.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "a7esf",
+          "text": "Assign frame numbers to the reveal, entrance, reading hold, and cursor action so each can be edited separately.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4bo9d",
+          "text": "For a short film built around one product action, keep the copy, assets, and movement decisions in a brief.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 0,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "c5i0a",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 1,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "fg5ds",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "d80o",
+          "text": "Give the reference a job",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 2,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "uadc",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "6ta6m",
+          "text": "Choose a reference for one thing you want to understand.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "dh9km",
+          "text": "A card entrance with a controlled landing.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "7vu9r",
+          "text": "A transition that keeps the product in view.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "2nrl9",
+          "text": "A cursor action that makes the result obvious.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "cmbm7",
+          "text": "Follow the main object from its first visible position to its landing and note what the movement reveals.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "44ve6",
+          "text": "Mark when the text becomes readable and when the next event pulls attention away.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5i9ja",
+          "text": "You are collecting decisions you can use in your own scene:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "643gg",
+          "text": "How the shot introduces the product.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "6n624",
+          "text": "What moves first.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "1bhkg",
+          "text": "Where the eye should land.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "3u143",
+          "text": "How much time the result receives.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "7ph8v",
+          "text": "Use the card's entrance with your own logo, copy, and product screen.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "185ul",
+          "text": "Sample two images per second for an overview, then inspect consecutive source frames and timestamps around important events.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [
+            {
+              "length": 13,
+              "offset": 61,
+              "style": "Bold"
+            }
+          ],
+          "key": "8q70m",
+          "text": "Paste this into Claude Code with your reference available as reference.mp4:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 3,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "e2qps",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 4,
+              "length": 22,
+              "offset": 107
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 22,
+              "offset": 107,
+              "style": "Bold"
+            }
+          ],
+          "key": "dif7f",
+          "text": "Check important positions against the extracted images because Claude's spatial estimates are approximate. Claude vision guidance",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 5,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "5go56",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "emr6r",
+          "text": "Choose an available typeface and adapt size relationships from the reference to fit your own words.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 6,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "1ukvp",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "avblp",
+          "text": "Write the shot as an event",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "tvrg",
+          "text": "A product shot should have something the viewer can follow.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "2g6u5",
+          "text": "Show the starting state.",
+          "type": "ordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "78s63",
+          "text": "Put the cursor on the action.",
+          "type": "ordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "b7urg",
+          "text": "Register the press.",
+          "type": "ordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "9p41m",
+          "text": "Reveal the result.",
+          "type": "ordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "7b6rs",
+          "text": "For example, an export demonstration can move from a filled report to a button press, then show the finished file.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5hnn1",
+          "text": "Hold the finished file on screen long enough to read its name before the next cut.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "p7st",
+          "text": "The product scene in the worked example uses this timeline:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 7,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "5q8r",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "e1736",
+          "text": "Use these values for the first preview, then adjust any interval that feels rushed or empty.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "3a7b5",
+          "text": "At 30 frames per second, the press at 6.5 seconds lands on frame 195. The closing shot begins at frame 420.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "cp6qs",
+          "text": "Keep the reference's timestamps labeled with its source frame rate.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "46q24",
+          "text": "At 30 frames per second, a half-second move takes 15 frames; in a 60-frame-per-second reference, it takes 30.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 8,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "8icae",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "bapss",
+          "text": "Five decisions belong in the brief",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 9,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "2gc22",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "r1fq",
+          "text": "Save this worked example in BRIEF.md, replacing bracketed fields with real assets and copy.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "cg5r8",
+          "text": "Coordinates, colors, and timing are starting choices for this exercise; review them against your product screens.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 10,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "c30q4",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4dug9",
+          "text": "Use a short opening line and let the product demonstration carry the explanation.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "15m9t",
+          "text": "Move any explanation that needs several sentences into its own scene.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 11,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "2e68m",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "c6jqh",
+          "text": "Check the longest version of the copy",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "158m6",
+          "text": "Use the longest headline you expect to reuse when checking the opening layout.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5vapt",
+          "text": "If it wraps onto three lines, pause the motion pass. Shorten the copy, widen the text box, or move supporting information into another shot.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "a5nqa",
+          "text": "Record the layout limits alongside the styling:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "a09fj",
+          "text": "Available width for the headline.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "228f",
+          "text": "Maximum number of lines.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "6u649",
+          "text": "Space reserved for the logo.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "aonte",
+          "text": "Final positions of the text and product card.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4f5ol",
+          "text": "Keep explicit line breaks only where they improve the intended reading.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "9rum7",
+          "text": "Check the actual font in the rendered image, including its weight and spacing.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "eouic",
+          "text": "When changing the headline => render its landing frame again before reviewing the entrance in playback.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "b2n2r",
+          "text": "Apply the same check to the closing action, especially when replacing a short product name with a longer one.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 12,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "71fh8",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4pfb7",
+          "text": "Make every frame reproducible",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 13,
+              "length": 21,
+              "offset": 93
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 21,
+              "offset": 93,
+              "style": "Bold"
+            }
+          ],
+          "key": "5tagl",
+          "text": "Remotion uses React components and the current frame number to render the moment you choose. Remotion fundamentals",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 14,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "4e2iq",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 15,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "9p3e0",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [
+            {
+              "length": 19,
+              "offset": 23,
+              "style": "Bold"
+            }
+          ],
+          "key": "dkjgg",
+          "text": "Drive movement through `useCurrentFrame()` with interpolation or a spring for the changing values.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 16,
+              "length": 18,
+              "offset": 122
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 18,
+              "offset": 122,
+              "style": "Bold"
+            }
+          ],
+          "key": "2ojhe",
+          "text": "Drive animation with the current frame number to avoid flicker from independent Cascading Style Sheets (CSS) transitions. Animation guidance",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 17,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "1vs0p",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 18,
+              "length": 17,
+              "offset": 88
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 17,
+              "offset": 88,
+              "style": "Bold"
+            }
+          ],
+          "key": "175oq",
+          "text": "Derive any random variation from a fixed seed so the selected frame remains consistent. Seeded randomness",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "epmp5",
+          "text": "Write scene timing in seconds first, then convert it to frames at the chosen frame rate.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "fn66",
+          "text": "A 0.6-second entrance takes 18 frames at 30 frames per second.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "9lssm",
+          "text": "Store the entrance offset, destination, duration, and landing settings together so a revision touches one set of values.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 19,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "dp5ji",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "fn91e",
+          "text": "Motion needs a purpose inside the shot",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 20,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "f03pd",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "a4esc",
+          "text": "Entrance: introduce the main object.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5dt9r",
+          "text": "Hold: leave time to read and understand it.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "emhi",
+          "text": "Cursor movement: identify the next action.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5ta3c",
+          "text": "Transition: carry the viewer into the next state.",
+          "type": "unordered-list-item"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 21,
+              "length": 15,
+              "offset": 107
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 10,
+              "offset": 42,
+              "style": "Bold"
+            },
+            {
+              "length": 15,
+              "offset": 107,
+              "style": "Bold"
+            }
+          ],
+          "key": "2ce5q",
+          "text": "Tune the card's approach and landing with `spring()` duration, damping, stiffness, and overshoot controls. Spring settings",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "19gc",
+          "text": "Keep the destination fixed while changing one parameter and replaying the entrance.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5m6jj",
+          "text": "Start with the main object, then bring in supporting information after a small delay.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "3nj4a",
+          "text": "Try a 0.1-second offset between a headline and its supporting label, then tune the order in playback.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "6k9sn",
+          "text": "Specify a scale change from 1.00 to 1.03 over three seconds if you want a subtle push.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "6d620",
+          "text": "Constant percentage changes compound across frames.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4vuts",
+          "text": "During a reading hold, keep supporting movement quiet enough for the text to remain the focal point.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 22,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "bu7m2",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "1ucdr",
+          "text": "Decide what owns the screen",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5vfgi",
+          "text": "Keep attention on the button until its response appears, then let the result own the reading window.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "8qs7b",
+          "text": "If the cursor crosses a headline during a card entrance, delay one event or change the cursor path.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "333ta",
+          "text": "Count the reading window from the point where the words are legible.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "bhj17",
+          "text": "A hold lasting eight frames at 30 frames per second gives the viewer about 0.27 seconds.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "aaqhf",
+          "text": "Play at normal speed and read aloud; extend any hold that ends before you finish.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "82cqd",
+          "text": "Check interface labels at phone size.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4ni39",
+          "text": "For a fast card move, decide what blur should contribute to that specific entrance.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 23,
+              "length": 11,
+              "offset": 117
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 11,
+              "offset": 117,
+              "style": "Bold"
+            }
+          ],
+          "key": "5p4rv",
+          "text": "Inspect the sampled animation states blended by Remotion's motion-blur tools for smeared text and persistent trails. Motion blur",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 24,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "5if67",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "3g0h4",
+          "text": "Give the agent a bounded request: apply blur during the card's entrance, let it settle with the movement, and keep the reading hold clear.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "uvns",
+          "text": "Render the entrance and adjacent cut, checking for a clean scene boundary and readable text after the card settles.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 25,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "98t23",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "a213a",
+          "text": "Three images can direct the next pass",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "7ae84",
+          "text": "Render an opening frame, a frame showing the product result and the closing card.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "fpfd9",
+          "text": "Inspect the message and composition before adding detail to the movement.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "91nn3",
+          "text": "- Is the main text readable?\n- Is the product result visible?\n- Are elements cropped or overlapping?\n- Does the closing action have enough space?",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [
+            {
+              "length": 9,
+              "offset": 16,
+              "style": "Bold"
+            }
+          ],
+          "key": "1d7mp",
+          "text": "For the example `Launch` composition, use:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 26,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "arp9a",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 27,
+              "length": 15,
+              "offset": 108
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 10,
+              "offset": 37,
+              "style": "Bold"
+            },
+            {
+              "length": 15,
+              "offset": 108,
+              "style": "Bold"
+            }
+          ],
+          "key": "84um8",
+          "text": "Choose the product-result frame with `--frame` and change frame 240 if it lands elsewhere in your timeline. Still rendering",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 28,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "3259r",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "3aeeo",
+          "text": "Increase the gap where the headline touches the card. Reposition a result hidden behind another element.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "nhae",
+          "text": "Render the interval around the scene boundary and watch how attention transfers across it.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 29,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "3fpcp",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 30,
+              "length": 17,
+              "offset": 106
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 17,
+              "offset": 106,
+              "style": "Bold"
+            }
+          ],
+          "key": "3ch2d",
+          "text": "At 30 frames per second, this two-second range spans the opening's end and the product scene's beginning. Partial rendering",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 31,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "8bqai",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "a1fvl",
+          "text": "Give the agent an edit it can execute",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 32,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "21hoj",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "76h9j",
+          "text": "Use four fields in a correction: location, observed problem, change, and what should remain fixed.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 33,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "96s6n",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "2bdgi",
+          "text": "Fix missing information and unreadable text, then timing, then visual detail.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "879lj",
+          "text": "For an independent critique, open another session with the brief, images, and extracted frames.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "1vebn",
+          "text": "Review up to five frame-specific corrections and send the accepted edits to the builder.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "eq3o7",
+          "text": "An effective repair loop stays local:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 34,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "94da9",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 35,
+              "length": 22,
+              "offset": 128
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 23,
+              "offset": 127,
+              "style": "Bold"
+            }
+          ],
+          "key": "25eth",
+          "text": "Label scene-local frames explicitly: local frame 30 in a sequence starting at global frame 120 corresponds to global frame 150. Sequence frame offsets",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 36,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "973l8",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "87gab",
+          "text": "Sound has an event frame",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "12eer",
+          "text": "Place the click on the visible press and the reveal sound's strongest hit on the visual reveal.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "bl6va",
+          "text": "A soft lead-in or opening silence can shift the audible hit away from the file's start.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "b4iu8",
+          "text": "Use the waveform and playback to locate that hit, then offset the clip accordingly.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "39du3",
+          "text": "Write the cues beside the visual events:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 37,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "b4re7",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "aoo14",
+          "text": "Use your actual event frames for the cue list.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 38,
+              "length": 14,
+              "offset": 79
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 14,
+              "offset": 79,
+              "style": "Bold"
+            }
+          ],
+          "key": "d46t6",
+          "text": "Keep sounds and music in separate tracks with adjustable placement and volume. Remotion audio",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 39,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "5kg7i",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "2cp31",
+          "text": "Check the loudest event, quietest useful cue, and ending through headphones and a phone speaker.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 40,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "1llp0",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4t29j",
+          "text": "Put the tools in place",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 41,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "b38oc",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "18bdc",
+          "text": "Install Node.js, Claude Code, FFmpeg, and FFprobe before creating the Remotion project.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "f4kej",
+          "text": "Create the project and start its preview:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 42,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "4r1be",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [
+            {
+              "length": 14,
+              "offset": 93,
+              "style": "Bold"
+            }
+          ],
+          "key": "1bt34",
+          "text": "Select Claude Code in the skills installer, then start the model in a second terminal inside `launch-video`:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 43,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "k4cn",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 44,
+              "length": 14,
+              "offset": 86
+            },
+            {
+              "key": 45,
+              "length": 22,
+              "offset": 103
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 39,
+              "offset": 86,
+              "style": "Bold"
+            }
+          ],
+          "key": "fvqe8",
+          "text": "The skill installer configures implementation guidance for the selected coding agent. Remotion setup + Claude model selection",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [
+            {
+              "length": 9,
+              "offset": 25,
+              "style": "Bold"
+            },
+            {
+              "length": 16,
+              "offset": 52,
+              "style": "Bold"
+            }
+          ],
+          "key": "5fq7v",
+          "text": "Put product assets under `public/`, the reference at `reference.mp4`, and the brief at `BRIEF.md`.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [
+            {
+              "length": 10,
+              "offset": 7,
+              "style": "Bold"
+            },
+            {
+              "length": 6,
+              "offset": 42,
+              "style": "Bold"
+            }
+          ],
+          "key": "4ceag",
+          "text": "Create `frames/` for reference images and `out/` for exported previews.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "af9v5",
+          "text": "Extract the reference overview:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 46,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "73teg",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 47,
+              "length": 14,
+              "offset": 90
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 15,
+              "offset": 89,
+              "style": "Bold"
+            }
+          ],
+          "key": "bkrie",
+          "text": "This samples two images per second at a width of 960 pixels, preserving the aspect ratio. FFmpeg filters",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 48,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "706oa",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "feh57",
+          "text": "Paste this into Claude Code after saving the brief:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 49,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "6g300",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "2hvsm",
+          "text": "Inspect the opening still before asking for the remaining scenes, using the earlier commands to review each new scene.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 50,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "d68qc",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "bvuvn",
+          "text": "Export the film you actually approved",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "7ri63",
+          "text": "Once the picture and sound passes are accepted, render the whole composition:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 51,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "sriu",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "fo84m",
+          "text": "Watch the exported file at normal speed, following the first message, product action, and ending.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "22c5r",
+          "text": "Then inspect the metadata:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 52,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "460k6",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 53,
+              "length": 16,
+              "offset": 114
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 17,
+              "offset": 113,
+              "style": "Bold"
+            }
+          ],
+          "key": "alqlc",
+          "text": "For the example brief, expect 1080 by 1080 pixels, a frame rate of `30/1`, and approximately 20 seconds of video. FFprobe metadata",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "6f066",
+          "text": "Keep the approved render with its brief, scene timing, and audio cue list.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 54,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "ds35p",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "9j6uu",
+          "text": "Longer films need scene boundaries",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "9dvs9",
+          "text": "Give each scene an incoming state and an outgoing state.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "7t7t9",
+          "text": "For a continuous transition, use the card's ending position, scale, and highlighted field as the next scene's starting state.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "a0g7e",
+          "text": "Keep fonts, palette, spacing, and recurring elements in shared settings, with any deliberate scene exceptions recorded explicitly.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "8b062",
+          "text": "Work on one scene or a small related group, giving each task its assets, purpose, and boundary states.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 55,
+              "length": 20,
+              "offset": 81
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 20,
+              "offset": 81,
+              "style": "Bold"
+            }
+          ],
+          "key": "2vg1m",
+          "text": "When transitions overlap scenes, account for that overlap in the total duration. Remotion transitions",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4tkeb",
+          "text": "After a local edit, inspect both neighboring boundaries before watching the assembled film.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "95src",
+          "text": "Save accepted entrance, cursor, and text components for the next launch; review their timing when the assets or copy change.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 56,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "frl8c",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5ffru",
+          "text": "Your first product: the Launch Clip",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 57,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "56hnf",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "5eh8n",
+          "text": "Package the 20-second exercise as a launch clip for a developer releasing one feature.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "eu3ed",
+          "text": "For the export example, show a real report, animate the export action, and hold the finished file on screen.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "caf1a",
+          "text": "The buyer receives a video they can attach to their launch post or place on their product page.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "e3fdo",
+          "text": "Keep the first package small:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "bjqua",
+          "text": "- One feature and one approved script.\n- One 20-second video at 1080 by 1080 pixels.\n- One cover image taken from an approved frame.\n- One revision round covering timing, copy, and sound.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "4hdk5",
+          "text": "Use $150 as an illustrative pilot price to test against your workload and buyer feedback.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "c463c",
+          "text": "Here is a draft offer you can adapt:",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 58,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "8a8m0",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 59,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "2ejlp",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "6m6sa",
+          "text": "Make the sample before offering the package",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "8scjb",
+          "text": "Build one complete example with your own assets or a product whose owner has agreed to the demonstration.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "ap84",
+          "text": "Put the export beside its opening, action, and closing stills so a buyer can inspect the finished work.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "78jg",
+          "text": "Time the entire job, including asset preparation, feedback, rendering, and delivery.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 60,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "46iau",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "1oonq",
+          "text": "Find a buyer with an upcoming launch",
+          "type": "header-one"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 61,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "bihi7",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "d0sbo",
+          "text": "Choose a developer who has a working feature and a release date.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "7t8q0",
+          "text": "Identify one action their audience should understand, then draft a specific proposal: “Your export feature could be the entire 20-second clip.”",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "c116j",
+          "text": "Share the sample and package details with a suitable prospect, then ask which feature they want to show.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "14qv8",
+          "text": "Before starting, agree on the script, assets, deadline, payment terms, and revision scope.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "d3v57",
+          "text": "Record where the client can use the final video and whether you may include it in your portfolio.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "c5hjv",
+          "text": "During production, send the three stills for direction approval, followed by the moving preview and final export.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [],
+          "key": "j0kd",
+          "text": "Keep feedback tied to frame numbers so the included revision has a clear list of edits.",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 62,
+              "length": 16,
+              "offset": 111
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 17,
+              "offset": 110,
+              "style": "Bold"
+            }
+          ],
+          "key": "9oqdb",
+          "text": "Remotion permits commercial video creation for users covered by its license; check the terms for your version. Remotion license",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 63,
+              "length": 1,
+              "offset": 0
+            }
+          ],
+          "inlineStyleRanges": [],
+          "key": "3ghl2",
+          "text": " ",
+          "type": "atomic"
+        },
+        {
+          "data": {},
+          "entityRanges": [],
+          "inlineStyleRanges": [
+            {
+              "length": 30,
+              "offset": 0,
+              "style": "Bold"
+            },
+            {
+              "length": 30,
+              "offset": 0,
+              "style": "Italic"
+            }
+          ],
+          "key": "88aan",
+          "text": "Save this so you don't lose it",
+          "type": "unstyled"
+        },
+        {
+          "data": {
+            "mentions": [
+              {
+                "fromIndex": 7,
+                "text": "beamnxw",
+                "toIndex": 15
+              }
+            ]
+          },
+          "entityRanges": [
+            {
+              "key": 64,
+              "length": 8,
+              "offset": 7
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 33,
+              "offset": 0,
+              "style": "Bold"
+            },
+            {
+              "length": 33,
+              "offset": 0,
+              "style": "Italic"
+            }
+          ],
+          "key": "5gm37",
+          "text": "Follow @beamnxw for more alpha :)",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 65,
+              "length": 11,
+              "offset": 3
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 14,
+              "offset": 0,
+              "style": "Bold"
+            },
+            {
+              "length": 14,
+              "offset": 0,
+              "style": "Italic"
+            }
+          ],
+          "key": "cot9i",
+          "text": "=> my substack",
+          "type": "unstyled"
+        },
+        {
+          "data": {},
+          "entityRanges": [
+            {
+              "key": 66,
+              "length": 19,
+              "offset": 3
+            }
+          ],
+          "inlineStyleRanges": [
+            {
+              "length": 22,
+              "offset": 0,
+              "style": "Bold"
+            },
+            {
+              "length": 22,
+              "offset": 0,
+              "style": "Italic"
+            }
+          ],
+          "key": "fs3lj",
+          "text": "=> my telegram channel",
+          "type": "unstyled"
+        }
+      ],
+      "entityMap": [
+        {
+          "key": "45",
+          "value": {
+            "data": {
+              "url": "https://code.claude.com/docs/en/model-config"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "34",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nObserved defect\n    → one scoped edit\n    → affected frames\n    → surrounding scene boundary\n    → normal-speed playback\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "12",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "66",
+          "value": {
+            "data": {
+              "url": "https://t.me/beamnxw11"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "51",
+          "value": {
+            "data": {
+              "markdown": "```bash\nnpx remotion render Launch out/launch.mp4 --codec=h264\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "8",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "19",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "23",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/motion-blur"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "62",
+          "value": {
+            "data": {
+              "url": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "4",
+          "value": {
+            "data": {
+              "url": "https://platform.claude.com/docs/en/build-with-claude/vision#limitations"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "40",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "15",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nFRAME NUMBER\n    → element position\n    → scale and opacity\n    → visible product state\n    → text and cursor state\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "11",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "9",
+          "value": {
+            "data": {
+              "entityKey": "17303fce-d836-4141-88e9-22655c044b08",
+              "mediaItems": [
+                {
+                  "localMediaId": "6",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108609289560461312"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "44",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/ai/coding-agents"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "33",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nRevise the Launch composition using BRIEF.md.\nObserved defect: the cursor overlaps the result label at global frame210.\n\nChange only the cursor's post-press path:\nStart the departure at204 and reach its resting point by210.\nChoose the resting point inside the card, with 24 pixels of clearance from the result label.\nUse a path that stays clear of the label throughout the move.\nPreserve the press at195, reveal at210, card geometry, copy, and audio cues.\nHold the cursor at its destination through419.\n\nRender stills at195,210,222,240 and a preview of180 through249.\nCheck intermediate frames for overlap and jumps.\nReport the changed path coordinates and output filenames for review.\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "22",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "56",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "55",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/transitions"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "26",
+          "value": {
+            "data": {
+              "markdown": "```bash\nnpx remotion still Launch out/opening.png --frame=60\nnpx remotion still Launch out/product.png --frame=240\nnpx remotion still Launch out/closing.png --frame=540\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "50",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "37",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nBUTTON PRESS    frame 195    click transient\nRESULT REVEAL   frame 210    reveal accent\nCLOSING HOLD    frame 438    music settles\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "61",
+          "value": {
+            "data": {
+              "entityKey": "c0619d5c-5ae8-4fdf-8c10-9e8e606374f0",
+              "mediaItems": [
+                {
+                  "localMediaId": "29",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108615960391299072"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "13",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/the-fundamentals"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "46",
+          "value": {
+            "data": {
+              "markdown": "```bash\nffmpeg -i reference.mp4 -vf \"fps=2,scale=960:-2\" frames/ref-%04d.jpg\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "24",
+          "value": {
+            "data": {
+              "entityKey": "53c59369-ce93-4ee8-abef-41886b092714",
+              "mediaItems": [
+                {
+                  "localMediaId": "13",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108611403158347777"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "35",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/sequence"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "16",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/animating-properties"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "5",
+          "value": {
+            "data": {
+              "entityKey": "f44aaaf7-be58-4905-b7d3-55895f32c9ce",
+              "mediaItems": [
+                {
+                  "localMediaId": "2",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108607519899729920"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "10",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nGOAL\nDemonstrate how [product] exports a finished report.\nViewer: [who uses this feature].\nOpening copy: [outcome, maximum eight words].\nClosing copy: [one next action and destination].\n\nDELIVERY AND ASSETS\nComposition: Launch, 1080 by 1080, 30 fps, 600 frames.\nAll timeline numbers below are global, inclusive frame numbers.\nAssets under public/: [logo], [report screen], [exported-file screen], [font], [audio].\nInspect asset dimensions and font loading before implementation.\nRequest missing screens or illegible crops before proceeding.\n\nLAYOUT\nCoordinates use the canvas top-left as origin; units are pixels.\nBackground #101318, primary text #F5F7FA, accent #8AD8B0.\nKeep essential content inside a 64-pixel outer margin.\nHeadline box: x96, y112, width888; 64-pixel font, 1.1 line height, maximum two lines.\nProduct card: x120, y350, width840, height480, corner radius24.\nFit the supplied screen while keeping the export control readable.\nRecord button and result anchors from the fitted screen.\nLayer order: background, card, product content, cursor, headline.\n\nOPENING: FRAMES 0 THROUGH 119\nHeadline enters during 0 through 18: vertical offset24 to0, opacity0 to1.\nCard enters during 18 through 42: vertical offset60 to0, opacity0 to1.\nUse cubic ease-out with clamped endpoints for both entrances.\nHold the settled layout during 42 through 119.\n\nPRODUCT: FRAMES 120 THROUGH 419\nCarry the card into frame120 at its exact settled position and scale.\nMove the cursor to the measured button anchor during 150 through 180.\nChoose a path clear of text and record its waypoints.\nPress at195; animate the cursor scale1 at192, to0.92 at195, back to1 at201.\nShow the button response at195 using supplied assets or an approved accent overlay.\nMove the cursor toward a clear resting point during 204 through 222.\nShow the supplied exported-file state at210; finish its reveal by234.\nKeep the result readable and stationary through419.\n\nCLOSING: FRAMES 420 THROUGH 599\nCut to the supplied logo and closing copy at420.\nFade the closing copy in during 420 through 438; hold through599.\n\nIMPLEMENTATION AND REVIEW\nDrive animated values from useCurrentFrame; expose timing and layout constants.\nUse fixed seeds for any variation; keep the camera stationary for this pass.\nIf audio is supplied, align its audible click with195 and reveal hit with210.\nFirst build the opening and render frames0,18,42,60,119 plus its moving preview.\nCheck text wrapping, margins, screen readability, and settled positions.\nReport changed files, outputs, and unresolved issues; wait for feedback.\nAfter approval, build the remaining scenes and inspect frames120,195,234,419,420,540,599.\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "59",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "48",
+          "value": {
+            "data": {
+              "entityKey": "ce790fda-ee3f-40b8-9f4d-c6cf4c735bf6",
+              "mediaItems": [
+                {
+                  "localMediaId": "23",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108613892301533185"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "21",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/spring"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "54",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "43",
+          "value": {
+            "data": {
+              "markdown": "```bash\nclaude --model claude-opus-5-5\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "65",
+          "value": {
+            "data": {
+              "url": "https://substack.com/@beamnxw"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "57",
+          "value": {
+            "data": {
+              "entityKey": "37cb8b1b-a578-4ea2-ab09-a496080c9d79",
+              "mediaItems": [
+                {
+                  "localMediaId": "27",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108615021924073472"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "32",
+          "value": {
+            "data": {
+              "entityKey": "433b123b-b0b1-49c8-91d9-c179f15fffcb",
+              "mediaItems": [
+                {
+                  "localMediaId": "21",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108613116695080960"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "49",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nRead BRIEF.md and the installed Remotion guidance.\nInspect public/ and confirm that the required assets are available.\nSummarize the opening's layout, event frames, and animation curves.\nFlag any conflicting requirements or missing inputs before implementation.\nImplement only the first review stage specified in BRIEF.md.\nReturn the stills, moving preview, changed files, and checks performed.\nWait for approval before continuing.\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "6",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "36",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "1",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "39",
+          "value": {
+            "data": {
+              "entityKey": "bb4a4bc1-b4d4-4be9-af84-83e104ba99b1",
+              "mediaItems": [
+                {
+                  "localMediaId": "19",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108612726675099648"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "17",
+          "value": {
+            "data": {
+              "entityKey": "e4bfed6b-5039-476d-a687-351cbd69f1f9",
+              "mediaItems": [
+                {
+                  "localMediaId": "11",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108610483007709185"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "25",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "60",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "14",
+          "value": {
+            "data": {
+              "entityKey": "680e25eb-30bc-4216-ac89-d8f9e462b879",
+              "mediaItems": [
+                {
+                  "localMediaId": "8",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108610189742014464"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "47",
+          "value": {
+            "data": {
+              "url": "https://ffmpeg.org/ffmpeg-filters.html"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "31",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "58",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nLaunch Clip | $150 pilot\n\nSend your product screens, logo, and the feature you are launching.\nI will turn one product action into a 20-second launch video.\n\nIncludes:\nA short script for approval.\nA square MP4 and one cover image.\nOne revision round within the approved script and visual direction.\n\nWe agree on the delivery date after reviewing your assets.\nExtra formats, additional scenes, and project source files are quoted separately.\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "64",
+          "value": {
+            "data": {
+              "url": "https://x.com/@beamnxw"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "53",
+          "value": {
+            "data": {
+              "url": "https://ffmpeg.org/ffprobe.html"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "42",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nnpx create-video --yes --blank launch-video\ncd launch-video\nnpx remotion skills add\nnpm run dev\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "0",
+          "value": {
+            "data": {
+              "tweetId": "2102435511222890900"
+            },
+            "mutability": "Immutable",
+            "type": "TWEET"
+          }
+        },
+        {
+          "key": "20",
+          "value": {
+            "data": {
+              "entityKey": "e106a870-30b4-4d3c-a7e3-5238f7e9c71b",
+              "mediaItems": [
+                {
+                  "localMediaId": "15",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108611511010603008"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "27",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/cli/still"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "2",
+          "value": {
+            "data": {
+              "entityKey": "adc3d86f-3834-4348-a54f-8cc324c16121",
+              "mediaItems": [
+                {
+                  "localMediaId": "4",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108607736166383616"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "38",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/html5-audio"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "18",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/random"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "30",
+          "value": {
+            "data": {
+              "url": "https://www.remotion.dev/docs/cli/render#--frames"
+            },
+            "mutability": "Mutable",
+            "type": "LINK"
+          }
+        },
+        {
+          "key": "7",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\n4.0s    frame120    Report visible, card settled\n5.0s    frame150    Cursor approaches Export\n6.0s    frame180    Cursor reaches the button\n6.5s    frame195    Press registers\n7.0s    frame210    Finished file appears\n7.8s    frame234    Result label fully readable\n14.0s   frame420    Closing shot begins\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "29",
+          "value": {
+            "data": {
+              "markdown": "```bash\nnpx remotion render Launch out/transition.mp4 --frames=90-149 --codec=h264\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "41",
+          "value": {
+            "data": {
+              "entityKey": "443122c2-b210-406a-8a7e-1976c345fd83",
+              "mediaItems": [
+                {
+                  "localMediaId": "25",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108614616272044032"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        },
+        {
+          "key": "63",
+          "value": {
+            "data": {},
+            "mutability": "Immutable",
+            "type": "DIVIDER"
+          }
+        },
+        {
+          "key": "3",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nAnalyze the main product reveal in reference.mp4.\nFirst report its dimensions, frame rate, and duration using available tools.\nExtract overview images, then consecutive frames around the entrance and landing.\nInspect the extracted images with image tools.\n\nSave REFERENCE.md with:\nSource timestamps and frame numbers for entrance, landing, hold, and cut.\nObject bounding boxes at start and landing, in source-image coordinates.\nMovement direction, duration, scale change, opacity change, and visible overshoot.\nThe order in which product, headline, and supporting labels appear.\nThe readable hold and the state carried into the next shot.\n\nLabel measured values, visual estimates, and proposed creative choices separately.\nFor an uncertain value, identify the frames needed to check it.\n\nUse our assets to propose one original export-demonstration shot.\nSpecify its layout, focal point, entrance, product response, and reading hold.\nList missing assets and questions requiring approval.\nReturn this shot plan before implementation.\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "52",
+          "value": {
+            "data": {
+              "markdown": "```plaintext\nffprobe -v error -select_streams v:0 -show_entries stream=width,height,avg_frame_rate,duration -of json out/launch.mp4\n```"
+            },
+            "mutability": "Mutable",
+            "type": "MARKDOWN"
+          }
+        },
+        {
+          "key": "28",
+          "value": {
+            "data": {
+              "entityKey": "cd1bd0fb-bc40-432b-802e-d09002fe0658",
+              "mediaItems": [
+                {
+                  "localMediaId": "17",
+                  "mediaCategory": "DraftTweetImage",
+                  "mediaId": "2108611913563140096"
+                }
+              ]
+            },
+            "mutability": "Immutable",
+            "type": "MEDIA"
+          }
+        }
+      ]
+    },
+    "media_entities": [
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNMGl5WUAAKAAIZYgejRNegAAAA",
+        "media_id": "2108612726675099648",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 95.9,
+                "rgb": {
+                  "blue": 29,
+                  "green": 27,
+                  "red": 27
+                }
+              },
+              {
+                "percentage": 2.11,
+                "rgb": {
+                  "blue": 148,
+                  "green": 146,
+                  "red": 145
+                }
+              },
+              {
+                "percentage": 1.28,
+                "rgb": {
+                  "blue": 94,
+                  "green": 57,
+                  "red": 22
+                }
+              },
+              {
+                "percentage": 0.17,
+                "rgb": {
+                  "blue": 73,
+                  "green": 76,
+                  "red": 79
+                }
+              }
+            ]
+          },
+          "original_img_height": 379,
+          "original_img_url": "https://pbs.twimg.com/media/HUNMGl5WUAADQSu.jpg",
+          "original_img_width": 1451
+        },
+        "media_key": "3_2108612726675099648"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNNKcMWMAEKAAIZYgejRNegAAAA",
+        "media_id": "2108613892301533185",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 94.6,
+                "rgb": {
+                  "blue": 49,
+                  "green": 49,
+                  "red": 49
+                }
+              },
+              {
+                "percentage": 2.79,
+                "rgb": {
+                  "blue": 57,
+                  "green": 90,
+                  "red": 57
+                }
+              },
+              {
+                "percentage": 2.36,
+                "rgb": {
+                  "blue": 127,
+                  "green": 126,
+                  "red": 125
+                }
+              },
+              {
+                "percentage": 0.12,
+                "rgb": {
+                  "blue": 78,
+                  "green": 65,
+                  "red": 69
+                }
+              },
+              {
+                "percentage": 0.1,
+                "rgb": {
+                  "blue": 233,
+                  "green": 232,
+                  "red": 232
+                }
+              }
+            ]
+          },
+          "original_img_height": 909,
+          "original_img_url": "https://pbs.twimg.com/media/HUNNKcMWMAEh7uX.jpg",
+          "original_img_width": 880
+        },
+        "media_key": "3_2108613892301533185"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNK/1MWMAAKAAIZYgejRNegAAAA",
+        "media_id": "2108611511010603008",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 79.14,
+                "rgb": {
+                  "blue": 235,
+                  "green": 237,
+                  "red": 238
+                }
+              },
+              {
+                "percentage": 13.28,
+                "rgb": {
+                  "blue": 32,
+                  "green": 32,
+                  "red": 32
+                }
+              },
+              {
+                "percentage": 10.05,
+                "rgb": {
+                  "blue": 106,
+                  "green": 107,
+                  "red": 107
+                }
+              }
+            ]
+          },
+          "original_img_height": 1254,
+          "original_img_url": "https://pbs.twimg.com/media/HUNK_1MWMAASSv-.jpg",
+          "original_img_width": 1254
+        },
+        "media_key": "3_2108611511010603008"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNMdS1W8AAKAAIZYgejRNegAAAA",
+        "media_id": "2108613116695080960",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 69.51,
+                "rgb": {
+                  "blue": 239,
+                  "green": 243,
+                  "red": 243
+                }
+              },
+              {
+                "percentage": 20.73,
+                "rgb": {
+                  "blue": 38,
+                  "green": 38,
+                  "red": 37
+                }
+              },
+              {
+                "percentage": 13.76,
+                "rgb": {
+                  "blue": 118,
+                  "green": 119,
+                  "red": 118
+                }
+              }
+            ]
+          },
+          "original_img_height": 1254,
+          "original_img_url": "https://pbs.twimg.com/media/HUNMdS1W8AAe9eA.jpg",
+          "original_img_width": 1254
+        },
+        "media_key": "3_2108613116695080960"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNJy7FXgAAKAAIZYgejRNegAAAA",
+        "media_id": "2108610189742014464",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 97.24,
+                "rgb": {
+                  "blue": 46,
+                  "green": 42,
+                  "red": 41
+                }
+              },
+              {
+                "percentage": 2.28,
+                "rgb": {
+                  "blue": 123,
+                  "green": 120,
+                  "red": 119
+                }
+              },
+              {
+                "percentage": 0.17,
+                "rgb": {
+                  "blue": 69,
+                  "green": 56,
+                  "red": 84
+                }
+              },
+              {
+                "percentage": 0.14,
+                "rgb": {
+                  "blue": 96,
+                  "green": 62,
+                  "red": 32
+                }
+              }
+            ]
+          },
+          "original_img_height": 911,
+          "original_img_url": "https://pbs.twimg.com/media/HUNJy7FXgAAvZZB.jpg",
+          "original_img_width": 1484
+        },
+        "media_key": "3_2108610189742014464"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNKD/lW4AEKAAIZYgejRNegAAAA",
+        "media_id": "2108610483007709185",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 97.78,
+                "rgb": {
+                  "blue": 54,
+                  "green": 42,
+                  "red": 40
+                }
+              },
+              {
+                "percentage": 1.69,
+                "rgb": {
+                  "blue": 131,
+                  "green": 130,
+                  "red": 130
+                }
+              },
+              {
+                "percentage": 0.18,
+                "rgb": {
+                  "blue": 91,
+                  "green": 57,
+                  "red": 23
+                }
+              },
+              {
+                "percentage": 0.16,
+                "rgb": {
+                  "blue": 69,
+                  "green": 74,
+                  "red": 72
+                }
+              },
+              {
+                "percentage": 0.14,
+                "rgb": {
+                  "blue": 68,
+                  "green": 56,
+                  "red": 86
+                }
+              }
+            ]
+          },
+          "original_img_height": 916,
+          "original_img_url": "https://pbs.twimg.com/media/HUNKD_lW4AEAt0A.jpg",
+          "original_img_width": 1471
+        },
+        "media_key": "3_2108610483007709185"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNPC0bXsAAKAAIZYgejRNegAAAA",
+        "media_id": "2108615960391299072",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 91.19,
+                "rgb": {
+                  "blue": 243,
+                  "green": 247,
+                  "red": 247
+                }
+              },
+              {
+                "percentage": 5.69,
+                "rgb": {
+                  "blue": 44,
+                  "green": 44,
+                  "red": 44
+                }
+              }
+            ]
+          },
+          "original_img_height": 1254,
+          "original_img_url": "https://pbs.twimg.com/media/HUNPC0bXsAAOYJ2.jpg",
+          "original_img_width": 1254
+        },
+        "media_key": "3_2108615960391299072"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNOMMXWQAAKAAIZYgejRNegAAAA",
+        "media_id": "2108615021924073472",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 79.67,
+                "rgb": {
+                  "blue": 240,
+                  "green": 243,
+                  "red": 244
+                }
+              },
+              {
+                "percentage": 15.4,
+                "rgb": {
+                  "blue": 32,
+                  "green": 33,
+                  "red": 33
+                }
+              },
+              {
+                "percentage": 0.17,
+                "rgb": {
+                  "blue": 44,
+                  "green": 66,
+                  "red": 138
+                }
+              },
+              {
+                "percentage": 0.16,
+                "rgb": {
+                  "blue": 128,
+                  "green": 131,
+                  "red": 132
+                }
+              }
+            ]
+          },
+          "original_img_height": 1254,
+          "original_img_url": "https://pbs.twimg.com/media/HUNOMMXWQAApVRN.jpg",
+          "original_img_width": 1254
+        },
+        "media_key": "3_2108615021924073472"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNI+hpXEAAKAAIZYgejRNegAAAA",
+        "media_id": "2108609289560461312",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 75.65,
+                "rgb": {
+                  "blue": 236,
+                  "green": 238,
+                  "red": 238
+                }
+              },
+              {
+                "percentage": 19.34,
+                "rgb": {
+                  "blue": 29,
+                  "green": 30,
+                  "red": 30
+                }
+              }
+            ]
+          },
+          "original_img_height": 1254,
+          "original_img_url": "https://pbs.twimg.com/media/HUNI-hpXEAAbyFC.jpg",
+          "original_img_width": 1254
+        },
+        "media_key": "3_2108609289560461312"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNHXhJXQAAKAAIZYgejRNegAAAA",
+        "media_id": "2108607519899729920",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 98.9,
+                "rgb": {
+                  "blue": 21,
+                  "green": 21,
+                  "red": 21
+                }
+              },
+              {
+                "percentage": 0.68,
+                "rgb": {
+                  "blue": 96,
+                  "green": 98,
+                  "red": 98
+                }
+              },
+              {
+                "percentage": 0.49,
+                "rgb": {
+                  "blue": 205,
+                  "green": 205,
+                  "red": 205
+                }
+              }
+            ]
+          },
+          "original_img_height": 895,
+          "original_img_url": "https://pbs.twimg.com/media/HUNHXhJXQAANwgi.jpg",
+          "original_img_width": 1834
+        },
+        "media_key": "3_2108607519899729920"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNK5jaXYAEKAAIZYgejRNegAAAA",
+        "media_id": "2108611403158347777",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 95.87,
+                "rgb": {
+                  "blue": 29,
+                  "green": 27,
+                  "red": 27
+                }
+              },
+              {
+                "percentage": 2.34,
+                "rgb": {
+                  "blue": 122,
+                  "green": 120,
+                  "red": 120
+                }
+              },
+              {
+                "percentage": 1.15,
+                "rgb": {
+                  "blue": 106,
+                  "green": 61,
+                  "red": 23
+                }
+              },
+              {
+                "percentage": 0.43,
+                "rgb": {
+                  "blue": 74,
+                  "green": 76,
+                  "red": 81
+                }
+              },
+              {
+                "percentage": 0.21,
+                "rgb": {
+                  "blue": 208,
+                  "green": 209,
+                  "red": 209
+                }
+              }
+            ]
+          },
+          "original_img_height": 473,
+          "original_img_url": "https://pbs.twimg.com/media/HUNK5jaXYAEAem0.jpg",
+          "original_img_width": 1152
+        },
+        "media_key": "3_2108611403158347777"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNLXQ0WcAAKAAIZYgejRNegAAAA",
+        "media_id": "2108611913563140096",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 96.31,
+                "rgb": {
+                  "blue": 29,
+                  "green": 27,
+                  "red": 27
+                }
+              },
+              {
+                "percentage": 2.51,
+                "rgb": {
+                  "blue": 125,
+                  "green": 124,
+                  "red": 124
+                }
+              },
+              {
+                "percentage": 0.93,
+                "rgb": {
+                  "blue": 102,
+                  "green": 60,
+                  "red": 23
+                }
+              },
+              {
+                "percentage": 0.16,
+                "rgb": {
+                  "blue": 71,
+                  "green": 75,
+                  "red": 79
+                }
+              }
+            ]
+          },
+          "original_img_height": 884,
+          "original_img_url": "https://pbs.twimg.com/media/HUNLXQ0WcAAE1JN.png",
+          "original_img_width": 1460
+        },
+        "media_key": "3_2108611913563140096"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNN0lMXgAAKAAIZYgejRNegAAAA",
+        "media_id": "2108614616272044032",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 66.72,
+                "rgb": {
+                  "blue": 241,
+                  "green": 244,
+                  "red": 244
+                }
+              },
+              {
+                "percentage": 27.95,
+                "rgb": {
+                  "blue": 34,
+                  "green": 34,
+                  "red": 34
+                }
+              },
+              {
+                "percentage": 0.14,
+                "rgb": {
+                  "blue": 145,
+                  "green": 168,
+                  "red": 235
+                }
+              }
+            ]
+          },
+          "original_img_height": 1254,
+          "original_img_url": "https://pbs.twimg.com/media/HUNN0lMXgAAYyK0.jpg",
+          "original_img_width": 1254
+        },
+        "media_key": "3_2108614616272044032"
+      },
+      {
+        "id": "QXBpTWVkaWE6DAAFCgABHUNHkGzWgAAKAAIZYgejRNegAAAA",
+        "media_id": "2108607736166383616",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 58.02,
+                "rgb": {
+                  "blue": 230,
+                  "green": 232,
+                  "red": 232
+                }
+              },
+              {
+                "percentage": 35.75,
+                "rgb": {
+                  "blue": 27,
+                  "green": 27,
+                  "red": 27
+                }
+              },
+              {
+                "percentage": 0.12,
+                "rgb": {
+                  "blue": 135,
+                  "green": 158,
+                  "red": 225
+                }
+              }
+            ]
+          },
+          "original_img_height": 1254,
+          "original_img_url": "https://pbs.twimg.com/media/HUNHkGzWgAApW8m.jpg",
+          "original_img_width": 1254
+        },
+        "media_key": "3_2108607736166383616"
+      }
+    ]
+  },
+  "twitter_card": "tweet",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

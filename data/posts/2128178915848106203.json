@@ -1,0 +1,692 @@
+{
+  "url": "https://x.com/Av1dlive/status/2128178915848106203",
+  "id": "2128178915848106203",
+  "text": "holy f*ck… Addy Osmani, member of technical staff at Anthropic, just dropped 9 of his PERSONAL agentic workflows for Opus 5.5 and Fable 5.2\n\nthis is pure f*cking gold\n\n99% of people use Claude Code at 2% of its power… these 9 unlock the other 98%\n\nNo coding. Just paste.\nTime needed: 2 minutes\nActions: send the 9 pages to Claude Code\n\nI am begging you, don't run another agent until you've sent this to yours.\n\nSteal this before everyone starts using it:",
+  "raw_text": {
+    "text": "holy f*ck… Addy Osmani, member of technical staff at Anthropic, just dropped 9 of his PERSONAL agentic workflows for Opus 5.5 and Fable 5.2\n\nthis is pure f*cking gold\n\n99% of people use Claude Code at 2% of its power… these 9 unlock the other 98%\n\nNo coding. Just paste.\nTime needed: 2 minutes\nActions: send the 9 pages to Claude Code\n\nI am begging you, don't run another agent until you've sent this to yours.\n\nSteal this before everyone starts using it:",
+    "display_text_range": [
+      0,
+      455
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178687166369792",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/1"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178708100087808",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/2"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178721211428864",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/3"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178737653153793",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/4"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178800404070400",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/5"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178844507226112",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/6"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178854447788032",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/7"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178867697561600",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/8"
+      },
+      {
+        "type": "media",
+        "indices": [
+          276,
+          299
+        ],
+        "id": "2128178879546417152",
+        "display": "pic.x.com/8p8F2rBxRp",
+        "original": "https://t.co/8p8F2rBxRp",
+        "replacement": "https://x.com/Av1dlive/status/2128178915848106203/photo/9"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "Av1dlive",
+    "url": "https://x.com/Av1dlive",
+    "id": "1713062826175299584",
+    "followers": 34823,
+    "following": 440,
+    "likes": 49017,
+    "media_count": 1163,
+    "name": "Avid",
+    "description": "co-founder of cheapest ai teammate (http://serein.pro) / OSS Ambassador @evermind / giving ai tokens free (http://tokenmaxx.pro) /",
+    "raw_description": {
+      "text": "co-founder of cheapest ai teammate (https://t.co/lPuWxlhYsX) / OSS Ambassador @evermind / giving ai tokens free (https://t.co/ktElfXCLfh) /",
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            36,
+            59
+          ],
+          "original": "https://t.co/lPuWxlhYsX",
+          "replacement": "http://serein.pro",
+          "display": "serein.pro"
+        },
+        {
+          "type": "url",
+          "indices": [
+            113,
+            136
+          ],
+          "original": "https://t.co/ktElfXCLfh",
+          "replacement": "http://tokenmaxx.pro",
+          "display": "tokenmaxx.pro"
+        }
+      ]
+    },
+    "location": "in a terminal prompting ",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1713062826175299584/1782045055",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2010392290590912512/x7vtAe5W_200x200.jpg",
+    "joined": "Sat Oct 14 05:23:09 +0000 2023",
+    "protected": false,
+    "website": {
+      "url": "https://avidlive.ai",
+      "display_url": "avidlive.ai"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 41,
+  "retweets": 140,
+  "likes": 1293,
+  "bookmarks": 3366,
+  "quotes": 1,
+  "created_at": "Wed Dec 02 17:26:07 +0000 2026",
+  "created_timestamp": 1796232367,
+  "possibly_sensitive": false,
+  "views": 144849,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "type": "photo",
+        "id": "2128178687166369792",
+        "url": "https://pbs.twimg.com/media/HYjPPYsb0AAKccu.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178708100087808",
+        "url": "https://pbs.twimg.com/media/HYjPQmrbAAAeZ9e.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178721211428864",
+        "url": "https://pbs.twimg.com/media/HYjPRXhaMAAxDD6.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178737653153793",
+        "url": "https://pbs.twimg.com/media/HYjPSUxbAAE-92W.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178800404070400",
+        "url": "https://pbs.twimg.com/media/HYjPV-iaAAAPlfo.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178844507226112",
+        "url": "https://pbs.twimg.com/media/HYjPYi1awAAlTWH.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178854447788032",
+        "url": "https://pbs.twimg.com/media/HYjPZH3bsAAsjst.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178867697561600",
+        "url": "https://pbs.twimg.com/media/HYjPZ5ObMAAIb5y.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178879546417152",
+        "url": "https://pbs.twimg.com/media/HYjPalXaYAAr847.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      }
+    ],
+    "photos": [
+      {
+        "type": "photo",
+        "id": "2128178687166369792",
+        "url": "https://pbs.twimg.com/media/HYjPPYsb0AAKccu.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178708100087808",
+        "url": "https://pbs.twimg.com/media/HYjPQmrbAAAeZ9e.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178721211428864",
+        "url": "https://pbs.twimg.com/media/HYjPRXhaMAAxDD6.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178737653153793",
+        "url": "https://pbs.twimg.com/media/HYjPSUxbAAE-92W.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178800404070400",
+        "url": "https://pbs.twimg.com/media/HYjPV-iaAAAPlfo.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178844507226112",
+        "url": "https://pbs.twimg.com/media/HYjPYi1awAAlTWH.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178854447788032",
+        "url": "https://pbs.twimg.com/media/HYjPZH3bsAAsjst.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178867697561600",
+        "url": "https://pbs.twimg.com/media/HYjPZ5ObMAAIb5y.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      },
+      {
+        "type": "photo",
+        "id": "2128178879546417152",
+        "url": "https://pbs.twimg.com/media/HYjPalXaYAAr847.jpg?name=orig",
+        "width": 892,
+        "height": 4096
+      }
+    ],
+    "mosaic": {
+      "type": "mosaic_photo",
+      "formats": {
+        "jpeg": "https://mosaic.fxtwitter.com/jpeg/2128178915848106203/HYjPPYsb0AAKccu/HYjPQmrbAAAeZ9e/HYjPRXhaMAAxDD6/HYjPSUxbAAE-92W",
+        "webp": "https://mosaic.fxtwitter.com/webp/2128178915848106203/HYjPPYsb0AAKccu/HYjPQmrbAAAeZ9e/HYjPRXhaMAAxDD6/HYjPSUxbAAE-92W"
+      }
+    }
+  },
+  "quote": {
+    "url": "https://x.com/Av1dlive/status/2128143693874090290",
+    "id": "2128143693874090290",
+    "text": "someone just handed me the design files openai, anthropic and apple give their AI… \n\nand my frontends stopped looking like AI slop overnight\n\n11 real DESIGN.md files: openai, anthropic, nvidia, google, microsoft, aws, meta, deepseek, xAI, qwen, apple\n\npaste one into your project and claude builds UI like that company's design team made it…\n\ni'm begging you, don't design anything until you've pasted these into opus 5.5 ↓",
+    "raw_text": {
+      "text": "someone just handed me the design files openai, anthropic and apple give their AI… \n\nand my frontends stopped looking like AI slop overnight\n\n11 real DESIGN.md files: openai, anthropic, nvidia, google, microsoft, aws, meta, deepseek, xAI, qwen, apple\n\npaste one into your project and claude builds UI like that company's design team made it…\n\ni'm begging you, don't design anything until you've pasted these into opus 5.5 ↓",
+      "display_text_range": [
+        0,
+        423
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142432529477632",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/1"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142462950813696",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/2"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142480612917248",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/3"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142491346243584",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/4"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142516637847553",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/5"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142542009200640",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/6"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142572740894721",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/7"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142619901591552",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/8"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142640806002688",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/9"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142660208902145",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/10"
+        },
+        {
+          "type": "media",
+          "indices": [
+            280,
+            303
+          ],
+          "id": "2128142683369857024",
+          "display": "pic.x.com/CdiS7f0G5A",
+          "original": "https://t.co/CdiS7f0G5A",
+          "replacement": "https://x.com/Av1dlive/status/2128143693874090290/photo/11"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "Av1dlive",
+      "url": "https://x.com/Av1dlive",
+      "id": "1713062826175299584",
+      "followers": 34823,
+      "following": 440,
+      "likes": 49017,
+      "media_count": 1163,
+      "name": "Avid",
+      "description": "co-founder of cheapest ai teammate (http://serein.pro) / OSS Ambassador @evermind / giving ai tokens free (http://tokenmaxx.pro) /",
+      "raw_description": {
+        "text": "co-founder of cheapest ai teammate (https://t.co/lPuWxlhYsX) / OSS Ambassador @evermind / giving ai tokens free (https://t.co/ktElfXCLfh) /",
+        "facets": [
+          {
+            "type": "url",
+            "indices": [
+              36,
+              59
+            ],
+            "original": "https://t.co/lPuWxlhYsX",
+            "replacement": "http://serein.pro",
+            "display": "serein.pro"
+          },
+          {
+            "type": "url",
+            "indices": [
+              113,
+              136
+            ],
+            "original": "https://t.co/ktElfXCLfh",
+            "replacement": "http://tokenmaxx.pro",
+            "display": "tokenmaxx.pro"
+          }
+        ]
+      },
+      "location": "in a terminal prompting ",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1713062826175299584/1782045055",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2010392290590912512/x7vtAe5W_200x200.jpg",
+      "joined": "Sat Oct 14 05:23:09 +0000 2023",
+      "protected": false,
+      "website": {
+        "url": "https://avidlive.ai",
+        "display_url": "avidlive.ai"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 20,
+    "retweets": 10,
+    "likes": 161,
+    "bookmarks": 315,
+    "quotes": 4,
+    "created_at": "Wed Dec 02 15:06:10 +0000 2026",
+    "created_timestamp": 1796223970,
+    "possibly_sensitive": false,
+    "views": 144832,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "en",
+    "replying_to": null,
+    "replying_to_status": null,
+    "media": {
+      "all": [
+        {
+          "type": "photo",
+          "id": "2128142432529477632",
+          "url": "https://pbs.twimg.com/media/HYiuRFpa8AAYU_T.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142462950813696",
+          "url": "https://pbs.twimg.com/media/HYiuS2-bsAAmLdh.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142480612917248",
+          "url": "https://pbs.twimg.com/media/HYiuT4xaAAA__D9.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142491346243584",
+          "url": "https://pbs.twimg.com/media/HYiuUgwbkAArATS.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142516637847553",
+          "url": "https://pbs.twimg.com/media/HYiuV--a0AELBMs.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142542009200640",
+          "url": "https://pbs.twimg.com/media/HYiuXdfa8AAVbe6.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142572740894721",
+          "url": "https://pbs.twimg.com/media/HYiuZP-bYAEQmBe.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142619901591552",
+          "url": "https://pbs.twimg.com/media/HYiub_qagAAZHwZ.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142640806002688",
+          "url": "https://pbs.twimg.com/media/HYiudNiagAAEFpB.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142660208902145",
+          "url": "https://pbs.twimg.com/media/HYiueV0bQAE6Kzw.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142683369857024",
+          "url": "https://pbs.twimg.com/media/HYiufsGbYAANLMx.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        }
+      ],
+      "photos": [
+        {
+          "type": "photo",
+          "id": "2128142432529477632",
+          "url": "https://pbs.twimg.com/media/HYiuRFpa8AAYU_T.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142462950813696",
+          "url": "https://pbs.twimg.com/media/HYiuS2-bsAAmLdh.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142480612917248",
+          "url": "https://pbs.twimg.com/media/HYiuT4xaAAA__D9.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142491346243584",
+          "url": "https://pbs.twimg.com/media/HYiuUgwbkAArATS.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142516637847553",
+          "url": "https://pbs.twimg.com/media/HYiuV--a0AELBMs.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142542009200640",
+          "url": "https://pbs.twimg.com/media/HYiuXdfa8AAVbe6.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142572740894721",
+          "url": "https://pbs.twimg.com/media/HYiuZP-bYAEQmBe.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142619901591552",
+          "url": "https://pbs.twimg.com/media/HYiub_qagAAZHwZ.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142640806002688",
+          "url": "https://pbs.twimg.com/media/HYiudNiagAAEFpB.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142660208902145",
+          "url": "https://pbs.twimg.com/media/HYiueV0bQAE6Kzw.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        },
+        {
+          "type": "photo",
+          "id": "2128142683369857024",
+          "url": "https://pbs.twimg.com/media/HYiufsGbYAANLMx.jpg?name=orig",
+          "width": 874,
+          "height": 4096
+        }
+      ],
+      "mosaic": {
+        "type": "mosaic_photo",
+        "formats": {
+          "jpeg": "https://mosaic.fxtwitter.com/jpeg/2128143693874090290/HYiuRFpa8AAYU_T/HYiuS2-bsAAmLdh/HYiuT4xaAAA__D9/HYiuUgwbkAArATS",
+          "webp": "https://mosaic.fxtwitter.com/webp/2128143693874090290/HYiuRFpa8AAYU_T/HYiuS2-bsAAmLdh/HYiuT4xaAAA__D9/HYiuUgwbkAArATS"
+        }
+      }
+    },
+    "twitter_card": "summary_large_image",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "summary_large_image",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

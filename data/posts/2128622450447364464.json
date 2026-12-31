@@ -1,0 +1,2001 @@
+{
+  "url": "https://x.com/danikkk_wqs/status/2128622450447364464",
+  "id": "2128622450447364464",
+  "text": "This is f*cking wild, the Claude Code setups Anthropic's team uses internally went public 5 days ago, and almost nobody has found them yet\n\n7 free repos, 310K+ stars ↓\n\nClaude Code Playground (just dropped)\nthe configs, hooks and workflows Anthropic's own people actually use, copy one and skip the blank page\nhttp://github.com/anthropics/claude-code-playground\n\nSkills (201.9K stars)\nthe exact skills Claude uses to make Word docs, PDFs, slides and spreadsheets\nhttp://github.com/anthropics/skills\n\nClaude Plugins Official (48.8K stars)\nAnthropic's official plugin directory, every plugin installs with one command\nhttp://github.com/anthropics/claude-plugins-official\n\nFinancial Services (41.1K stars)\nready-made agents for equity research, banking and wealth management, the work junior analysts get hired for\nhttp://github.com/anthropics/financial-services\n\nClaude Quickstarts (17.9K stars)\nready-to-deploy apps, from a support bot to a financial data analyst, fork one and ship it\nhttp://github.com/anthropics/claude-quickstarts\n\nSecurity Review (6.7K stars)\nClaude checks every pull request for security holes before it ships\nhttp://github.com/anthropics/claude-code-security-review\n\nLaunch Your Agent (1K stars)\ninterviews you about your idea, then launches your agent in Anthropic's cloud, so it keeps running even with your laptop closed\nhttp://github.com/anthropics/launch-your-agent\n\nAnthropic's team never starts from an empty chat, so why do you?\n\nsave it, copy their setup tonight and make it yours",
+  "raw_text": {
+    "text": "This is f*cking wild, the Claude Code setups Anthropic's team uses internally went public 5 days ago, and almost nobody has found them yet\n\n7 free repos, 310K+ stars ↓\n\nClaude Code Playground (just dropped)\nthe configs, hooks and workflows Anthropic's own people actually use, copy one and skip the blank page\nhttps://t.co/wtdUVy39LE\n\nSkills (201.9K stars)\nthe exact skills Claude uses to make Word docs, PDFs, slides and spreadsheets\nhttps://t.co/VXyzL4QA6A\n\nClaude Plugins Official (48.8K stars)\nAnthropic's official plugin directory, every plugin installs with one command\nhttps://t.co/Z2hTcFuUi3\n\nFinancial Services (41.1K stars)\nready-made agents for equity research, banking and wealth management, the work junior analysts get hired for\nhttps://t.co/3HhBogF9HG\n\nClaude Quickstarts (17.9K stars)\nready-to-deploy apps, from a support bot to a financial data analyst, fork one and ship it\nhttps://t.co/aO9Jq9C51s\n\nSecurity Review (6.7K stars)\nClaude checks every pull request for security holes before it ships\nhttps://t.co/hBSY8tPDgj\n\nLaunch Your Agent (1K stars)\ninterviews you about your idea, then launches your agent in Anthropic's cloud, so it keeps running even with your laptop closed\nhttps://t.co/RWroAuOiVH\n\nAnthropic's team never starts from an empty chat, so why do you?\n\nsave it, copy their setup tonight and make it yours",
+    "display_text_range": [
+      0,
+      1338
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          277,
+          300
+        ],
+        "id": "2128622330133819392",
+        "display": "pic.x.com/ItoZAnFX4U",
+        "original": "https://t.co/ItoZAnFX4U",
+        "replacement": "https://x.com/danikkk_wqs/status/2128622450447364464/video/1"
+      },
+      {
+        "type": "url",
+        "indices": [
+          310,
+          333
+        ],
+        "original": "https://t.co/wtdUVy39LE",
+        "replacement": "http://github.com/anthropics/claude-code-playground",
+        "display": "github.com/anthropics/cla…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          435,
+          458
+        ],
+        "original": "https://t.co/VXyzL4QA6A",
+        "replacement": "http://github.com/anthropics/skills",
+        "display": "github.com/anthropics/ski…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          576,
+          599
+        ],
+        "original": "https://t.co/Z2hTcFuUi3",
+        "replacement": "http://github.com/anthropics/claude-plugins-official",
+        "display": "github.com/anthropics/cla…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          743,
+          766
+        ],
+        "original": "https://t.co/3HhBogF9HG",
+        "replacement": "http://github.com/anthropics/financial-services",
+        "display": "github.com/anthropics/fin…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          892,
+          915
+        ],
+        "original": "https://t.co/aO9Jq9C51s",
+        "replacement": "http://github.com/anthropics/claude-quickstarts",
+        "display": "github.com/anthropics/cla…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1014,
+          1037
+        ],
+        "original": "https://t.co/hBSY8tPDgj",
+        "replacement": "http://github.com/anthropics/claude-code-security-review",
+        "display": "github.com/anthropics/cla…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1196,
+          1219
+        ],
+        "original": "https://t.co/RWroAuOiVH",
+        "replacement": "http://github.com/anthropics/launch-your-agent",
+        "display": "github.com/anthropics/lau…"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "danikkk_wqs",
+    "url": "https://x.com/danikkk_wqs",
+    "id": "1980740384054734848",
+    "followers": 5797,
+    "following": 64,
+    "likes": 13728,
+    "media_count": 495,
+    "name": "Brucky",
+    "description": "I try tomorrow's AI today | Dm open",
+    "raw_description": {
+      "text": "I try tomorrow's AI today | Dm open",
+      "facets": []
+    },
+    "location": "London, England",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1980740384054734848/1797122292",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2131460777647181825/2ILpWz4X_200x200.jpg",
+    "joined": "Tue Oct 21 20:58:17 +0000 2025",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 9,
+  "retweets": 22,
+  "likes": 140,
+  "bookmarks": 215,
+  "quotes": 0,
+  "created_at": "Thu Dec 03 22:48:34 +0000 2026",
+  "created_timestamp": 1796338114,
+  "possibly_sensitive": false,
+  "views": 16349,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2128622330133819392",
+        "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/1080x1350/RWJG2NV1Fvg9h7Nr.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128622330133819392/img/zrI6Klyyaa6l_lMp.jpg",
+        "duration": 20,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/pl/reYVFVu9aBxkBvRN.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/320x400/8p_AAC_naOaJXb8w.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/480x600/capuyV-VLaTNPoNw.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/720x900/owkgvjYLD5AT_S-i.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/1080x1350/RWJG2NV1Fvg9h7Nr.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/pl/reYVFVu9aBxkBvRN.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/320x400/8p_AAC_naOaJXb8w.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/480x600/capuyV-VLaTNPoNw.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/720x900/owkgvjYLD5AT_S-i.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/1080x1350/RWJG2NV1Fvg9h7Nr.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2128622330133819392",
+        "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/1080x1350/RWJG2NV1Fvg9h7Nr.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128622330133819392/img/zrI6Klyyaa6l_lMp.jpg",
+        "duration": 20,
+        "width": 1080,
+        "height": 1350,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/pl/reYVFVu9aBxkBvRN.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/320x400/8p_AAC_naOaJXb8w.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/480x600/capuyV-VLaTNPoNw.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/720x900/owkgvjYLD5AT_S-i.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/1080x1350/RWJG2NV1Fvg9h7Nr.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/pl/reYVFVu9aBxkBvRN.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/320x400/8p_AAC_naOaJXb8w.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/480x600/capuyV-VLaTNPoNw.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/720x900/owkgvjYLD5AT_S-i.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128622330133819392/vid/avc1/1080x1350/RWJG2NV1Fvg9h7Nr.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/danikkk_wqs/status/2113001913662734619",
+    "id": "2113001913662734619",
+    "text": "https://x.com/i/article/2112980660566851585",
+    "raw_text": {
+      "text": "https://t.co/LKghIM2a0E",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/LKghIM2a0E",
+          "replacement": "https://x.com/i/article/2112980660566851585",
+          "display": "x.com/i/article/2112…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "danikkk_wqs",
+      "url": "https://x.com/danikkk_wqs",
+      "id": "1980740384054734848",
+      "followers": 5797,
+      "following": 64,
+      "likes": 13728,
+      "media_count": 495,
+      "name": "Brucky",
+      "description": "I try tomorrow's AI today | Dm open",
+      "raw_description": {
+        "text": "I try tomorrow's AI today | Dm open",
+        "facets": []
+      },
+      "location": "London, England",
+      "banner_url": "https://pbs.twimg.com/profile_banners/1980740384054734848/1797122292",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2131460777647181825/2ILpWz4X_200x200.jpg",
+      "joined": "Tue Oct 21 20:58:17 +0000 2025",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 40,
+    "retweets": 76,
+    "likes": 800,
+    "bookmarks": 2882,
+    "quotes": 48,
+    "created_at": "Wed Oct 21 20:18:08 +0000 2026",
+    "created_timestamp": 1792613888,
+    "possibly_sensitive": false,
+    "views": 1956009,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-10-21T20:18:08.000Z",
+      "modified_at": "2026-10-21T20:18:08.000Z",
+      "id": "2112980660566851585",
+      "title": "The Second Brain Guide: How to Stop Re-Explaining Yourself to Claude (Full Build)",
+      "preview_text": "Every Claude session starts cold.\n\nThe project. The decisions. The people. What you tried last week. You explain it all again, and by evening you've lost most of it.\n\nA second brain ends that. Claude",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHVLj5UaWIAAKAAIbfQDih9pwAAAA",
+        "media_id": "2113001749061443584",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 79.43,
+                "rgb": {
+                  "blue": 250,
+                  "green": 252,
+                  "red": 253
+                }
+              },
+              {
+                "percentage": 18.64,
+                "rgb": {
+                  "blue": 28,
+                  "green": 23,
+                  "red": 22
+                }
+              },
+              {
+                "percentage": 0.18,
+                "rgb": {
+                  "blue": 54,
+                  "green": 61,
+                  "red": 43
+                }
+              },
+              {
+                "percentage": 0.17,
+                "rgb": {
+                  "blue": 61,
+                  "green": 58,
+                  "red": 89
+                }
+              },
+              {
+                "percentage": 0.15,
+                "rgb": {
+                  "blue": 145,
+                  "green": 178,
+                  "red": 195
+                }
+              }
+            ]
+          },
+          "original_img_height": 507,
+          "original_img_url": "https://pbs.twimg.com/media/HVLj5UaWIAAg1-w.jpg",
+          "original_img_width": 1268
+        },
+        "media_key": "3_2113001749061443584"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2o14k",
+            "text": "Every Claude session starts cold.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c80c6",
+            "text": "\nThe project. The decisions. The people. What you tried last week. You explain it all again, and by evening you've lost most of it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3q3k7",
+            "text": "\nA second brain ends that. Claude reads a folder of plain text files that it also writes and maintains. The next session starts where the last one stopped.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "393ti",
+            "text": "\nAndrej Karpathy described the pattern in April 2026. His gist has 5,000+ stars and 5,000+ forks. The post that launched it was reported at 16 million views within days, and R&D World put it past 21 million by June. All of that for three folders.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "91rp3",
+            "text": "\nThen I did what almost no copy of it does. I tested it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9ue55",
+            "text": "\nI planted one false sentence in the wiki: \"Bush invented hypertext in 1941.\" The source file says nothing like it. A model asked to \"check the wiki for errors\" would have let it through, because it sounds right.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2csho",
+            "text": "\nA 95 line script with no AI inside printed this:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6hva4",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9bir9",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bqh0a",
+            "text": "That script is in this guide, with everything around it: the folders, the prompts, the ready-made repos, one vault for all your projects, hooks, a nightly run, and where the whole idea breaks.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "42grr",
+            "text": "What the idea actually is",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c33ce",
+            "text": "Normal AI over your files works like RAG. Every question, the model hunts for fragments and rediscovers your knowledge from scratch. Nothing accumulates.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 73,
+                "offset": 145,
+                "style": "Bold"
+              }
+            ],
+            "key": "2a1tu",
+            "text": "Karpathy's pattern flips it. The model builds and maintains a wiki of linked markdown pages between you and your sources. His split of the work: Obsidian is the IDE, the LLM is the programmer, the wiki is the codebase.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b7u79",
+            "text": "Why a model has to do it: humans abandon wikis because maintenance grows faster than value. An LLM doesn't get bored, doesn't forget a cross-reference, and can touch fifteen files in one pass.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "56ai6",
+            "text": "Three layers:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6mrr",
+            "text": "raw/: your sources. The model reads, never edits.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1s099",
+            "text": "wiki/: pages the model writes and maintains.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 9,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fjof5",
+            "text": "CLAUDE.md: the rules: conventions and workflows.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 18,
+                "style": "Bold"
+              },
+              {
+                "length": 5,
+                "offset": 86,
+                "style": "Bold"
+              },
+              {
+                "length": 4,
+                "offset": 127,
+                "style": "Bold"
+              }
+            ],
+            "key": "9kab5",
+            "text": "Three operations: ingest (add a source, the model integrates it into 10 to 15 pages), query (ask, and file good answers back), lint (find contradictions, stale claims, orphans).",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fe9g",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c536m",
+            "text": "He published it as an idea file, on purpose. His reasoning: sharing an idea is worth more than sharing code, because your agent builds it for your needs. So the gist doesn't tell you what to type. This guide does.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8bm7a",
+            "text": "Step 1: Build it in ten minutes",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "btvc3",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "437s8",
+            "text": "Open the folder as an Obsidian vault if you want the graph view. Claude Code, started inside that folder, reads and writes the files directly. Several guides send you through the Local REST API plugin and an MCP server first. You only need that to talk to a running Obsidian.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 47,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b55hb",
+            "text": "Let Claude write CLAUDE.md by interviewing you:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3mnbg",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "beaor",
+            "text": "Ingest:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "b503s",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5plqg",
+            "text": "Query:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "50moa",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4k141",
+            "text": "Lint (report only):",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7o6t0",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "99ghh",
+            "text": "Naming rules that decide whether it survives: one file, one topic. Name the file for what it contains (tax-policy.md, never note-12.md). Lowercase with hyphens.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "lpcn",
+            "text": "For a project, make a folder with Inputs, Process, Outputs and Feedback, plus its own CLAUDE.md: what it is, its one goal, what done looks like.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2t3u",
+            "text": "Step 2: Skip the scaffolding with a ready-made repo",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cups1",
+            "text": "I checked each on GitHub while writing.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "45vbb",
+            "text": "claude-obsidian (AgriciDaniel): 15.0k stars, MIT. Commands /claude-obsidian:wiki, :wiki-ingest, :wiki-query, :wiki-lint, :save. Install: clone, run the preview-then-apply init, then claude --plugin-dir /absolute/path/to/claude-obsidian.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "803jh",
+            "text": "obsidian-second-brain (eugeniughelbur): 4.8k stars, MIT, 48 commands, works across Claude Code, Codex, Gemini and more. In Claude Code: /plugin marketplace add eugeniughelbur/obsidian-second-brain, then /plugin install obsidian-second-brain@obsidian-second-brain.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "k7nk",
+            "text": "obsidian-skills (kepano, the Obsidian creator): 49.8k stars, MIT. Teaches agents Obsidian's native formats. /plugin marketplace add kepano/obsidian-skills, then /plugin install obsidian@obsidian-skills.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 20,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "e339v",
+            "text": "second-brain-starter (coleam00): 795 stars. Not a vault. A skill that interviews you and generates a nine-phase build plan.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1ih7k",
+            "text": "Some popular guides still quote 6,800 stars for claude-obsidian, 35,000 for obsidian-skills, and an install script that no longer exists. Those numbers are out of date.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2pirh",
+            "text": "Step 3: One brain for every project",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "787g1",
+            "text": "The best idea in the whole stack: don't build a second brain per project. Point every Claude Code project at the same vault. In each project's CLAUDE.md:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "f0ia5",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5migb",
+            "text": "Code, content and research all drink from one knowledge base. The last line is the cost control. Without it the agent wanders into the vault on every task.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dbmhd",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {
+              "mentions": [
+                {
+                  "fromIndex": 114,
+                  "text": "index",
+                  "toIndex": 120
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6j5h",
+            "text": "hot.md is a dozen lines: what you're working on, what changed last, open questions. Don't import a big index with @index.md. Imports load at launch and cost as much context as pasting the file in.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eclot",
+            "text": "Step 4: Give the brain a test suite",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "57h70",
+            "text": "Here's the weak point of everything above. The model writes the wiki, and the same model checks it. A model reviewing its own work agrees with itself.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1n4qb",
+            "text": "So move the checking out of the model. This script has no LLM inside. It tracks ingested files by hash and refuses pages that break the rules. The full code is in the appendix at the end.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ca18a",
+            "text": "What it enforces:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "93h2v",
+            "text": "every page has title, sources, updated",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cas5t",
+            "text": "every listed source exists",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3555h",
+            "text": "every [[link]] resolves",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "btam7",
+            "text": "no orphans, no leftover TODO",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d6e6n",
+            "text": "raw files changed after ingest are flagged, with the stale pages listed",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 64,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b88qu",
+            "text": "every quoted claim exists word for word in the raw file it cites",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cstrk",
+            "text": "The ingest rule that makes the last one work: each hard claim ships with a line like",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "98hr8",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9nl51",
+            "text": "I broke the vault on purpose: a fake quote, a broken link, a page with a missing source and a TODO, and a raw file edited after ingest. Output:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "f9iil",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8ke4o",
+            "text": "Seven problems. Milliseconds. Zero tokens.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 12,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "chke3",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 52,
+                  "text": "brain.py",
+                  "toIndex": 60
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b78rd",
+            "text": "The manifest also makes ingest incremental. python3 brain.py status lists only NEW, CHANGED and DELETED raw files, so cost follows what changed, not the size of the vault.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ev0um",
+            "text": "Step 5: Wire it into Claude Code so you can't forget it",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5l74l",
+            "text": ".claude/settings.json:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 13,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dhfat",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c4hud",
+            "text": "Two facts from the permissions docs. Path rules are consulted only for Edit(...) and Read(...): a Write(raw/**) rule is accepted and never used. And Edit(/raw/**) is relative to the project root. That makes raw/ read-only by configuration. One of the four guides says it right: keys, not prompts. \"Please don't delete this\" is a suggestion, and CLAUDE.md is context, not enforcement.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "baf77",
+            "text": "The limit: deny rules cover Claude's file tools and recognized commands like cat and sed, not a Python script that opens files itself. For a hard wall, turn on the sandbox.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "96fj6",
+            "text": "After every edit under wiki/, the linter runs:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 14,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5msd8",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1f99r",
+            "text": "Exit code 2 from a PostToolUse hook can't undo the edit, since the tool already ran, but the error text reaches Claude. The model writes a page, the linter answers in the same turn, the model fixes it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 15,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dlv04",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5utdp",
+            "text": "At session start, state goes into context before your first prompt:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 16,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fneut",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4t77a",
+            "text": "Matcher values are startup, resume, clear and compact, so the briefing survives a /clear.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "dn424",
+            "text": "Make ingest a command. Skills live in .claude/skills/<name>/SKILL.md:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 17,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "66kah",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "annfm",
+            "text": "Type /ingest. disable-model-invocation: true keeps it on a human trigger, which is right for something that rewrites files.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 26,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9bu2m",
+            "text": "Commit after every ingest: git add -A && git commit -m \"ingest <source>\". The diff shows exactly what the model changed in your knowledge. A bad ingest is one git revert away.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4tcd3",
+            "text": "Step 6: Put it on autopilot",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5klmf",
+            "text": "Claude Desktop has a Schedule tab for a daily task. In the terminal, claude -p runs a prompt non-interactively and exits non-zero on failure, so cron and CI can use it:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 18,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5fdrn",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9177d",
+            "text": "The space before the star makes it a prefix match. The docs recommend --bare for scripted runs, but bare mode does not load your hooks, skills or CLAUDE.md unless you pass them as flags, and it needs an API key instead of your subscription login. For a personal vault the plain form is simpler today. The docs also say bare mode will become the default for -p in a future release, so after an update check that your nightly run still loads /ingest.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bcmua",
+            "text": "Dumping 40 sources at once? Run one subagent per source on a cheaper model. Subagents return only a summary, so forty documents never flood your main context. Then check the results with a separate verifier in a fresh context and one question: does every statement follow from this source?",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eg5k6",
+            "text": "Web clippings are text from strangers, read by an agent that can edit files. Your three defenses are the deny rule on raw/, the quote check, and the git diff. Install the Obsidian Web Clipper so everything you read lands in raw/ in one click, and run /ingest on Sunday night.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b2lc4",
+            "text": "Where it breaks",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 14,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "bmbfr",
+            "text": "The dead zone. Below roughly 50 to 100 sources a wiki behaves like a good search engine. You pay the setup and get search back. This is where most people quit.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5b94k",
+            "text": "Bad sources spread. One wrong note in a notes app is one wrong note. One wrong source in a compiled wiki has already touched 10 to 15 pages. The manifest, the quote check and the diff exist for this.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4a3da",
+            "text": "Scale. One critic of the pattern says it works while the index fits in one context window, around 50,000 to 100,000 tokens of compiled content. That critic sells a competing product, so weigh it. A one-month review at R&D World reached about 760 pages, called it moderately helpful for narrow cases, and said maintenance time and time saved were roughly a wash at month one.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "4fvvp",
+            "text": "No lifecycle. The pattern has no signal for whether a month-one page is still current. Lint has to run on purpose.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "30d19",
+            "text": "My test. A small sample vault, not a thousand files. The linter checks structure and quotes, not truth. A wrong source makes a faithfully wrong wiki.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "a442v",
+            "text": "Memory limit. Claude Code's auto memory loads only the first 200 lines or 25KB of MEMORY.md. Keep the hot cache short.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3dmdo",
+            "text": "What month three looks like",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ak36t",
+            "text": "Week one: five seeded pages and a tiny graph. Past the density threshold, searches start returning connections you didn't make, because the wiki was linking while you were doing something else. By month six, every session starts where the last one stopped, and the gap to someone opening a blank chat each morning is structural.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dbfh0",
+            "text": "Tonight: make the folders, run the interview prompt, put five sources in raw/. Add the linter before you add the fiftieth.",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 10,
+                  "text": "brain.py",
+                  "toIndex": 18
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4kqvm",
+            "text": "Appendix: brain.py",
+            "type": "header-two"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 8,
+                  "text": "brain.py",
+                  "toIndex": 16
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7uvt8",
+            "text": "Save as brain.py in the vault root. Python 3, standard library only. Commands: status, done <raw> <wiki...>, lint, index. Quote lines may use a hyphen or a long dash before the source path.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 19,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2qh39",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eqrig",
+            "text": "",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "12",
+            "value": {
+              "data": {
+                "entityKey": "c62e53a3-12f4-489c-99d9-e93e092e2da0",
+                "mediaItems": [
+                  {
+                    "localMediaId": "19",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2112985381784199168"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "markdown": "```\n## Wiki Knowledge Base\nPath: ~/path/to/vault\n\nWhen you need context not already in this project:\n1. Read wiki/hot.md first (recent context cache)\n2. If not enough, read wiki/index.md\n3. If you need domain details, read the relevant domain sub-index\n4. Only then drill into specific wiki pages\n\nDo NOT read the wiki for general coding questions.\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "19",
+            "value": {
+              "data": {
+                "markdown": "```python\n#!/usr/bin/env python3\n\"\"\"brain.py - deterministic build tools for a markdown second brain.\nstatus | done <raw> <wiki...> | lint | index\nStandard library only.\"\"\"\nimport sys, re, json, hashlib, pathlib\n\nROOT = pathlib.Path(__file__).resolve().parent\nRAW, WIKI = ROOT / \"raw\", ROOT / \"wiki\"\nMANIFEST = ROOT / \".brain\" / \"manifest.json\"\nLINK = re.compile(r\"\\[\\[([^\\]|#]+)(?:[#|][^\\]]*)?\\]\\]\")\nQUOTE = re.compile(r'^>\\s*\"(.+?)\"\\s*[\\u2014\\u2013-]+\\s*(raw/\\S+)\\s*$', re.M)\n\ndef sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()[:16]\ndef load():\n    return json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}\ndef raws(): return sorted(p for p in RAW.rglob(\"*\") if p.is_file())\ndef pages(): return sorted(WIKI.rglob(\"*.md\"))\ndef rel(p): return str(p.relative_to(ROOT))\n\ndef status():\n    m, todo = load(), []\n    for p in raws():\n        k = rel(p)\n        if k not in m: todo.append((\"NEW\", k))\n        elif m[k][\"sha\"] != sha(p): todo.append((\"CHANGED\", k))\n    for k in m:\n        if not (ROOT / k).exists(): todo.append((\"DELETED\", k))\n    for s, k in todo: print(s, k)\n    print(f\"pending: {len(todo)}\", file=sys.stderr)\n    return 0\n\ndef done(raw, wiki):\n    p = ROOT / raw\n    if not p.exists(): print(\"no such raw file:\", raw); return 1\n    for w in wiki:\n        if not (ROOT / w).exists(): print(\"no such page:\", w); return 1\n    m = load(); m[raw] = {\"sha\": sha(p), \"pages\": wiki}\n    MANIFEST.write_text(json.dumps(m, indent=2, sort_keys=True)); return 0\n\ndef frontmatter(text):\n    if not text.startswith(\"---\\n\"): return None\n    end = text.find(\"\\n---\", 4)\n    if end < 0: return None\n    fm = {}\n    for line in text[4:end].splitlines():\n        if \":\" in line:\n            a, b = line.split(\":\", 1); fm[a.strip()] = b.strip()\n    return fm\n\ndef lint():\n    errs, names, text = [], {}, {}\n    for p in pages():\n        names[p.stem] = p; text[p] = p.read_text()\n    inbound = {n: 0 for n in names}\n    m = load()\n    for p, t in text.items():\n        fm = frontmatter(t)\n        if p.name in (\"index.md\", \"hot.md\", \"log.md\"): continue\n        if fm is None: errs.append(f\"{rel(p)}: missing frontmatter\"); continue\n        for need in (\"title\", \"sources\", \"updated\"):\n            if need not in fm: errs.append(f\"{rel(p)}: frontmatter lacks '{need}'\")\n        for src in re.findall(r\"raw/[^\\s,\\]\\[]+\", fm.get(\"sources\", \"\")):\n            if not (ROOT / src).exists(): errs.append(f\"{rel(p)}: source {src} does not exist\")\n        for l in LINK.findall(t):\n            if l in names: \n                if names[l] != p: inbound[l] += 1\n            else: errs.append(f\"{rel(p)}: broken link [[{l}]]\")\n        for q, src in QUOTE.findall(t):\n            f = ROOT / src\n            if not f.exists(): errs.append(f\"{rel(p)}: quote cites missing {src}\")\n            elif \" \".join(q.split()) not in \" \".join(f.read_text().split()):\n                errs.append(f\"{rel(p)}: QUOTE NOT IN SOURCE -> \\\"{q[:50]}\\\" ({src})\")\n        if \"TODO\" in t: errs.append(f\"{rel(p)}: unresolved TODO\")\n    for n, c in inbound.items():\n        if c == 0 and n not in (\"index\", \"hot\", \"log\"): errs.append(f\"{rel(names[n])}: orphan (no inbound links)\")\n    for k, v in m.items():\n        if (ROOT / k).exists() and sha(ROOT / k) != v[\"sha\"]:\n            errs.append(f\"{k}: changed since ingest, pages stale: {', '.join(v['pages'])}\")\n    for e in errs: print(e, file=sys.stderr)\n    print(f\"lint: {len(errs)} problem(s) in {len(text)} pages\", file=sys.stderr)\n    return 2 if errs else 0\n\ndef index():\n    rows = []\n    for p in pages():\n        if p.name in (\"index.md\", \"hot.md\", \"log.md\"): continue\n        fm = frontmatter(p.read_text()) or {}\n        rows.append(f\"- [[{p.stem}]] - {fm.get('title', p.stem)} ({fm.get('updated', '?')})\")\n    (WIKI / \"index.md\").write_text(\"# Index\\n\\n\" + \"\\n\".join(rows) + \"\\n\")\n    print(f\"index: {len(rows)} pages\"); return 0\n\nif __name__ == \"__main__\":\n    c, a = (sys.argv[1] if len(sys.argv) > 1 else \"\"), sys.argv[2:]\n    sys.exit({\"status\": lambda: status(), \"lint\": lambda: lint(), \"index\": lambda: index(),\n              \"done\": lambda: done(a[0], a[1:])}.get(c, lambda: print(__doc__) or 1)())\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "markdown": "```\nYou are setting up my second brain. Interview me one question at a time.\nAsk about: who I am and what I do, my goals for this year, how I want\nyou to communicate with me, my strengths and weaknesses, and my current\nprojects. Wait for each answer. When finished, write everything into\nCLAUDE.md at the root, with clear headers.\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "15",
+            "value": {
+              "data": {
+                "entityKey": "4f262463-fcbd-4ed2-be1d-19a4e810356e",
+                "mediaItems": [
+                  {
+                    "localMediaId": "21",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2112985548277133313"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {
+                "markdown": "```\nwiki/lonely.md: frontmatter lacks 'updated'\nwiki/lonely.md: source raw/gone.md does not exist\nwiki/lonely.md: unresolved TODO\nwiki/memex.md: broken link [[nonexistent-page]]\nwiki/memex.md: QUOTE NOT IN SOURCE -> \"Bush invented hypertext in 1941\" (raw/memex.md)\nwiki/lonely.md: orphan (no inbound links)\nraw/memex.md: changed since ingest, pages stale: wiki/memex.md, wiki/associative-trails.md\nlint: 7 problem(s) in 4 pages\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "entityKey": "a3d600a3-79d5-4f5d-b70e-8a14f34920b1",
+                "mediaItems": [
+                  {
+                    "localMediaId": "17",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2112985253698478080"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "13",
+            "value": {
+              "data": {
+                "markdown": "```json\n{\n  \"permissions\": {\n    \"deny\": [\"Edit(/raw/**)\", \"Read(./.env)\"]\n  },\n  \"hooks\": {\n    \"SessionStart\": [{\"matcher\": \"startup|resume|clear|compact\",\n      \"hooks\": [{\"type\": \"command\", \"command\": \"\\\"$CLAUDE_PROJECT_DIR\\\"/.claude/hooks/session-start.sh\"}]}],\n    \"PostToolUse\": [{\"matcher\": \"Edit|Write\",\n      \"hooks\": [{\"type\": \"command\", \"command\": \"\\\"$CLAUDE_PROJECT_DIR\\\"/.claude/hooks/post-wiki-edit.sh\"}]}]\n  }\n}\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "16",
+            "value": {
+              "data": {
+                "markdown": "```bash\n#!/bin/bash\ncd \"$CLAUDE_PROJECT_DIR\" || exit 0\necho \"Second brain state.\"\n[ -f wiki/hot.md ] && { echo \"--- wiki/hot.md ---\"; cat wiki/hot.md; }\necho \"--- pending ingest ---\"\npython3 brain.py status 2>&1\nexit 0\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "markdown": "```\nI just added [filename] to raw. Read it, write a page for each major\nconcept into wiki, link it to related pages, flag contradictions with\nexisting pages. Summarize what changed in three sentences.\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "markdown": "```\n> \"The essential feature is the association of ideas\" - raw/memex.md\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "markdown": "```\nRead wiki/index.md first. Open only the pages you need. Answer with the\npage names you used. If the answer is worth keeping, save it as a new\npage in wiki and link it to its sources.\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "8b08b72d-5f26-4c7e-9e7f-03dd30dfac39",
+                "mediaItems": [
+                  {
+                    "localMediaId": "13",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2112984890073382912"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "17",
+            "value": {
+              "data": {
+                "markdown": "```\n---\nname: ingest\ndescription: Compile new or changed files from raw/ into wiki pages.\ndisable-model-invocation: true\n---\n\n1. Run `python3 brain.py status`. Work only on files it lists.\n2. Read each raw file fully, then create or update wiki pages.\n3. Frontmatter on every page: title, sources, updated.\n4. Every concrete claim gets a quote line: > \"exact text\" - raw/<file>\n5. Link related pages with [[page-name]]. No orphans.\n6. Run `python3 brain.py lint` until it exits 0.\n7. Run `python3 brain.py done <raw file> <pages...>`, then `python3 brain.py index`.\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "14",
+            "value": {
+              "data": {
+                "markdown": "```bash\n#!/bin/bash\nf=$(jq -r '.tool_input.file_path // empty')\ncase \"$f\" in */wiki/*) cd \"$CLAUDE_PROJECT_DIR\" && python3 brain.py lint >&2 || exit 2;; esac\nexit 0\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "markdown": "```\nwiki/memex.md: QUOTE NOT IN SOURCE -> \"Bush invented hypertext in 1941\" (raw/memex.md)\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "ee9ede32-1548-4a46-a517-1a710a92ec36",
+                "mediaItems": [
+                  {
+                    "localMediaId": "15",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2112985098261835776"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "18",
+            "value": {
+              "data": {
+                "markdown": "```bash\ncd ~/brain && claude -p \"/ingest\" \\\n  --allowedTools \"Read,Edit,Bash(python3 brain.py *),Bash(git add *),Bash(git commit *)\"\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "markdown": "```\nCheck the wiki for contradictions, claims a newer source has superseded,\norphan pages, and concepts mentioned in several places with no page of\ntheir own. Report only. Fix nothing yet.\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "markdown": "```bash\nmkdir -p brain/{raw,wiki,output,.brain}\ncd brain && git init\nclaude\n\n```"
+              },
+              "mutability": "Mutable",
+              "type": "MARKDOWN"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVLUwHWXMAAKAAIbfQDih9pwAAAA",
+          "media_id": "2112985098261835776",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 98.58,
+                  "rgb": {
+                    "blue": 244,
+                    "green": 248,
+                    "red": 249
+                  }
+                },
+                {
+                  "percentage": 0.48,
+                  "rgb": {
+                    "blue": 140,
+                    "green": 137,
+                    "red": 136
+                  }
+                },
+                {
+                  "percentage": 0.4,
+                  "rgb": {
+                    "blue": 224,
+                    "green": 193,
+                    "red": 180
+                  }
+                },
+                {
+                  "percentage": 0.33,
+                  "rgb": {
+                    "blue": 150,
+                    "green": 184,
+                    "red": 203
+                  }
+                },
+                {
+                  "percentage": 0.12,
+                  "rgb": {
+                    "blue": 136,
+                    "green": 156,
+                    "red": 92
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVLUwHWXMAA0dUz.jpg",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2112985098261835776"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVLVAnjXIAAKAAIbfQDih9pwAAAA",
+          "media_id": "2112985381784199168",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 68.7,
+                  "rgb": {
+                    "blue": 249,
+                    "green": 250,
+                    "red": 251
+                  }
+                },
+                {
+                  "percentage": 28.19,
+                  "rgb": {
+                    "blue": 30,
+                    "green": 25,
+                    "red": 26
+                  }
+                },
+                {
+                  "percentage": 4.33,
+                  "rgb": {
+                    "blue": 110,
+                    "green": 107,
+                    "red": 107
+                  }
+                },
+                {
+                  "percentage": 0.17,
+                  "rgb": {
+                    "blue": 154,
+                    "green": 187,
+                    "red": 205
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVLVAnjXIAAKVKy.jpg",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2112985381784199168"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVLUj/yXgAAKAAIbfQDih9pwAAAA",
+          "media_id": "2112984890073382912",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 83.04,
+                  "rgb": {
+                    "blue": 244,
+                    "green": 248,
+                    "red": 249
+                  }
+                },
+                {
+                  "percentage": 15.15,
+                  "rgb": {
+                    "blue": 27,
+                    "green": 22,
+                    "red": 21
+                  }
+                },
+                {
+                  "percentage": 0.4,
+                  "rgb": {
+                    "blue": 55,
+                    "green": 54,
+                    "red": 86
+                  }
+                },
+                {
+                  "percentage": 0.22,
+                  "rgb": {
+                    "blue": 54,
+                    "green": 61,
+                    "red": 40
+                  }
+                },
+                {
+                  "percentage": 0.17,
+                  "rgb": {
+                    "blue": 154,
+                    "green": 187,
+                    "red": 205
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVLUj_yXgAAHV0W.jpg",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2112984890073382912"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVLU5KZWIAAKAAIbfQDih9pwAAAA",
+          "media_id": "2112985253698478080",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 98.96,
+                  "rgb": {
+                    "blue": 245,
+                    "green": 249,
+                    "red": 250
+                  }
+                },
+                {
+                  "percentage": 0.44,
+                  "rgb": {
+                    "blue": 145,
+                    "green": 142,
+                    "red": 141
+                  }
+                },
+                {
+                  "percentage": 0.29,
+                  "rgb": {
+                    "blue": 188,
+                    "green": 191,
+                    "red": 233
+                  }
+                },
+                {
+                  "percentage": 0.17,
+                  "rgb": {
+                    "blue": 154,
+                    "green": 187,
+                    "red": 205
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVLU5KZWIAART9L.jpg",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2112985253698478080"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVLVKTyXsAEKAAIbfQDih9pwAAAA",
+          "media_id": "2112985548277133313",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 98.47,
+                  "rgb": {
+                    "blue": 248,
+                    "green": 250,
+                    "red": 251
+                  }
+                },
+                {
+                  "percentage": 0.73,
+                  "rgb": {
+                    "blue": 139,
+                    "green": 137,
+                    "red": 136
+                  }
+                },
+                {
+                  "percentage": 0.47,
+                  "rgb": {
+                    "blue": 212,
+                    "green": 221,
+                    "red": 197
+                  }
+                },
+                {
+                  "percentage": 0.23,
+                  "rgb": {
+                    "blue": 155,
+                    "green": 188,
+                    "red": 206
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVLVKTyXsAEy3wm.jpg",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2112985548277133313"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

@@ -1,0 +1,4494 @@
+{
+  "url": "https://x.com/Codestudiopjbk/status/2099855757600756008",
+  "id": "2099855757600756008",
+  "text": "【もはや事件】\n実在する832サイト分のデザインを、CodexやClaude Codeから直接引ける\nMCPサーバーが公開された😳\nhttps://x.com/nutlope/status/2099547343112564921/video/1\nその名も\nーーー Inspo\nこれ何がヤバいかというと👇\n・実際に公開されている832サイト・2,320ページを収録\n・フォント、配色、レイアウトの組み方まで引ける\n・パソコン版とスマホ版の画面をペアで持っている\n・「こんなLPを作りたい」と頼むと、参考5件と配色案をまとめて返す\n・MCPなのでCodex / Claude Code / Cursorから使える\n・読み取り専用、公開サーバーは無料で登録もいらない\n・npx -y inspo-mcp install で手元のAIツールを見つけて自動設定\nこれまでのAIエージェント👇\n「コードは書ける。でもデザインがそれっぽいだけ」\nでもInspoは違う。\n実在する832サイトの画面データを\nCodexが書く前に参照できる。\n「こんな雰囲気で」と頼むだけで、実在サイトの型を引いてくる。\nつまり\n・ランディングページ\n・料金ページ\n・スマホで見たときのレイアウト\n全部が「実際に出ているサイト」基準になる。\nつまり「AIのデザインはそれっぽいだけ」という前提が根本から変わる。\nしかもこれ、有料SaaSじゃない。\nMITライセンスのOSSで出てくる2026年、\n正直どうかしてる（最大級の賛辞）。\nAIエージェントの弱点だった\"見た目\"がかなり埋まる。\nCodexで画面まで作ってる人、これ入れない理由がない。\nCodexの基本から押さえたい人は、この記事が一番早いです。\nこの下の記事を読むと理解が一気に深まる。マジでおすすめ👇",
+  "raw_text": {
+    "text": "【もはや事件】\n実在する832サイト分のデザインを、CodexやClaude Codeから直接引ける\nMCPサーバーが公開された😳\nhttps://t.co/sOJ5vkrKaJ\nその名も\nーーー Inspo\nこれ何がヤバいかというと👇\n・実際に公開されている832サイト・2,320ページを収録\n・フォント、配色、レイアウトの組み方まで引ける\n・パソコン版とスマホ版の画面をペアで持っている\n・「こんなLPを作りたい」と頼むと、参考5件と配色案をまとめて返す\n・MCPなのでCodex / Claude Code / Cursorから使える\n・読み取り専用、公開サーバーは無料で登録もいらない\n・npx -y inspo-mcp install で手元のAIツールを見つけて自動設定\nこれまでのAIエージェント👇\n「コードは書ける。でもデザインがそれっぽいだけ」\nでもInspoは違う。\n実在する832サイトの画面データを\nCodexが書く前に参照できる。\n「こんな雰囲気で」と頼むだけで、実在サイトの型を引いてくる。\nつまり\n・ランディングページ\n・料金ページ\n・スマホで見たときのレイアウト\n全部が「実際に出ているサイト」基準になる。\nつまり「AIのデザインはそれっぽいだけ」という前提が根本から変わる。\nしかもこれ、有料SaaSじゃない。\nMITライセンスのOSSで出てくる2026年、\n正直どうかしてる（最大級の賛辞）。\nAIエージェントの弱点だった\"見た目\"がかなり埋まる。\nCodexで画面まで作ってる人、これ入れない理由がない。\nCodexの基本から押さえたい人は、この記事が一番早いです。\nこの下の記事を読むと理解が一気に深まる。マジでおすすめ👇",
+    "display_text_range": [
+      0,
+      736
+    ],
+    "facets": [
+      {
+        "type": "url",
+        "indices": [
+          66,
+          89
+        ],
+        "original": "https://t.co/sOJ5vkrKaJ",
+        "replacement": "https://x.com/nutlope/status/2099547343112564921/video/1",
+        "display": "x.com/nutlope/status…"
+      },
+      {
+        "type": "media",
+        "indices": [
+          66,
+          89
+        ],
+        "id": "2099545469663723520",
+        "display": "pic.x.com/H4NWk09kGw",
+        "original": "https://t.co/H4NWk09kGw",
+        "replacement": "https://x.com/nutlope/status/2099547343112564921/video/1"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "Codestudiopjbk",
+    "url": "https://x.com/Codestudiopjbk",
+    "id": "2048622181790470144",
+    "followers": 12250,
+    "following": 10,
+    "likes": 749,
+    "media_count": 371,
+    "name": "Codex Studio",
+    "description": "Codexガチ勢３人で運営｜実務レベルのCLI活用・自動化を毎日発信｜大学院生・ポスドク対象の開発プログラム参加｜賞金30万円獲得｜現在は上場企業とAIエージェントを共同開発中｜AI時代はコンテキスト/ナレッジ管理が９割｜組織全体への「 Codex × Obsidian 」の導入は下のHPからご相談ください👇",
+    "raw_description": {
+      "text": "Codexガチ勢３人で運営｜実務レベルのCLI活用・自動化を毎日発信｜大学院生・ポスドク対象の開発プログラム参加｜賞金30万円獲得｜現在は上場企業とAIエージェントを共同開発中｜AI時代はコンテキスト/ナレッジ管理が９割｜組織全体への「 Codex × Obsidian 」の導入は下のHPからご相談ください👇",
+      "facets": []
+    },
+    "location": "サイトはこちら👉",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2048622181790470144/1777265728",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2048623292484136960/-bDB5XH6_200x200.jpg",
+    "joined": "Mon Apr 27 04:37:22 +0000 2026",
+    "protected": false,
+    "website": {
+      "url": "https://plai-ai.co.jp/codex-studio/",
+      "display_url": "plai-ai.co.jp/codex-studio/"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 2,
+  "retweets": 150,
+  "likes": 1477,
+  "bookmarks": 3114,
+  "quotes": 23,
+  "created_at": "Tue Sep 15 13:40:00 +0000 2026",
+  "created_timestamp": 1789479600,
+  "possibly_sensitive": false,
+  "views": 322131,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2099545469663723520",
+        "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1920x1080/-upNBWJ8WbCn0loE.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2099545469663723520/img/mcH4phtPFHxbQoKh.jpg",
+        "duration": 20.778,
+        "width": 1920,
+        "height": 1080,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/pl/Wj0Zgw7Z8U6pRq2p.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/480x270/es767KgVJ9oO02cd.mp4?tag=29",
+            "bitrate": 256000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/640x360/evvVMzfR2yqVGXay.mp4?tag=29",
+            "bitrate": 832000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1280x720/u8qgUTp237FBVovu.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1920x1080/-upNBWJ8WbCn0loE.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/pl/Wj0Zgw7Z8U6pRq2p.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/480x270/es767KgVJ9oO02cd.mp4?tag=29",
+            "bitrate": 256000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/640x360/evvVMzfR2yqVGXay.mp4?tag=29",
+            "bitrate": 832000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1280x720/u8qgUTp237FBVovu.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1920x1080/-upNBWJ8WbCn0loE.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2099545469663723520",
+        "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1920x1080/-upNBWJ8WbCn0loE.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2099545469663723520/img/mcH4phtPFHxbQoKh.jpg",
+        "duration": 20.778,
+        "width": 1920,
+        "height": 1080,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/pl/Wj0Zgw7Z8U6pRq2p.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/480x270/es767KgVJ9oO02cd.mp4?tag=29",
+            "bitrate": 256000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/640x360/evvVMzfR2yqVGXay.mp4?tag=29",
+            "bitrate": 832000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1280x720/u8qgUTp237FBVovu.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1920x1080/-upNBWJ8WbCn0loE.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/pl/Wj0Zgw7Z8U6pRq2p.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/480x270/es767KgVJ9oO02cd.mp4?tag=29",
+            "bitrate": 256000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/640x360/evvVMzfR2yqVGXay.mp4?tag=29",
+            "bitrate": 832000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1280x720/u8qgUTp237FBVovu.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2099545469663723520/vid/avc1/1920x1080/-upNBWJ8WbCn0loE.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/Codestudiopjbk/status/2049638285019132304",
+    "id": "2049638285019132304",
+    "text": "",
+    "raw_text": {
+      "text": "https://t.co/ASl4O7abtx",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": []
+    },
+    "author": {
+      "screen_name": "Codestudiopjbk",
+      "url": "https://x.com/Codestudiopjbk",
+      "id": "2048622181790470144",
+      "followers": 12250,
+      "following": 10,
+      "likes": 749,
+      "media_count": 371,
+      "name": "Codex Studio",
+      "description": "Codexガチ勢３人で運営｜実務レベルのCLI活用・自動化を毎日発信｜大学院生・ポスドク対象の開発プログラム参加｜賞金30万円獲得｜現在は上場企業とAIエージェントを共同開発中｜AI時代はコンテキスト/ナレッジ管理が９割｜組織全体への「 Codex × Obsidian 」の導入は下のHPからご相談ください👇",
+      "raw_description": {
+        "text": "Codexガチ勢３人で運営｜実務レベルのCLI活用・自動化を毎日発信｜大学院生・ポスドク対象の開発プログラム参加｜賞金30万円獲得｜現在は上場企業とAIエージェントを共同開発中｜AI時代はコンテキスト/ナレッジ管理が９割｜組織全体への「 Codex × Obsidian 」の導入は下のHPからご相談ください👇",
+        "facets": []
+      },
+      "location": "サイトはこちら👉",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2048622181790470144/1777265728",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2048623292484136960/-bDB5XH6_200x200.jpg",
+      "joined": "Mon Apr 27 04:37:22 +0000 2026",
+      "protected": false,
+      "website": {
+        "url": "https://plai-ai.co.jp/codex-studio/",
+        "display_url": "plai-ai.co.jp/codex-studio/"
+      },
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 15,
+    "retweets": 232,
+    "likes": 2891,
+    "bookmarks": 5767,
+    "quotes": 77,
+    "created_at": "Wed Apr 29 23:53:42 +0000 2026",
+    "created_timestamp": 1777506822,
+    "possibly_sensitive": false,
+    "views": 4497490,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-04-29T23:53:42.000Z",
+      "modified_at": "2026-04-29T23:53:42.000Z",
+      "id": "2049506262405328896",
+      "title": "【保存版】初心者向けCodexの教科書",
+      "preview_text": "断言します。「Claude Codeだけ触ってればいい」時代は、もう完全に終わりました。4月24日。GPT-5.5の登場で、Codexの精度が“別次元”まで跳ね上がりました。海外ではすでに「Claude",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHHFQdCNaUAAKAAIcbisFMJtQAAAA",
+        "media_id": "2049507765169836032",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 82.4,
+                "rgb": {
+                  "blue": 250,
+                  "green": 247,
+                  "red": 246
+                }
+              },
+              {
+                "percentage": 5.74,
+                "rgb": {
+                  "blue": 226,
+                  "green": 156,
+                  "red": 153
+                }
+              },
+              {
+                "percentage": 5.25,
+                "rgb": {
+                  "blue": 223,
+                  "green": 108,
+                  "red": 103
+                }
+              },
+              {
+                "percentage": 1.5,
+                "rgb": {
+                  "blue": 186,
+                  "green": 50,
+                  "red": 75
+                }
+              },
+              {
+                "percentage": 0.6,
+                "rgb": {
+                  "blue": 249,
+                  "green": 54,
+                  "red": 59
+                }
+              }
+            ]
+          },
+          "original_img_height": 634,
+          "original_img_url": "https://pbs.twimg.com/media/HHFQdCNaUAAh1b0.jpg",
+          "original_img_width": 1584
+        },
+        "media_key": "3_2049507765169836032"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2klcg",
+            "text": "断言します。「Claude Codeだけ触ってればいい」時代は、もう完全に終わりました。4月24日。GPT-5.5の登場で、Codexの精度が“別次元”まで跳ね上がりました。海外ではすでに「Claude Codeだけ追ってるのは機会損失、時代はCodex」という投稿がされまくっています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "75cf4",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "311eu",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "40nfb",
+            "text": "でも、日本ではまだ\n「Codexって何？」\n「GPT-5.5って何がすごいの？」\nで止まってる人がほとんど。、",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 10
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "6nbmj",
+            "text": "だから今回の記事では👇",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9haqb",
+            "text": "・そもそもCodexとは何か\n・GPT-5.5で何が変わったのか\n・Claude Codeとの本質的な違い\n・初心者がまず何から触るべきか",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 4,
+                "style": "Bold"
+              }
+            ],
+            "key": "7d60f",
+            "text": "ここを、完全にゼロからでも理解できるレベルまで分解して解説します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 30
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "r988",
+            "text": "こんな悩みを持っているなら絶対に最後まで記事を読んでください👇",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 4,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dt12s",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aqa8d",
+            "text": "・そもそもCodexって何？ChatGPTと何が違うの？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ga9o",
+            "text": "・GPT-5.5がすごいらしいけど、具体的に何がすごいのかわからない",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9drtq",
+            "text": "・画像も作れるらしいけど、どういう仕組みなの？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d40lm",
+            "text": "・使ってみたいけど、APIキーとかCLIとか言われても意味がわからない",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fte3h",
+            "text": "・料金がいくらかかるのか怖くて触れない",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ldoo",
+            "text": "これ、Codexに興味を持ち始めた人のほぼ全員がぶつかる壁です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6k8df",
+            "text": "公式ドキュメントは英語だし、情報があちこちに散らばっていて、「結局どこから手をつければいいの？」がわからない。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5fs58",
+            "text": "しかもこの分野は毎週のように新しいモデルやツールが出てくるので、追いかけるだけで精一杯。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8082f",
+            "text": "今回は、2026年4月29日時点のOpenAI公式資料・システムカード・APIドキュメント・開発者ガイドを代わりに自分が全部読み込んで、「Codex × GPT-5.5 × 画像生成」の全体像を1本の教科書としてまとめました。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 5,
+                "length": 1,
+                "offset": 82
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5ce4v",
+            "text": "アプリのインストールからプロンプト設計、画像生成との連携、コスト管理、IDE連携まで。この記事を上から順に読めば、何も知らない状態から一通り使えるようになるはずです👇",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "clis2",
+            "text": "■ そもそも𝗖𝗼𝗱𝗲𝘅って何？",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 6,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "9t339",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9r6ui",
+            "text": "OpenAI Codexは、ひとことで言うと「AIコーディングエージェント」です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "mkk",
+            "text": "ChatGPTとの違いを簡単に言うと、ChatGPTは「会話するAI」、Codexは「作業するAI」です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "75kr7",
+            "text": "ChatGPTに「このコードを直して」と頼むとテキストで回答が返ってきます。Codexは違います。実際にファイルを開いて、コードを書き換えて、テストを走らせて、結果を確認するところまでやってくれる。読んで、書いて、実行して、修正する。これを全部自動でやってくれるのがCodexです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "56pvc",
+            "text": "しかも2026年4月の大型アップデート（「Codex for (almost) everything」）で、コード以外の業務にも対応しました。Jira、Slack、Notion、Google Workspace、HubSpotなど90以上のツールと連携できるようになって、「ほぼ万能のAIエージェント」に進化しています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dqg1r",
+            "text": "Codexには3つの使い方があります:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 7,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "eut23",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cnmlm",
+            "text": "・𝗖𝗼𝗱𝗲𝘅 デスクトップアプリ ── 一番かんたん。アプリをダウンロードしてログインするだけ。ターミナル操作不要。macOSとWindowsに対応。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "97iul",
+            "text": "・𝗖𝗼𝗱𝗲𝘅 𝗖𝗟𝗜 ── ターミナルで動くエージェント。オープンソース（Apache 2.0）で公開されています。ターミナルに慣れている人はこちらの方が小回りが効く。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fdb9b",
+            "text": "・𝗖𝗼𝗱𝗲𝘅 𝗖𝗹𝗼𝘂𝗱 ── クラウド上でタスクをバックグラウンド実行。複数のタスクを並列で走らせたり、GitHubリポジトリと連携したり。チーム開発向け。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6aqr8",
+            "text": "初心者はまず「デスクトップアプリ」から始めるのがおすすめです。ターミナルを一切使わずに始められます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b6p0e",
+            "text": "■ まず動かす（デスクトップアプリ編）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 8,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4h47m",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 9,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "52lm1",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dhfvm",
+            "text": "一番かんたんな始め方は、デスクトップアプリをダウンロードすることです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fprpd",
+            "text": "𝗠𝗮𝗰の場合:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "20hu",
+            "text": "Mac App StoreまたはHomebrewでインストール:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "79b6p",
+            "text": "brew install --cask codex",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9dvd1",
+            "text": "𝗪𝗶𝗻𝗱𝗼𝘄𝘀の場合:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5mi43",
+            "text": "Microsoft Storeから「Codex」で検索してインストール。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "abbns",
+            "text": "アプリを開いたら、ChatGPTアカウントでログインするだけです。ブラウザが開いて認証画面が出るので、ログインすればすぐに使えます。APIキーの設定も不要です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "47mcj",
+            "text": "そう、ChatGPTのアカウントを持っているなら、そのままログインできます。FreeプランでもOKです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "249t5",
+            "text": "アプリが開いたら、たとえばこう試してみてください:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d92ap",
+            "text": "「フォルダ内のファイル一覧を表示して」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9dida",
+            "text": "「このコードのバグを探して修正して」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "52pvu",
+            "text": "「README.mdを作成して」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "enj60",
+            "text": "Codexがファイルを読んで、考えて、実行して、結果を返してくれます。この時点で「あ、これChatGPTと全然違う」と実感できるはずです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f9er4",
+            "text": "■ まず動かす（𝗖𝗟𝗜編）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "co7l7",
+            "text": "ターミナルに慣れている人は、Codex CLIの方が小回りが効いていいと思います。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3h5am",
+            "text": "インストール:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1f2kv",
+            "text": "npm i -g @openai/codex",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c12k3",
+            "text": "macOSなら:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c8n04",
+            "text": "brew install codex",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e3ie3",
+            "text": "認証:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "adkuv",
+            "text": "codex auth",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3hs4i",
+            "text": "→ ブラウザが開いてChatGPTアカウントでログイン、またはAPIキーを入力",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dj02e",
+            "text": "動作確認:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ql7r",
+            "text": "codex \"日本語で自己紹介してください。\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4bvih",
+            "text": "応答が返ってくれば成功。これだけです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5tvhi",
+            "text": "APIキーを使って認証する場合は、環境変数にセットしておくと便利です:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4p4ns",
+            "text": "export OPENAI_API_KEY=\"sk-xxxxxxxx\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a5knp",
+            "text": "これを~/.zshrc（Mac）や~/.bashrc（Linux）に追加しておけば、毎回の入力が不要になります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 7,
+                  "text": "platform.openai.com",
+                  "toIndex": 26
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cjqgc",
+            "text": "APIキーは platform.openai.com のダッシュボード→「API Keys」→「Create new secret key」で発行できます。キーは発行時に1回だけ表示されるので、必ずコピーして安全な場所に保管。他人との共有やGitHubへのプッシュは絶対にNGです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "empo5",
+            "text": "■ 設定ファイルを作る",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 10,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "4ujo6",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bv41b",
+            "text": "Codexの挙動をカスタマイズしたい場合は、~/.codex/config.toml を作成します。デスクトップアプリでもCLIでも共通です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7ihnc",
+            "text": "model = \"gpt-5.5\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "iiv7",
+            "text": "approval_policy = \"on-request\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "293gk",
+            "text": "sandbox_mode = \"workspace-write\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4arbk",
+            "text": "各設定の意味:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4dfte",
+            "text": "𝗺𝗼𝗱𝗲𝗹 ── 使うモデル。gpt-5.5 が最高性能。コストを抜きたいなら gpt-5.4 もあり。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5pb2o",
+            "text": "𝗮𝗽𝗽𝗿𝗼𝘃𝗮𝗹_𝗽𝗼𝗹𝗶𝗰𝘆（承認ポリシー）:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "364rm",
+            "text": "・\"untrusted\" ── 読み取り専用コマンドのみ自動実行。それ以外は全部確認（最も安全）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "52r5m",
+            "text": "・\"on-request\" ── 必要に応じて確認を求める（おすすめ）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7gmg4",
+            "text": "・\"never\" ── 確認なしで全部実行（上級者向け）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a08if",
+            "text": "𝘀𝗮𝗻𝗱𝗯𝗼𝘅_𝗺𝗼𝗱𝗲（サンドボックス）:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8g9pu",
+            "text": "・\"read-only\" ── ファイル読み取りのみ",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6h9um",
+            "text": "・\"workspace-write\" ── ワークスペース内の読み書き＋コマンド実行（おすすめ）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8cnqm",
+            "text": "・\"danger-full-access\" ── 制限なし（危険、通常は使わない）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "flm74",
+            "text": "初心者は on-request + workspace-write で始めてください。Codexが何かを実行する前に「これをやっていいですか？」と確認してくれるので、意図しない操作を防げます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a81jb",
+            "text": "■ 𝗚𝗣𝗧-𝟱.𝟱とは何か（なぜ「最強」と言われるのか）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 11,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1jks",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "60qbe",
+            "text": "GPT-5.5は2026年4月23日にリリースされた、OpenAIの最新フラッグシップモデルです。コードネームは「Spud」。OpenAIが「最も複雑な業務向け」と位置づけています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6u74r",
+            "text": "Codexが裏側で使っているモデルがこれGPT-5.5で、Codexの「推奨モデル」として位置づけられています。つまりCodexがすごいのは、GPT-5.5がすごいからです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a4bth",
+            "text": "何がすごいのかを具体的な数字で見ていきましょう。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9mrla",
+            "text": "𝟭. コンテキストウィンドウ：𝟭,𝟬𝟱𝟬,𝟬𝟬𝟬トークン",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 12,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "85lvs",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c3afb",
+            "text": "一度に読み込めるデータ量が桁違いです。日本語で約80万文字相当。新書1冊が約10万文字なので、本8冊分の情報を一度に渡せる計算です。大規模なコードベース全体を丸ごと読み込ませて「ここのバグを探して」ができるレベルです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7orco",
+            "text": "𝟮. 最大出力：𝟭𝟮𝟴,𝟬𝟬𝟬トークン",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cjmem",
+            "text": "従来のモデルでは「途中で切れた」「続きを書いて」とお願いし直す場面がありましたが、GPT-5.5ではその心配がほぼなくなります。長いコードやドキュメントを一気に生成させたい場面で非常に助かります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "alnvi",
+            "text": "𝟯. マルチモーダル対応",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fglp9",
+            "text": "テキストだけでなく、画像・音声・動画も入力として処理できます。UIのスクリーンショットを見せて「このデザインを再現して」、手書きメモの写真を渡して「これをテキスト化して」──こういう使い方が全部できます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "adneh",
+            "text": "𝟰. 推論努力レベルの調整",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 13,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "5jcna",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2km2u",
+            "text": "none / low / medium / high / xhighの5段階。デフォルトはmedium。簡単なタスクならlowで高速に、複雑なタスクならhighでじっくり考えさせる。コストは推論努力に比例するので、場面に応じた切り替えが大事です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8jv7q",
+            "text": "𝟱. ベンチマーク",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ep1ek",
+            "text": "・Terminal-Bench 2.0（エージェント自動化）── GPT-5.5: 82.7%（歴代1位）、Claude Opus 4.7: 69.4%",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "23dhg",
+            "text": "・GPQA Diamond（大学院レベル知識）── GPT-5.5: 93.6%、Claude Opus 4.7: 94.2%、Gemini 3.1 Pro: 94.3%",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c6g38",
+            "text": "・SWE-Bench Pro（ソフトウェアエンジニアリング）── GPT-5.5: 58.6%、Claude Opus 4.7: 64.3%",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5ngml",
+            "text": "特にTerminal-Bench 82.7%が重要です。これは「エージェントとして自動でタスクをこなす力」の指標で、Codexのようなエージェント型の開発ではこの数字が直接効いてきます。全カテゴリで圧勝するモデルは現時点で存在しませんが、Codex×GPT-5.5の組み合わせは自動化用途では現状最強です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6hhhj",
+            "text": "■ 𝗴𝗽𝘁-𝗶𝗺𝗮𝗴𝗲-𝟮との連携（画像生成がシームレスに使える）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 14,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2d6rc",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eee25",
+            "text": "GPT-5.5と同じ週（2026年4月21日）にリリースされたのが「gpt-image-2」（ChatGPT Images 2.0）です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "em0h2",
+            "text": "このモデルの何がすごいかというと、日本語のテキストを画像内に正確に描画できること。従来の画像生成AIでは日本語が文字化けするのが当たり前でしたが、gpt-image-2は12以上の言語で95%以上の文字レベル精度を実現しています。ポスター、ロゴ、図解──日本語でも崩れない。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "budmt",
+            "text": "そして一番大きいのが、Codexとの連携のしやすさです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b8qe7",
+            "text": "Codexからgpt-image-2を呼び出すのに特別な設定はいりません。たとえば:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5tkg0",
+            "text": "「このアプリのアイコンを3パターン作って、assetsフォルダに保存して」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "27dfn",
+            "text": "「このデータを元に図解を作って」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9lnid",
+            "text": "「ランディングページのヒーロー画像を生成して」",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3hc8t",
+            "text": "これだけでCodexが画像生成→ファイル保存まで一気にやってくれます。コードを書いている最中に「あ、ここに図解がほしい」と思ったら、そのまま指示すればいい。ワークフローが切れないのが圧倒的に便利です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ebm30",
+            "text": "1プロンプトで最大8枚の一貫した画像生成、最大16枚の参照画像からの編集、最大3840pxの高解像度出力にも対応。画像生成の料金は実質1枚あたり約$0.006〜$0.21で、解像度と品質によって変わります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2kl85",
+            "text": "■ 𝗣𝗿𝗶𝗰𝗶𝗻𝗴（コストを正確に把握する）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 15,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7casq",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "aq67u",
+            "text": "AI開発を始めるときに一番気になるのがお金の話だと思います。曖昧にしたまま使い始めると痛い目を見るので、しっかり把握しましょう。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a5th4",
+            "text": "まず前提として、ChatGPTのサブスクリプション（Free / Go / Plus / Pro）経由でCodexを使う場合と、APIを直接叩く場合で課金体系が違います。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "91add",
+            "text": "𝗖𝗵𝗮𝘁𝗚𝗣𝗧プラン経由（初心者はここから）:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5p56m",
+            "text": "・Free（$0）── GPT-5.5利用可。Codexも期間限定で使える。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "693gb",
+            "text": "・Go（$8/月）── GPT-5.5利用可。Codexも期間限定で使える。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5m17m",
+            "text": "・Plus（$20/月）── GPT-5.5利用可。Codexも利用可。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1sukc",
+            "text": "・Pro（$100〜$200/月）── GPT-5.5 Pro含む全機能。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9tt0v",
+            "text": "まずFreeプランで試して、本格的に使うならPlus（$20/月）に上げるのがおすすめです。$20/月でGPT-5.5もCodexも使えるので、かなりコスパがいいです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f6h0s",
+            "text": "𝗔𝗣𝗜直接利用（中級者以上）:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 16,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "b62sh",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8okij",
+            "text": "・GPT-5.5 ── 入力 $5.00 / 出力 $30.00（1Mトークンあたり）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "hebg",
+            "text": "・GPT-5.4 ── 入力 $2.50 / 出力 $15.00",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4qjfv",
+            "text": "・GPT-5.3 ── 入力 $1.75 / 出力 $14.00",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "82br9",
+            "text": "GPT-5.5は5.4の2倍のコストです。なので「普段は5.4で十分、複雑な処理だけ5.5」が賢い使い方です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "44h25",
+            "text": "割引オプションもあります:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9dtno",
+            "text": "・Batch（バッチ処理）── 標準の50%オフ。リアルタイム応答不要なタスク向け。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8jopq",
+            "text": "・Flex ── 同じく50%オフ。待機時間が変動する代わりに安い。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3r4gs",
+            "text": "注意点として、長コンテキスト利用（272,000トークン超の入力）は入力2倍・出力1.5倍になります。大量のコードを一度に渡すときは意識しておきましょう。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5oj7h",
+            "text": "■ 𝗣𝘆𝘁𝗵𝗼𝗻 / 𝗡𝗼𝗱𝗲.𝗷𝘀 𝗦𝗗𝗞（𝗔𝗣𝗜を直接使う場合）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 17,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dlegb",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7cj5o",
+            "text": "Codex CLIやデスクトップアプリではなく、自分のコードからGPT-5.5のAPIを直接叩きたい場合は、SDKをインストールします。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "610aq",
+            "text": "𝗣𝘆𝘁𝗵𝗼𝗻:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "du0qh",
+            "text": "pip install openai",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "df5j4",
+            "text": "from openai import OpenAI",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "61nq",
+            "text": "client = OpenAI()",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "269jj",
+            "text": "response = client.responses.create(",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d5l33",
+            "text": "model=\"gpt-5.5\",",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fsod8",
+            "text": "reasoning={\"effort\": \"medium\"},",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fm0vl",
+            "text": "input=\"Pythonでフィボナッチ数列を計算する関数を書いてください。\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "41au6",
+            "text": ")",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7qjev",
+            "text": "print(response.output_text)",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1rate",
+            "text": "𝗡𝗼𝗱𝗲.𝗷𝘀:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1hvo2",
+            "text": "npm install openai",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "crif3",
+            "text": "import OpenAI from \"openai\";",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4q8qb",
+            "text": "const client = new OpenAI();",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "vf1t",
+            "text": "const resp = await client.responses.create({",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ek32t",
+            "text": "model: \"gpt-5.5\",",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "36bpd",
+            "text": "reasoning: { effort: \"medium\" },",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "820ck",
+            "text": "input: \"Express.jsで簡単なAPIサーバーを作ってください。\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4rvrf",
+            "text": "});",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5kvvv",
+            "text": "console.log(resp.output_text);",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "90q8",
+            "text": "こちらは「自分のアプリにGPT-5.5を組み込みたい」ときに使います。最初はCodex CLIやデスクトップアプリで十分なので、必要になったらSDKを使うくらいの感覚でOKです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "frict",
+            "text": "■ 𝗟𝗼𝗰𝗮𝗹 𝘃𝘀 𝗖𝗹𝗼𝘂𝗱（ローカルとクラウドの違い）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 18,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "ef6jh",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "92l5i",
+            "text": "Codexにはローカル実行とクラウド実行の2つの使い方があります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "247le",
+            "text": "ローカル実行は、デスクトップアプリやCLIから直接モデルを呼び出す方法です。手元のファイルを自動で文脈として使ってくれるので、最小限のプロンプトで効率的。レスポンスも速い。個人開発やちょっとした修正に向いています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9pqk4",
+            "text": "クラウド実行（Codex Cloud）は、クラウド上でタスクをバックグラウンドで走らせる方法。複数タスクの並列実行、GitHub連携、チーム開発に強い。ChatGPTアカウントでのログインが必要です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b6m7k",
+            "text": "初心者はローカルから。慣れてきたらクラウドを試す、という順番が自然です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "99del",
+            "text": "𝗢𝗦別のポイント:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 19,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "fpq3n",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "54gsk",
+            "text": "・macOS ── デスクトップアプリ、CLI、IDE拡張すべて対応。最も環境が整っています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e4uho",
+            "text": "・Windows ── デスクトップアプリ、CLI、IDE拡張対応。Windows 11 + WSL2推奨。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c9d3e",
+            "text": "・Linux ── デスクトップアプリ未対応。CLIとIDE拡張は利用可能。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9hf9l",
+            "text": "■ 𝗜𝗗𝗘 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗶𝗼𝗻（エディタとの連携）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4v4ok",
+            "text": "デスクトップアプリやターミナル以外に、普段使っているエディタの中で直接Codexを使う方法もあります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9bvke",
+            "text": "𝗩𝗦 𝗖𝗼𝗱𝗲:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2rrhf",
+            "text": "Marketplaceから「Codex - OpenAI's coding agent」をインストール。Claude CodeやGitHub Copilotとの同時利用も可能です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c80tu",
+            "text": "開いているファイルや選択中のコードを自動で文脈として使ってくれるので、コピペなしでプロンプトが書けます。これが地味に大きい。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "17adt",
+            "text": "拡張内から:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 20,
+                "length": 1,
+                "offset": 17
+              },
+              {
+                "key": 21,
+                "length": 1,
+                "offset": 23
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "15cpj",
+            "text": "・モデル切り替え（GPT-5.5 ↔ 5.4 ↔ 5.3）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "13aum",
+            "text": "・推論努力レベル変更",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "di3gl",
+            "text": "・承認モード切り替え",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f0hhg",
+            "text": "・Cloud環境への接続",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3epm6",
+            "text": "𝗝𝗲𝘁𝗕𝗿𝗮𝗶𝗻𝘀（IntelliJ、PyCharm、WebStorm等）:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3q0cp",
+            "text": "2026年1月からネイティブ統合。バージョン2025.3以降のIDEで利用可能。IntelliJ IDEA、PyCharm、WebStorm、Rider、GoLandなど主要IDEはすべて対応しています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d7vdf",
+            "text": "■ 𝗣𝗿𝗼𝗺𝗽𝘁 𝗗𝗲𝘀𝗶𝗴𝗻（プロンプトの書き方で成果が変わる）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 22,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "2gv7t",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9fnke",
+            "text": "GPT-5.5を使うとき、一番差がつくのがプロンプトの書き方です。同じモデルを使っていても、プロンプト次第で出力の質がまったく変わります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eqn5l",
+            "text": "GPT-5.5では、次の4要素で構造化したプロンプトが推奨されています:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f61kv",
+            "text": "・𝗚𝗼𝗮𝗹（目的）── 何を達成したいか",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b9nad",
+            "text": "・𝗖𝗼𝗻𝘁𝗲𝘅𝘁（文脈）── どういう状況・環境で作業するか",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6t1q8",
+            "text": "・𝗖𝗼𝗻𝘀𝘁𝗿𝗮𝗶𝗻𝘁𝘀（制約）── やってはいけないこと、制限条件",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8m04s",
+            "text": "・𝗗𝗼𝗻𝗲 𝘄𝗵𝗲𝗻（完了条件）── 何をもって「完了」とするか",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ae9ns",
+            "text": "具体例:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 23,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "3i218",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4ja20",
+            "text": "Goal: ユーザー登録のAPIエンドポイントを作成する。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "297b9",
+            "text": "Context: Python + FastAPI + PostgreSQL。既存のusersテーブルにINSERTする。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "apuul",
+            "text": "Constraints: 外部ライブラリの追加はNG。パスワードはbcryptでハッシュ化。メールアドレスの重複チェック必須。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4h6r9",
+            "text": "Done when: POST /users にJSON（name, email, password）を送ると、ユーザーが作成されて201が返る。重複メールには409が返る。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8g1fg",
+            "text": "「ユーザー登録のAPI作って」だけでも動きますが、上の書き方をすると出力の精度が劇的に上がります。手戻りが減るので、結果的に速いです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6bl15",
+            "text": "推論努力レベルの使い分け:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "39s6t",
+            "text": "・none / low ── 簡単な変換や定型処理。レスポンス最速",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1s69g",
+            "text": "・medium ── 一般的なコーディングや質問回答（デフォルト）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f1p4n",
+            "text": "・high ── 複雑なアルゴリズム設計やデバッグ",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3td8n",
+            "text": "・xhigh ── 最高難度のエージェントタスク",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4dft1",
+            "text": "コストは推論努力に比例するので、全部xhighにするのは非効率です。タスクに合ったレベルを選びましょう。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7k9um",
+            "text": "■ 𝗗𝗲𝗯𝘂𝗴𝗴𝗶𝗻𝗴 & 𝗧𝗲𝘀𝘁𝗶𝗻𝗴（デバッグとテスト生成の実践）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 24,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "35n5a",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5jlgo",
+            "text": "コードを書いたら、デバッグとテストのフェーズ。ここでもCodex + GPT-5.5が活躍します。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fon9u",
+            "text": "デバッグのコツは、エラーログをそのまま渡すことです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "85moi",
+            "text": "「動きません」→ NG",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "10vco",
+            "text": "「pytestでRuntimeErrorが発生。スタックトレース:（エラー全文）。修正して」→ OK",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1dgs1",
+            "text": "GPT-5.5は1,050,000トークンのコンテキストがあるので、ログが長くても問題ありません。むしろ情報は多い方がいいです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1lju0",
+            "text": "Codex CLIなら、プロジェクトフォルダで:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cjtfb",
+            "text": "codex \"このテストが落ちている原因を調べて修正して。テストが通ることを確認して。\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ek96e",
+            "text": "Codexがファイルを読んで、テストを実行して、エラーを分析して、修正して、再度テストを走らせるところまで自動でやってくれます。これが「作業するAI」の真髄です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c0ba7",
+            "text": "テスト生成も任せられます:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 25,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "c27cu",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ffgdb",
+            "text": "codex \"src/auth/register.py のregister_user関数に対応するpytestテストを書いて。正常系、エラー系、バリデーション系の3パターンを含めて。\"",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "c16fb",
+            "text": "テストファイルの作成から実行確認まで一気にやってくれます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f5uvv",
+            "text": "コード修正→テスト追加のサイクルを回す癖をつけると、バグの早期発見につながります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "73p2g",
+            "text": "■ 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆（安全に使うために）",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 26,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1ppnm",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "elbrq",
+            "text": "Codexには2層のセキュリティ構造があります。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6pb1j",
+            "text": "① サンドボックスモード ── 技術的に「できること」の範囲を制限。workspace-writeならワークスペース外には触れない。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5vgo5",
+            "text": "② 承認ポリシー ── 境界を超える操作の前に「これをやっていいですか？」と確認。意図しない操作を防げます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cnrtb",
+            "text": "Codex Cloudは隔離されたOpenAI管理コンテナで実行されるので、ホストシステムへのアクセスは不可。ローカルのCLI/IDE拡張もOSレベルでサンドボックスが強制されます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1ate3",
+            "text": "初心者は on-request + workspace-write で始めておけば安心です。慣れてきたら細かくカスタマイズできます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fkcti",
+            "text": "■ 実際にどう使われているか",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 27,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "auprb",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2ccgn",
+            "text": "OpenAI社内では85%の社員が毎週Codexを使っているとのことです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4q7mp",
+            "text": "・財務チーム ── 24,771件のK-1税務書類（71,637ページ）のレビューをCodexで処理。前年より2週間短縮。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8i9e",
+            "text": "・マーケティングチーム ── 週次ビジネスレポート生成を自動化。週5〜10時間節約。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6nt0a",
+            "text": "・開発者事例 ── 1つのプロンプトでピクセルアートゲームを単一HTMLファイルで生成。Express.jsによるeコマースCRUD APIの自動生成＋テストスイート作成。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4nfvm",
+            "text": "コードを書くだけでなく、資料の分析、レポート作成、データ整理──「知識労働の自動化」ができるのが、今のCodexの強みです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e0din",
+            "text": "■ まとめ── ゼロからCodexを使いこなすまでのロードマップ",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 28,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "7cvfc",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3oud7",
+            "text": "以上が、Codex × GPT-5.5 × gpt-image-2 の全体像です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4k9d3",
+            "text": "𝗦𝘁𝗲𝗽 𝟭（理解）── Codexとは何かを知る",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "318va",
+            "text": "→ ChatGPTは「会話するAI」、Codexは「作業するAI」。デスクトップアプリ / CLI / Cloudの3つの使い方がある。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6tjoq",
+            "text": "𝗦𝘁𝗲𝗽 𝟮（始める）── デスクトップアプリをダウンロードしてログイン",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "99q75",
+            "text": "→ 5分で始められる。ターミナル不要。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eet18",
+            "text": "𝗦𝘁𝗲𝗽 𝟯（基本操作）── Goal / Context / Constraints / Done when の4要素プロンプト",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8m3dn",
+            "text": "→ 適当に書かず、完了条件まで明記する癖をつける。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cf7g3",
+            "text": "𝗦𝘁𝗲𝗽 𝟰（実践）── デバッグにエラーログを渡す＋テスト自動生成＋IDE連携",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5mkkc",
+            "text": "→ 開発サイクルにCodexを組み込む。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fprt6",
+            "text": "𝗦𝘁𝗲𝗽 𝟱（コスト最適化）── 普段はGPT-5.4、複雑な処理だけGPT-5.5",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1g51n",
+            "text": "→ BatchやFlexで50%オフも活用。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "33fjt",
+            "text": "𝗦𝘁𝗲𝗽 𝟲（応用）── gpt-image-2で画像生成、Cloudで並列タスク、プラグインで業務自動化",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6jl02",
+            "text": "→ コーディング以外にも活用範囲を広げる。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2d5ug",
+            "text": "まずStep 2。デスクトップアプリをダウンロードして、ログインして、何か1つ試してみてください。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bmvn5",
+            "text": "5分で始められます。動くところまでいけば、あとは触りながら覚えていけます。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3k287",
+            "text": "次にStep 3のプロンプト設計。Goal / Context / Constraints / Done when を意識するだけで、出力の質が変わるのを実感できるはずです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fujfa",
+            "text": "Codexはまだ進化の途中です。2026年に入ってからほぼ毎月大きなアップデートが入っています。だからこそ、今のうちに基礎を押さえて、変化に対応できる土台を作っておくことが大事です。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "tn2d",
+            "text": "この記事が少しでも参考になった方へ。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 29,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "1j1u0",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {
+              "mentions": [
+                {
+                  "fromIndex": 13,
+                  "text": "Codestudiopjbk",
+                  "toIndex": 28
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d147k",
+            "text": "𝗖𝗼𝗱𝗲𝘅 𝗦𝘁𝘂𝗱𝗶𝗼（@Codestudiopjbk）は、",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bnh2g",
+            "text": "Codexガチ勢3人で運営しているアカウントです。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a6k7l",
+            "text": "実務レベルのCLI活用・自動化を毎日発信しています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ad4ur",
+            "text": "大学院生・ポスドク対象の開発プログラム参加。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4l6i8",
+            "text": "賞金30万円獲得。現在は上場企業とAIエージェントを共同開発中。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7q5k7",
+            "text": "普段の発信内容",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fa9ar",
+            "text": "・GPT-5.5やOpenAI Codexを活用したリアルなプロダクト開発事例",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9f63u",
+            "text": "・Codex活用／CLI自動化／開発トレンドの整理",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "65ji2",
+            "text": "・海外のGPT-5.5・Codexに関する最新情報",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2jpkt",
+            "text": "開発思想から設計、実装、改善まで、",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8irfd",
+            "text": "「作って終わり」ではなく動くプロダクトを世に出すところまでを",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5lrm7",
+            "text": "海外の情報や1次情報をまとめています。",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "95oo2",
+            "text": "ご関心のある方は、ぜひフォローしてチェックしてみてください。有益だと思います！",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "87j7i",
+            "text": "開発系のご相談はDMまで。",
+            "type": "unstyled"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "12",
+            "value": {
+              "data": {
+                "entityKey": "dbf71e62-a449-4645-a5a9-da2960088e1b",
+                "mediaItems": [
+                  {
+                    "localMediaId": "15",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600653207670784"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "8",
+            "value": {
+              "data": {
+                "entityKey": "15440e42-2fba-4807-afa0-edb03bdcad21",
+                "mediaItems": [
+                  {
+                    "localMediaId": "51",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049602443307294721"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "19",
+            "value": {
+              "data": {
+                "entityKey": "bfe8d8e5-0536-425a-9a50-bca6554cbcc0",
+                "mediaItems": [
+                  {
+                    "localMediaId": "29",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601384807546880"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "23",
+            "value": {
+              "data": {
+                "entityKey": "3878e843-d1aa-436c-a43d-7da70bc60507",
+                "mediaItems": [
+                  {
+                    "localMediaId": "35",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601627129323520"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "4",
+            "value": {
+              "data": {
+                "entityKey": "683dc80b-3572-4add-b759-96bd2795e28b",
+                "mediaItems": [
+                  {
+                    "localMediaId": "3",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600199430172672"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "15",
+            "value": {
+              "data": {
+                "entityKey": "211c74ed-a2ca-4985-b54c-059e35a5553e",
+                "mediaItems": [
+                  {
+                    "localMediaId": "21",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600922708475904"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "11",
+            "value": {
+              "data": {
+                "entityKey": "04e391f8-628b-4429-8d52-b3d6ff863c80",
+                "mediaItems": [
+                  {
+                    "localMediaId": "13",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600587621343233"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "9",
+            "value": {
+              "data": {
+                "entityKey": "5e973f76-9623-4059-9d29-d9e225200106",
+                "mediaItems": [
+                  {
+                    "localMediaId": "9",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600369341370368"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "22",
+            "value": {
+              "data": {
+                "entityKey": "c9401bff-6c3e-406a-a4dd-7b2e3f85f84f",
+                "mediaItems": [
+                  {
+                    "localMediaId": "33",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601558481195008"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "26",
+            "value": {
+              "data": {
+                "entityKey": "8324836a-a8ba-4065-b4d2-8edb9a2e4778",
+                "mediaItems": [
+                  {
+                    "localMediaId": "41",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601876291969024"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "13",
+            "value": {
+              "data": {
+                "entityKey": "53450e04-fa7a-4851-aed3-6435d9987ea2",
+                "mediaItems": [
+                  {
+                    "localMediaId": "17",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600728348680192"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "24",
+            "value": {
+              "data": {
+                "entityKey": "94e6eb3c-b1f5-41c2-873e-4c7d5db7fedf",
+                "mediaItems": [
+                  {
+                    "localMediaId": "37",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601727708737537"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "16",
+            "value": {
+              "data": {
+                "entityKey": "77eb465f-3a36-4ff1-a912-ad559f9104e4",
+                "mediaItems": [
+                  {
+                    "localMediaId": "23",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601096423968768"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "5",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/1f447.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "10",
+            "value": {
+              "data": {
+                "entityKey": "316080eb-af02-4aa6-bd3a-ed5f79f0561c",
+                "mediaItems": [
+                  {
+                    "localMediaId": "11",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600480213618688"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "21",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/2194.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "6",
+            "value": {
+              "data": {
+                "entityKey": "78d8818b-4b1d-4ced-840c-166ce2de0493",
+                "mediaItems": [
+                  {
+                    "localMediaId": "5",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600242417598464"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "335b6d00-fefc-4a45-883c-5f99f4321747",
+                "mediaItems": [
+                  {
+                    "localMediaId": "33",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049637263567716352"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "17",
+            "value": {
+              "data": {
+                "entityKey": "e6687f3a-1fd7-4fae-876f-dccebd6bc93f",
+                "mediaItems": [
+                  {
+                    "localMediaId": "25",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601173867593728"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "25",
+            "value": {
+              "data": {
+                "entityKey": "1cb5b3a4-6fc1-423e-ad10-3293652560d7",
+                "mediaItems": [
+                  {
+                    "localMediaId": "39",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601821531140097"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "14",
+            "value": {
+              "data": {
+                "entityKey": "676c17fd-8aa0-47f2-a758-b4b1b7c19279",
+                "mediaItems": [
+                  {
+                    "localMediaId": "19",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600809432924160"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "2e86e172-551c-4a53-95c6-dec6457d5f98",
+                "mediaItems": [
+                  {
+                    "localMediaId": "27",
+                    "mediaCategory": "AmplifyVideo",
+                    "mediaId": "2049631859055988736"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "20",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/2194.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "27",
+            "value": {
+              "data": {
+                "entityKey": "e18985ac-9f9e-4d0e-b0c8-b236e0914687",
+                "mediaItems": [
+                  {
+                    "localMediaId": "43",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601934466985984"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/1f447.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "18",
+            "value": {
+              "data": {
+                "entityKey": "5e695927-0ddc-4cf2-b75b-d8b3469c283a",
+                "mediaItems": [
+                  {
+                    "localMediaId": "27",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601291585011712"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "7",
+            "value": {
+              "data": {
+                "entityKey": "4b3bb212-d886-4d9f-ac7d-f5769b882f80",
+                "mediaItems": [
+                  {
+                    "localMediaId": "7",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049600311363506176"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "29",
+            "value": {
+              "data": {
+                "entityKey": "5eee95ed-b2e8-40c2-b899-82d5fa82e4e9",
+                "mediaItems": [
+                  {
+                    "localMediaId": "30",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049632631520899072"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "url": "https://abs.twimg.com/emoji/v2/svg/1f447.svg"
+              },
+              "mutability": "Immutable",
+              "type": "TWEMOJI"
+            }
+          },
+          {
+            "key": "28",
+            "value": {
+              "data": {
+                "entityKey": "fab7ceab-f96f-40ad-a9ed-b21be391ca2e",
+                "mediaItems": [
+                  {
+                    "localMediaId": "45",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2049601990033117184"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHHCBNnaMAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049632631520899072",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 58.27,
+                  "rgb": {
+                    "blue": 0,
+                    "green": 0,
+                    "red": 0
+                  }
+                },
+                {
+                  "percentage": 21.67,
+                  "rgb": {
+                    "blue": 233,
+                    "green": 221,
+                    "red": 221
+                  }
+                },
+                {
+                  "percentage": 5.36,
+                  "rgb": {
+                    "blue": 219,
+                    "green": 150,
+                    "red": 111
+                  }
+                },
+                {
+                  "percentage": 2.58,
+                  "rgb": {
+                    "blue": 212,
+                    "green": 82,
+                    "red": 37
+                  }
+                },
+                {
+                  "percentage": 1.83,
+                  "rgb": {
+                    "blue": 128,
+                    "green": 66,
+                    "red": 48
+                  }
+                }
+              ]
+            },
+            "original_img_height": 894,
+            "original_img_url": "https://pbs.twimg.com/media/HHHCBNnaMAApB1y.jpg",
+            "original_img_width": 1184
+          },
+          "media_key": "3_2049632631520899072"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGkhaqa8AAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600199430172672",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 93.89,
+                  "rgb": {
+                    "blue": 254,
+                    "green": 250,
+                    "red": 247
+                  }
+                },
+                {
+                  "percentage": 4.53,
+                  "rgb": {
+                    "blue": 137,
+                    "green": 119,
+                    "red": 107
+                  }
+                },
+                {
+                  "percentage": 0.74,
+                  "rgb": {
+                    "blue": 241,
+                    "green": 172,
+                    "red": 153
+                  }
+                },
+                {
+                  "percentage": 0.29,
+                  "rgb": {
+                    "blue": 64,
+                    "green": 56,
+                    "red": 48
+                  }
+                },
+                {
+                  "percentage": 0.18,
+                  "rgb": {
+                    "blue": 254,
+                    "green": 205,
+                    "red": 219
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGkhaqa8AAsSO4.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600199430172672"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGmDBdbYAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601876291969024",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 75.23,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 11.16,
+                  "rgb": {
+                    "blue": 182,
+                    "green": 75,
+                    "red": 113
+                  }
+                },
+                {
+                  "percentage": 6.68,
+                  "rgb": {
+                    "blue": 197,
+                    "green": 103,
+                    "red": 65
+                  }
+                },
+                {
+                  "percentage": 3.06,
+                  "rgb": {
+                    "blue": 205,
+                    "green": 136,
+                    "red": 83
+                  }
+                },
+                {
+                  "percentage": 2.66,
+                  "rgb": {
+                    "blue": 224,
+                    "green": 145,
+                    "red": 169
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGmDBdbYAAUNN3.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601876291969024"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGl/1dbcAEKAAIcbisFMJtQAAAA",
+          "media_id": "2049601821531140097",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 79.83,
+                  "rgb": {
+                    "blue": 254,
+                    "green": 235,
+                    "red": 219
+                  }
+                },
+                {
+                  "percentage": 10.08,
+                  "rgb": {
+                    "blue": 253,
+                    "green": 201,
+                    "red": 172
+                  }
+                },
+                {
+                  "percentage": 3.32,
+                  "rgb": {
+                    "blue": 149,
+                    "green": 118,
+                    "red": 105
+                  }
+                },
+                {
+                  "percentage": 1.9,
+                  "rgb": {
+                    "blue": 58,
+                    "green": 151,
+                    "red": 246
+                  }
+                },
+                {
+                  "percentage": 1.4,
+                  "rgb": {
+                    "blue": 119,
+                    "green": 186,
+                    "red": 63
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGl_1dbcAE5duk.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601821531140097"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlANCa4AAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600728348680192",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 73.24,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 11.49,
+                  "rgb": {
+                    "blue": 150,
+                    "green": 44,
+                    "red": 103
+                  }
+                },
+                {
+                  "percentage": 3.8,
+                  "rgb": {
+                    "blue": 237,
+                    "green": 189,
+                    "red": 138
+                  }
+                },
+                {
+                  "percentage": 3.28,
+                  "rgb": {
+                    "blue": 156,
+                    "green": 66,
+                    "red": 118
+                  }
+                },
+                {
+                  "percentage": 3.07,
+                  "rgb": {
+                    "blue": 230,
+                    "green": 143,
+                    "red": 57
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlANCa4AAZWwC.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600728348680192"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlmaiaQAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601384807546880",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 64.49,
+                  "rgb": {
+                    "blue": 236,
+                    "green": 197,
+                    "red": 195
+                  }
+                },
+                {
+                  "percentage": 14.4,
+                  "rgb": {
+                    "blue": 194,
+                    "green": 64,
+                    "red": 54
+                  }
+                },
+                {
+                  "percentage": 7.75,
+                  "rgb": {
+                    "blue": 199,
+                    "green": 108,
+                    "red": 83
+                  }
+                },
+                {
+                  "percentage": 5.42,
+                  "rgb": {
+                    "blue": 210,
+                    "green": 137,
+                    "red": 126
+                  }
+                },
+                {
+                  "percentage": 2.76,
+                  "rgb": {
+                    "blue": 229,
+                    "green": 231,
+                    "red": 205
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlmaiaQAAqDjj.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601384807546880"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGmJpLbkAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601990033117184",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 89.52,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 2.15,
+                  "rgb": {
+                    "blue": 206,
+                    "green": 159,
+                    "red": 147
+                  }
+                },
+                {
+                  "percentage": 1.18,
+                  "rgb": {
+                    "blue": 170,
+                    "green": 213,
+                    "red": 226
+                  }
+                },
+                {
+                  "percentage": 1.11,
+                  "rgb": {
+                    "blue": 168,
+                    "green": 111,
+                    "red": 136
+                  }
+                },
+                {
+                  "percentage": 0.92,
+                  "rgb": {
+                    "blue": 167,
+                    "green": 177,
+                    "red": 112
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGmJpLbkAARHfN.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601990033117184"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGl6X8bMAEKAAIcbisFMJtQAAAA",
+          "media_id": "2049601727708737537",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 83.64,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 3.38,
+                  "rgb": {
+                    "blue": 92,
+                    "green": 170,
+                    "red": 249
+                  }
+                },
+                {
+                  "percentage": 2.87,
+                  "rgb": {
+                    "blue": 160,
+                    "green": 192,
+                    "red": 81
+                  }
+                },
+                {
+                  "percentage": 2.3,
+                  "rgb": {
+                    "blue": 104,
+                    "green": 132,
+                    "red": 245
+                  }
+                },
+                {
+                  "percentage": 1.9,
+                  "rgb": {
+                    "blue": 248,
+                    "green": 145,
+                    "red": 110
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGl6X8bMAE4Db0.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601727708737537"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGkj6zbAAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600242417598464",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 74.09,
+                  "rgb": {
+                    "blue": 247,
+                    "green": 246,
+                    "red": 233
+                  }
+                },
+                {
+                  "percentage": 6.72,
+                  "rgb": {
+                    "blue": 214,
+                    "green": 241,
+                    "red": 198
+                  }
+                },
+                {
+                  "percentage": 5.06,
+                  "rgb": {
+                    "blue": 252,
+                    "green": 192,
+                    "red": 162
+                  }
+                },
+                {
+                  "percentage": 4.96,
+                  "rgb": {
+                    "blue": 209,
+                    "green": 60,
+                    "red": 25
+                  }
+                },
+                {
+                  "percentage": 3.54,
+                  "rgb": {
+                    "blue": 248,
+                    "green": 153,
+                    "red": 104
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGkj6zbAAA6XKI.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600242417598464"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGk4AyaIAEKAAIcbisFMJtQAAAA",
+          "media_id": "2049600587621343233",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 75.15,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 11.33,
+                  "rgb": {
+                    "blue": 184,
+                    "green": 216,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 5.93,
+                  "rgb": {
+                    "blue": 247,
+                    "green": 201,
+                    "red": 224
+                  }
+                },
+                {
+                  "percentage": 4.31,
+                  "rgb": {
+                    "blue": 215,
+                    "green": 237,
+                    "red": 195
+                  }
+                },
+                {
+                  "percentage": 0.68,
+                  "rgb": {
+                    "blue": 242,
+                    "green": 144,
+                    "red": 120
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGk4AyaIAE_U7g.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600587621343233"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGmGaLbsAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601934466985984",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 33.32,
+                  "rgb": {
+                    "blue": 251,
+                    "green": 247,
+                    "red": 246
+                  }
+                },
+                {
+                  "percentage": 23.51,
+                  "rgb": {
+                    "blue": 188,
+                    "green": 55,
+                    "red": 47
+                  }
+                },
+                {
+                  "percentage": 22.46,
+                  "rgb": {
+                    "blue": 181,
+                    "green": 113,
+                    "red": 97
+                  }
+                },
+                {
+                  "percentage": 7.35,
+                  "rgb": {
+                    "blue": 201,
+                    "green": 146,
+                    "red": 137
+                  }
+                },
+                {
+                  "percentage": 3.3,
+                  "rgb": {
+                    "blue": 196,
+                    "green": 45,
+                    "red": 54
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGmGaLbsAArsrH.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601934466985984"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAECgABHHHBUP9bEAAKAAIAAAAAAAAAAAAA",
+          "media_id": "2049631859055988736",
+          "media_info": {
+            "__typename": "ApiVideo",
+            "aspect_ratio": {
+              "denominator": 9,
+              "numerator": 16
+            },
+            "duration_millis": 55100,
+            "preview_image": {
+              "color_info": {
+                "palette": [
+                  {
+                    "percentage": 99.24,
+                    "rgb": {
+                      "blue": 252,
+                      "green": 252,
+                      "red": 252
+                    }
+                  },
+                  {
+                    "percentage": 0.74,
+                    "rgb": {
+                      "blue": 106,
+                      "green": 106,
+                      "red": 106
+                    }
+                  }
+                ]
+              },
+              "original_img_height": 360,
+              "original_img_url": "https://pbs.twimg.com/amplify_video_thumb/2049631859055988736/img/ARslbn8GKbI5hjci.jpg",
+              "original_img_width": 640
+            },
+            "variants": [
+              {
+                "bit_rate": 256000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2049631859055988736/vid/avc1/480x270/zA-SV7JTso6fhluC.mp4?tag=21"
+              },
+              {
+                "bit_rate": 832000,
+                "content_type": "video/mp4",
+                "url": "https://video.twimg.com/amplify_video/2049631859055988736/vid/avc1/640x360/W0EBbvoJrE8YLbQA.mp4?tag=21"
+              },
+              {
+                "content_type": "application/x-mpegURL",
+                "url": "https://video.twimg.com/amplify_video/2049631859055988736/pl/5HL6z4m4DQmcTVYh.m3u8?tag=21&v=cfc"
+              }
+            ]
+          },
+          "media_key": "13_2049631859055988736"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGkn7paEAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600311363506176",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 76.07,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 12.97,
+                  "rgb": {
+                    "blue": 253,
+                    "green": 224,
+                    "red": 196
+                  }
+                },
+                {
+                  "percentage": 5.55,
+                  "rgb": {
+                    "blue": 243,
+                    "green": 191,
+                    "red": 228
+                  }
+                },
+                {
+                  "percentage": 3.66,
+                  "rgb": {
+                    "blue": 246,
+                    "green": 186,
+                    "red": 181
+                  }
+                },
+                {
+                  "percentage": 1.22,
+                  "rgb": {
+                    "blue": 171,
+                    "green": 133,
+                    "red": 148
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGkn7paEAAvx2P.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600311363506176"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlLhFaAAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600922708475904",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 78.38,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 254,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 4.13,
+                  "rgb": {
+                    "blue": 236,
+                    "green": 245,
+                    "red": 219
+                  }
+                },
+                {
+                  "percentage": 4.03,
+                  "rgb": {
+                    "blue": 231,
+                    "green": 126,
+                    "red": 104
+                  }
+                },
+                {
+                  "percentage": 3.59,
+                  "rgb": {
+                    "blue": 217,
+                    "green": 239,
+                    "red": 251
+                  }
+                },
+                {
+                  "percentage": 1.89,
+                  "rgb": {
+                    "blue": 230,
+                    "green": 97,
+                    "red": 133
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlLhFaAAAuy9h.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600922708475904"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlwhhb0AAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601558481195008",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 70.32,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 5.73,
+                  "rgb": {
+                    "blue": 154,
+                    "green": 165,
+                    "red": 86
+                  }
+                },
+                {
+                  "percentage": 4.87,
+                  "rgb": {
+                    "blue": 213,
+                    "green": 170,
+                    "red": 119
+                  }
+                },
+                {
+                  "percentage": 3.6,
+                  "rgb": {
+                    "blue": 85,
+                    "green": 148,
+                    "red": 239
+                  }
+                },
+                {
+                  "percentage": 2.23,
+                  "rgb": {
+                    "blue": 135,
+                    "green": 50,
+                    "red": 204
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlwhhb0AA4gyk.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601558481195008"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHHGO1VbgAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049637263567716352",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 53.84,
+                  "rgb": {
+                    "blue": 16,
+                    "green": 21,
+                    "red": 14
+                  }
+                },
+                {
+                  "percentage": 16.36,
+                  "rgb": {
+                    "blue": 29,
+                    "green": 59,
+                    "red": 26
+                  }
+                },
+                {
+                  "percentage": 6.42,
+                  "rgb": {
+                    "blue": 218,
+                    "green": 219,
+                    "red": 217
+                  }
+                },
+                {
+                  "percentage": 4.79,
+                  "rgb": {
+                    "blue": 39,
+                    "green": 107,
+                    "red": 112
+                  }
+                },
+                {
+                  "percentage": 2.33,
+                  "rgb": {
+                    "blue": 64,
+                    "green": 187,
+                    "red": 219
+                  }
+                }
+              ]
+            },
+            "original_img_height": 574,
+            "original_img_url": "https://pbs.twimg.com/media/HHHGO1VbgAAb8uh.jpg",
+            "original_img_width": 1310
+          },
+          "media_key": "3_2049637263567716352"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlE7GaQAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600809432924160",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 90.03,
+                  "rgb": {
+                    "blue": 253,
+                    "green": 236,
+                    "red": 233
+                  }
+                },
+                {
+                  "percentage": 2.37,
+                  "rgb": {
+                    "blue": 108,
+                    "green": 101,
+                    "red": 101
+                  }
+                },
+                {
+                  "percentage": 2.1,
+                  "rgb": {
+                    "blue": 244,
+                    "green": 170,
+                    "red": 157
+                  }
+                },
+                {
+                  "percentage": 1.63,
+                  "rgb": {
+                    "blue": 241,
+                    "green": 212,
+                    "red": 187
+                  }
+                },
+                {
+                  "percentage": 1.14,
+                  "rgb": {
+                    "blue": 238,
+                    "green": 123,
+                    "red": 121
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlE7GaQAAK-C1.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600809432924160"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGl0hQbIAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601627129323520",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 93.78,
+                  "rgb": {
+                    "blue": 250,
+                    "green": 249,
+                    "red": 245
+                  }
+                },
+                {
+                  "percentage": 1.5,
+                  "rgb": {
+                    "blue": 219,
+                    "green": 232,
+                    "red": 166
+                  }
+                },
+                {
+                  "percentage": 0.87,
+                  "rgb": {
+                    "blue": 140,
+                    "green": 195,
+                    "red": 73
+                  }
+                },
+                {
+                  "percentage": 0.76,
+                  "rgb": {
+                    "blue": 183,
+                    "green": 185,
+                    "red": 236
+                  }
+                },
+                {
+                  "percentage": 0.53,
+                  "rgb": {
+                    "blue": 119,
+                    "green": 121,
+                    "red": 228
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGl0hQbIAAVXpT.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601627129323520"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGmkBwaoAEKAAIcbisFMJtQAAAA",
+          "media_id": "2049602443307294721",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 38.11,
+                  "rgb": {
+                    "blue": 22,
+                    "green": 22,
+                    "red": 23
+                  }
+                },
+                {
+                  "percentage": 36.85,
+                  "rgb": {
+                    "blue": 175,
+                    "green": 93,
+                    "red": 102
+                  }
+                },
+                {
+                  "percentage": 8.56,
+                  "rgb": {
+                    "blue": 207,
+                    "green": 194,
+                    "red": 181
+                  }
+                },
+                {
+                  "percentage": 2.21,
+                  "rgb": {
+                    "blue": 83,
+                    "green": 116,
+                    "red": 217
+                  }
+                },
+                {
+                  "percentage": 1.64,
+                  "rgb": {
+                    "blue": 101,
+                    "green": 68,
+                    "red": 204
+                  }
+                }
+              ]
+            },
+            "original_img_height": 194,
+            "original_img_url": "https://pbs.twimg.com/media/HHGmkBwaoAEhYfG.png",
+            "original_img_width": 592
+          },
+          "media_key": "3_2049602443307294721"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlg/QbQAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601291585011712",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 88.29,
+                  "rgb": {
+                    "blue": 254,
+                    "green": 252,
+                    "red": 251
+                  }
+                },
+                {
+                  "percentage": 6.89,
+                  "rgb": {
+                    "blue": 128,
+                    "green": 117,
+                    "red": 106
+                  }
+                },
+                {
+                  "percentage": 3.39,
+                  "rgb": {
+                    "blue": 254,
+                    "green": 204,
+                    "red": 203
+                  }
+                },
+                {
+                  "percentage": 0.88,
+                  "rgb": {
+                    "blue": 43,
+                    "green": 43,
+                    "red": 43
+                  }
+                },
+                {
+                  "percentage": 0.18,
+                  "rgb": {
+                    "blue": 245,
+                    "green": 146,
+                    "red": 127
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlg_QbQAASesZ.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601291585011712"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlaIuaAAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601173867593728",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 96.61,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 1.44,
+                  "rgb": {
+                    "blue": 124,
+                    "green": 124,
+                    "red": 124
+                  }
+                },
+                {
+                  "percentage": 0.59,
+                  "rgb": {
+                    "blue": 174,
+                    "green": 135,
+                    "red": 91
+                  }
+                },
+                {
+                  "percentage": 0.39,
+                  "rgb": {
+                    "blue": 93,
+                    "green": 216,
+                    "red": 254
+                  }
+                },
+                {
+                  "percentage": 0.29,
+                  "rgb": {
+                    "blue": 244,
+                    "green": 141,
+                    "red": 119
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlaIuaAAAJjTo.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601173867593728"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGkxwqaUAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600480213618688",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 95.11,
+                  "rgb": {
+                    "blue": 246,
+                    "green": 243,
+                    "red": 239
+                  }
+                },
+                {
+                  "percentage": 4.57,
+                  "rgb": {
+                    "blue": 134,
+                    "green": 129,
+                    "red": 126
+                  }
+                },
+                {
+                  "percentage": 0.2,
+                  "rgb": {
+                    "blue": 247,
+                    "green": 159,
+                    "red": 139
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGkxwqaUAAGRyG.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600480213618688"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGlVoOaEAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049601096423968768",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 70.55,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                },
+                {
+                  "percentage": 10.24,
+                  "rgb": {
+                    "blue": 85,
+                    "green": 32,
+                    "red": 46
+                  }
+                },
+                {
+                  "percentage": 8.97,
+                  "rgb": {
+                    "blue": 248,
+                    "green": 192,
+                    "red": 203
+                  }
+                },
+                {
+                  "percentage": 8.74,
+                  "rgb": {
+                    "blue": 209,
+                    "green": 90,
+                    "red": 118
+                  }
+                },
+                {
+                  "percentage": 2.05,
+                  "rgb": {
+                    "blue": 147,
+                    "green": 119,
+                    "red": 128
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGlVoOaEAAmec9.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049601096423968768"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGk71HaEAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600653207670784",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 79.17,
+                  "rgb": {
+                    "blue": 251,
+                    "green": 217,
+                    "red": 204
+                  }
+                },
+                {
+                  "percentage": 7.55,
+                  "rgb": {
+                    "blue": 250,
+                    "green": 238,
+                    "red": 232
+                  }
+                },
+                {
+                  "percentage": 4.69,
+                  "rgb": {
+                    "blue": 98,
+                    "green": 75,
+                    "red": 63
+                  }
+                },
+                {
+                  "percentage": 1.21,
+                  "rgb": {
+                    "blue": 72,
+                    "green": 141,
+                    "red": 250
+                  }
+                },
+                {
+                  "percentage": 0.51,
+                  "rgb": {
+                    "blue": 242,
+                    "green": 137,
+                    "red": 114
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGk71HaEAAofrQ.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600653207670784"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHHGkrToaEAAKAAIcbisFMJtQAAAA",
+          "media_id": "2049600369341370368",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 94.17,
+                  "rgb": {
+                    "blue": 255,
+                    "green": 250,
+                    "red": 248
+                  }
+                },
+                {
+                  "percentage": 2.01,
+                  "rgb": {
+                    "blue": 243,
+                    "green": 178,
+                    "red": 163
+                  }
+                },
+                {
+                  "percentage": 0.98,
+                  "rgb": {
+                    "blue": 232,
+                    "green": 122,
+                    "red": 104
+                  }
+                },
+                {
+                  "percentage": 0.75,
+                  "rgb": {
+                    "blue": 143,
+                    "green": 207,
+                    "red": 101
+                  }
+                },
+                {
+                  "percentage": 0.68,
+                  "rgb": {
+                    "blue": 211,
+                    "green": 233,
+                    "red": 188
+                  }
+                }
+              ]
+            },
+            "original_img_height": 768,
+            "original_img_url": "https://pbs.twimg.com/media/HHGkrToaEAAww57.jpg",
+            "original_img_width": 1376
+          },
+          "media_key": "3_2049600369341370368"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

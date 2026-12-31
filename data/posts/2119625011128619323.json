@@ -1,0 +1,83 @@
+{
+  "url": "https://x.com/vibe_walking/status/2119625011128619323",
+  "id": "2119625011128619323",
+  "text": "おーー\nMetaが社内で8年間開発してきたUIデザインシステム「Astryx」をOSSで公開\nUI部品が150種類以上あるらしい\n\nAIエージェントが扱うことも想定して設計されてるのでとりあえず使ってみてる\n\nhttps://github.com/meta/astryx",
+  "raw_text": {
+    "text": "おーー\nMetaが社内で8年間開発してきたUIデザインシステム「Astryx」をOSSで公開\nUI部品が150種類以上あるらしい\n\nAIエージェントが扱うことも想定して設計されてるのでとりあえず使ってみてる\n\nhttps://t.co/15leAqbnr4",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "facets": [
+      {
+        "type": "url",
+        "indices": [
+          105,
+          128
+        ],
+        "original": "https://t.co/15leAqbnr4",
+        "replacement": "https://github.com/meta/astryx",
+        "display": "github.com/meta/astryx"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "vibe_walking",
+    "url": "https://x.com/vibe_walking",
+    "id": "1976639529336590337",
+    "followers": 3558,
+    "following": 955,
+    "likes": 60037,
+    "media_count": 1485,
+    "name": "りも（LIMO）",
+    "description": "@OpenAI Codex Ambassador\n好奇心×AI で色々開発したり、情報を発信\n#AICatchup を毎月開催しています🎶",
+    "raw_description": {
+      "text": "@OpenAI Codex Ambassador\n好奇心×AI で色々開発したり、情報を発信\n#AICatchup を毎月開催しています🎶",
+      "facets": []
+    },
+    "location": "二子玉川",
+    "banner_url": "https://pbs.twimg.com/profile_banners/1976639529336590337/1782464298",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2085398417560461313/PfyeTb72_200x200.jpg",
+    "joined": "Fri Oct 10 13:22:51 +0000 2025",
+    "protected": false,
+    "website": {
+      "url": "https://github.com/dj-thank",
+      "display_url": "github.com/dj-thank"
+    },
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 17,
+  "retweets": 391,
+  "likes": 4569,
+  "bookmarks": 6815,
+  "quotes": 48,
+  "created_at": "Mon Nov 09 02:55:58 +0000 2026",
+  "created_timestamp": 1794192958,
+  "possibly_sensitive": false,
+  "views": 382669,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "card": {
+    "url": "https://github.com/meta/astryx",
+    "title": "GitHub - meta/astryx: An open source design system that's fully customizable and agent ready",
+    "description": "An open source design system that's fully customizable and agent ready - meta/astryx",
+    "domain": "github.com",
+    "image": {
+      "width": 800,
+      "height": 419,
+      "url": "https://pbs.twimg.com/card_img/2138033137443602432/JCdUjbwZ?format=jpg&name=800x419"
+    }
+  },
+  "twitter_card": "tweet",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}

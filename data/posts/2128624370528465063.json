@@ -1,0 +1,2087 @@
+{
+  "url": "https://x.com/imryven/status/2128624370528465063",
+  "id": "2128624370528465063",
+  "text": "This is f*cking gold, 15 repos that turn your notes into a second brain that keeps itself up to date\n\nyou stop filing notes. the AI reads, links and updates them for you\n\nthe idea in 3 steps:\n→ drop in anything: articles, PDFs, chats\n→ the agent files it and links it into one graph\n→ you ask a question, it answers from your own notes\n\na second brain you maintain by hand dies in 3 months. one that maintains itself doesn't\n\n15 repos, from simple to advanced. start here ↓\n\nvault that maintains itself:\n\n-> claude-obsidian (by AgriciDaniel)\ndrop any source, Claude reads, links and files it into one graph of plain Markdown (16.9K stars)\nhttp://github.com/AgriciDaniel/claude-obsidian\n\n-> obsidian-second-brain (by eugeniughelbur)\npersistent memory for Claude Code, Codex and other agents, stored in your vault (5.5K stars)\nhttp://github.com/eugeniughelbur/obsidian-second-brain\n\n-> karpathy-llm-wiki (by Astro-Han)\nthe LLM Wiki pattern as one skill: ingest, compile, query, lint (2.2K stars)\nhttp://github.com/Astro-Han/karpathy-llm-wiki\n\n-> obsidian-claude-pkm (by ballred)\na ready PKM setup for Obsidian with Claude Code skills (1.9K stars)\nhttp://github.com/ballred/obsidian-claude-pkm\n\n-> second-brain-os (by undefined-ui)\nfull guide, starter vault, agent skills and scripts (1.1K stars)\nhttp://github.com/undefined-ui/second-brain-os\n\n-> second-brain (by NicholasSpisak)\ndrop sources in a folder, the LLM compiles them into a wiki you browse in Obsidian (792 stars)\nhttp://github.com/NicholasSpisak/second-brain\n\n-> open-second-brain (by itechmeat)\nlocal-first memory in your vault, nightly passes turn repeated corrections into preferences (638 stars)\nhttp://github.com/itechmeat/open-second-brain\n\nmemory for your agents:\n\n-> basic-memory (by basicmachines-co)\na local MCP server whose memory is plain Markdown that reads and writes Obsidian vaults (4.4K stars)\nhttp://github.com/basicmachines-co/basic-memory\n\n-> mem0 (by mem0ai)\na memory layer for agents, the most popular in its class (65K stars)\nhttp://github.com/mem0ai/mem0\n\n-> letta (by letta-ai)\nagents with long-term memory that learn over time (25K stars)\nhttp://github.com/letta-ai/letta\n\n-> hindsight (by vectorize-io)\nagent memory that combines vector search and relationships (23.5K stars)\nhttp://github.com/vectorize-io/hindsight\n\nsearch and graph:\n\n-> khoj (by khoj-ai)\na self-hosted second brain: ask questions over your notes and files (34K+ stars)\nhttp://github.com/khoj-ai/khoj\n\n-> graphiti (by getzep)\na knowledge graph that tracks how facts change over time (31K stars)\nhttp://github.com/getzep/graphiti\n\n-> cognee (by topoteretes)\ngraph plus vector memory in one (31K stars)\nhttp://github.com/topoteretes/cognee\n\n-> LightRAG (by HKUDS)\ngraph-based retrieval over your own documents\nhttp://github.com/HKUDS/LightRAG\n\nstart with the first one, add the rest when you hit a wall. a second brain you don't build in a week is one you never use\n\nsave it so you don't lose it",
+  "raw_text": {
+    "text": "This is f*cking gold, 15 repos that turn your notes into a second brain that keeps itself up to date\n\nyou stop filing notes. the AI reads, links and updates them for you\n\nthe idea in 3 steps:\n→ drop in anything: articles, PDFs, chats\n→ the agent files it and links it into one graph\n→ you ask a question, it answers from your own notes\n\na second brain you maintain by hand dies in 3 months. one that maintains itself doesn't\n\n15 repos, from simple to advanced. start here ↓\n\nvault that maintains itself:\n\n-> claude-obsidian (by AgriciDaniel)\ndrop any source, Claude reads, links and files it into one graph of plain Markdown (16.9K stars)\nhttps://t.co/RNFghwuqU5\n\n-> obsidian-second-brain (by eugeniughelbur)\npersistent memory for Claude Code, Codex and other agents, stored in your vault (5.5K stars)\nhttps://t.co/jgRWoDaAsk\n\n-> karpathy-llm-wiki (by Astro-Han)\nthe LLM Wiki pattern as one skill: ingest, compile, query, lint (2.2K stars)\nhttps://t.co/UZSBdJh54Z\n\n-> obsidian-claude-pkm (by ballred)\na ready PKM setup for Obsidian with Claude Code skills (1.9K stars)\nhttps://t.co/b1gZYZGYr9\n\n-> second-brain-os (by undefined-ui)\nfull guide, starter vault, agent skills and scripts (1.1K stars)\nhttps://t.co/TDBUIXdOYe\n\n-> second-brain (by NicholasSpisak)\ndrop sources in a folder, the LLM compiles them into a wiki you browse in Obsidian (792 stars)\nhttps://t.co/ObKuAaXS5s\n\n-> open-second-brain (by itechmeat)\nlocal-first memory in your vault, nightly passes turn repeated corrections into preferences (638 stars)\nhttps://t.co/ZH1TIEGFk6\n\nmemory for your agents:\n\n-> basic-memory (by basicmachines-co)\na local MCP server whose memory is plain Markdown that reads and writes Obsidian vaults (4.4K stars)\nhttps://t.co/rRGN4RteKi\n\n-> mem0 (by mem0ai)\na memory layer for agents, the most popular in its class (65K stars)\nhttps://t.co/H7EsR5x40g\n\n-> letta (by letta-ai)\nagents with long-term memory that learn over time (25K stars)\nhttps://t.co/C2q1bzlw1E\n\n-> hindsight (by vectorize-io)\nagent memory that combines vector search and relationships (23.5K stars)\nhttps://t.co/0XyQGSu2wN\n\nsearch and graph:\n\n-> khoj (by khoj-ai)\na self-hosted second brain: ask questions over your notes and files (34K+ stars)\nhttps://t.co/bccxuKqWNK\n\n-> graphiti (by getzep)\na knowledge graph that tracks how facts change over time (31K stars)\nhttps://t.co/aHYPKY804D\n\n-> cognee (by topoteretes)\ngraph plus vector memory in one (31K stars)\nhttps://t.co/sio7jIifi1\n\n-> LightRAG (by HKUDS)\ngraph-based retrieval over your own documents\nhttps://t.co/dYLCo0aYKL\n\nstart with the first one, add the rest when you hit a wall. a second brain you don't build in a week is one you never use\n\nsave it so you don't lose it",
+    "display_text_range": [
+      0,
+      2689
+    ],
+    "facets": [
+      {
+        "type": "media",
+        "indices": [
+          277,
+          300
+        ],
+        "id": "2128624055527919616",
+        "display": "pic.x.com/DF8MOkzjgF",
+        "original": "https://t.co/DF8MOkzjgF",
+        "replacement": "https://x.com/imryven/status/2128624370528465063/video/1"
+      },
+      {
+        "type": "url",
+        "indices": [
+          639,
+          662
+        ],
+        "original": "https://t.co/RNFghwuqU5",
+        "replacement": "http://github.com/AgriciDaniel/claude-obsidian",
+        "display": "github.com/AgriciDaniel/c…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          802,
+          825
+        ],
+        "original": "https://t.co/jgRWoDaAsk",
+        "replacement": "http://github.com/eugeniughelbur/obsidian-second-brain",
+        "display": "github.com/eugeniughelbur…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          940,
+          963
+        ],
+        "original": "https://t.co/UZSBdJh54Z",
+        "replacement": "http://github.com/Astro-Han/karpathy-llm-wiki",
+        "display": "github.com/Astro-Han/karp…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1069,
+          1092
+        ],
+        "original": "https://t.co/b1gZYZGYr9",
+        "replacement": "http://github.com/ballred/obsidian-claude-pkm",
+        "display": "github.com/ballred/obsidi…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1196,
+          1219
+        ],
+        "original": "https://t.co/TDBUIXdOYe",
+        "replacement": "http://github.com/undefined-ui/second-brain-os",
+        "display": "github.com/undefined-ui/s…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1352,
+          1375
+        ],
+        "original": "https://t.co/ObKuAaXS5s",
+        "replacement": "http://github.com/NicholasSpisak/second-brain",
+        "display": "github.com/NicholasSpisak…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1517,
+          1540
+        ],
+        "original": "https://t.co/ZH1TIEGFk6",
+        "replacement": "http://github.com/itechmeat/open-second-brain",
+        "display": "github.com/itechmeat/open…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1706,
+          1729
+        ],
+        "original": "https://t.co/rRGN4RteKi",
+        "replacement": "http://github.com/basicmachines-co/basic-memory",
+        "display": "github.com/basicmachines-…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1820,
+          1843
+        ],
+        "original": "https://t.co/H7EsR5x40g",
+        "replacement": "http://github.com/mem0ai/mem0",
+        "display": "github.com/mem0ai/mem0"
+      },
+      {
+        "type": "url",
+        "indices": [
+          1930,
+          1953
+        ],
+        "original": "https://t.co/C2q1bzlw1E",
+        "replacement": "http://github.com/letta-ai/letta",
+        "display": "github.com/letta-ai/letta"
+      },
+      {
+        "type": "url",
+        "indices": [
+          2059,
+          2082
+        ],
+        "original": "https://t.co/0XyQGSu2wN",
+        "replacement": "http://github.com/vectorize-io/hindsight",
+        "display": "github.com/vectorize-io/h…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          2205,
+          2228
+        ],
+        "original": "https://t.co/bccxuKqWNK",
+        "replacement": "http://github.com/khoj-ai/khoj",
+        "display": "github.com/khoj-ai/khoj"
+      },
+      {
+        "type": "url",
+        "indices": [
+          2323,
+          2346
+        ],
+        "original": "https://t.co/aHYPKY804D",
+        "replacement": "http://github.com/getzep/graphiti",
+        "display": "github.com/getzep/graphiti"
+      },
+      {
+        "type": "url",
+        "indices": [
+          2419,
+          2442
+        ],
+        "original": "https://t.co/sio7jIifi1",
+        "replacement": "http://github.com/topoteretes/cognee",
+        "display": "github.com/topoteretes/co…"
+      },
+      {
+        "type": "url",
+        "indices": [
+          2513,
+          2536
+        ],
+        "original": "https://t.co/dYLCo0aYKL",
+        "replacement": "http://github.com/HKUDS/LightRAG",
+        "display": "github.com/HKUDS/LightRAG"
+      }
+    ]
+  },
+  "author": {
+    "screen_name": "imryven",
+    "url": "https://x.com/imryven",
+    "id": "2062629764356091904",
+    "followers": 6451,
+    "following": 71,
+    "likes": 1683,
+    "media_count": 277,
+    "name": "Ryven",
+    "description": "Exploring open-source AI and sharing what matters.",
+    "raw_description": {
+      "text": "Exploring open-source AI and sharing what matters.",
+      "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2062629764356091904/1789749532",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2100987922824466432/_MdfbWzE_200x200.jpg",
+    "joined": "Thu Jun 04 20:17:58 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+    },
+    "avatar_color": null
+  },
+  "replies": 14,
+  "retweets": 11,
+  "likes": 119,
+  "bookmarks": 158,
+  "quotes": 0,
+  "created_at": "Thu Dec 03 22:56:12 +0000 2026",
+  "created_timestamp": 1796338572,
+  "possibly_sensitive": false,
+  "views": 9277,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "en",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+    "all": [
+      {
+        "id": "2128624055527919616",
+        "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/2160x2700/sYy2WPCJWvAvNS5h.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128624055527919616/img/Uvb3SusgFdxTIKSj.jpg",
+        "duration": 20,
+        "width": 2160,
+        "height": 2700,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/pl/64wXezBSl96oyx5d.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/320x400/qnz21jqauxwuo8vU.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/480x600/UGleuvqdegv5tj0-.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/720x900/yCtq7f7E8tb6cDl3.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/1080x1350/5spDjXEYZICRoLq-.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/2160x2700/sYy2WPCJWvAvNS5h.mp4?tag=29",
+            "bitrate": 25128000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/pl/64wXezBSl96oyx5d.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/320x400/qnz21jqauxwuo8vU.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/480x600/UGleuvqdegv5tj0-.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/720x900/yCtq7f7E8tb6cDl3.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/1080x1350/5spDjXEYZICRoLq-.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/2160x2700/sYy2WPCJWvAvNS5h.mp4?tag=29",
+            "bitrate": 25128000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ],
+    "videos": [
+      {
+        "id": "2128624055527919616",
+        "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/2160x2700/sYy2WPCJWvAvNS5h.mp4?tag=29",
+        "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128624055527919616/img/Uvb3SusgFdxTIKSj.jpg",
+        "duration": 20,
+        "width": 2160,
+        "height": 2700,
+        "format": "video/mp4",
+        "type": "video",
+        "formats": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/pl/64wXezBSl96oyx5d.m3u8?tag=29&v=cfc",
+            "container": "m3u8"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/320x400/qnz21jqauxwuo8vU.mp4?tag=29",
+            "bitrate": 632000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/480x600/UGleuvqdegv5tj0-.mp4?tag=29",
+            "bitrate": 950000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/720x900/yCtq7f7E8tb6cDl3.mp4?tag=29",
+            "bitrate": 2176000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/1080x1350/5spDjXEYZICRoLq-.mp4?tag=29",
+            "bitrate": 10368000,
+            "container": "mp4",
+            "codec": "h264"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/2160x2700/sYy2WPCJWvAvNS5h.mp4?tag=29",
+            "bitrate": 25128000,
+            "container": "mp4",
+            "codec": "h264"
+          }
+        ],
+        "publisher": null,
+        "variants": [
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/pl/64wXezBSl96oyx5d.m3u8?tag=29&v=cfc",
+            "bitrate": 0,
+            "content_type": "application/x-mpegURL"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/320x400/qnz21jqauxwuo8vU.mp4?tag=29",
+            "bitrate": 632000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/480x600/UGleuvqdegv5tj0-.mp4?tag=29",
+            "bitrate": 950000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/720x900/yCtq7f7E8tb6cDl3.mp4?tag=29",
+            "bitrate": 2176000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/1080x1350/5spDjXEYZICRoLq-.mp4?tag=29",
+            "bitrate": 10368000,
+            "content_type": "video/mp4"
+          },
+          {
+            "url": "https://video.twimg.com/amplify_video/2128624055527919616/vid/avc1/2160x2700/sYy2WPCJWvAvNS5h.mp4?tag=29",
+            "bitrate": 25128000,
+            "content_type": "video/mp4"
+          }
+        ]
+      }
+    ]
+  },
+  "quote": {
+    "url": "https://x.com/imryven/status/2115046979659055476",
+    "id": "2115046979659055476",
+    "text": "https://x.com/i/article/2115042274614599680",
+    "raw_text": {
+      "text": "https://t.co/KiA3TzMWPs",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "facets": [
+        {
+          "type": "url",
+          "indices": [
+            0,
+            23
+          ],
+          "original": "https://t.co/KiA3TzMWPs",
+          "replacement": "https://x.com/i/article/2115042274614599680",
+          "display": "x.com/i/article/2115…"
+        }
+      ]
+    },
+    "author": {
+      "screen_name": "imryven",
+      "url": "https://x.com/imryven",
+      "id": "2062629764356091904",
+      "followers": 6451,
+      "following": 71,
+      "likes": 1683,
+      "media_count": 277,
+      "name": "Ryven",
+      "description": "Exploring open-source AI and sharing what matters.",
+      "raw_description": {
+        "text": "Exploring open-source AI and sharing what matters.",
+        "facets": []
+      },
+      "location": "",
+      "banner_url": "https://pbs.twimg.com/profile_banners/2062629764356091904/1789749532",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2100987922824466432/_MdfbWzE_200x200.jpg",
+      "joined": "Thu Jun 04 20:17:58 +0000 2026",
+      "protected": false,
+      "website": null,
+      "verification": {
+        "verified": true,
+        "verified_at": null,
+        "type": "individual"
+      },
+      "avatar_color": null
+    },
+    "replies": 26,
+    "retweets": 76,
+    "likes": 672,
+    "bookmarks": 2419,
+    "quotes": 27,
+    "created_at": "Tue Oct 27 11:44:30 +0000 2026",
+    "created_timestamp": 1793101470,
+    "possibly_sensitive": false,
+    "views": 1331667,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": null,
+    "replying_to": null,
+    "replying_to_status": null,
+    "article": {
+      "created_at": "2026-10-27T11:44:30.000Z",
+      "modified_at": "2026-10-27T11:44:30.000Z",
+      "id": "2115042274614599680",
+      "title": "How to Build a Second Brain With Claude and Obsidian That Gets Smarter With Every Source You Save",
+      "preview_text": "You read thousands of pages this year. Articles, threads, docs, transcripts. Now think of one you could use today.\nHard, right? Everything you read went into tabs, bookmarks and chats that nothing",
+      "cover_media": {
+        "id": "QXBpTWVkaWE6DAAFCgABHVojxNfXkAAKAAIcn+7Xp5ewAAAA",
+        "media_id": "2115042303345659904",
+        "media_info": {
+          "__typename": "ApiImage",
+          "color_info": {
+            "palette": [
+              {
+                "percentage": 92.8,
+                "rgb": {
+                  "blue": 243,
+                  "green": 248,
+                  "red": 250
+                }
+              },
+              {
+                "percentage": 3.51,
+                "rgb": {
+                  "blue": 61,
+                  "green": 51,
+                  "red": 46
+                }
+              },
+              {
+                "percentage": 0.83,
+                "rgb": {
+                  "blue": 229,
+                  "green": 172,
+                  "red": 186
+                }
+              },
+              {
+                "percentage": 0.66,
+                "rgb": {
+                  "blue": 132,
+                  "green": 166,
+                  "red": 235
+                }
+              },
+              {
+                "percentage": 0.15,
+                "rgb": {
+                  "blue": 222,
+                  "green": 129,
+                  "red": 150
+                }
+              }
+            ]
+          },
+          "original_img_height": 1200,
+          "original_img_url": "https://pbs.twimg.com/media/HVojxNfXkAALnSD.png",
+          "original_img_width": 3000
+        },
+        "media_key": "3_2115042303345659904"
+      },
+      "content": {
+        "blocks": [
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "14ii2",
+            "text": "You read thousands of pages this year. Articles, threads, docs, transcripts. Now think of one you could use today.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b741v",
+            "text": "Hard, right? Everything you read went into tabs, bookmarks and chats that nothing ever connected. Next week you will read more, and none of it will talk to the rest.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7q81g",
+            "text": "Here is what changes in one evening. You build a folder where everything you save gets read, summarized, linked to your other notes and kept. Then you ask Claude a question and it answers from all of it. It files new material while you sleep. And when you open it tomorrow, it already knows who you are and what you're working on.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bt8co",
+            "text": "If you can copy and paste, you can build it. The first five steps take about 20 minutes and end with a working brain. Steps 6 to 10 make it smarter.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7lau2",
+            "text": "The structure comes from the LLM Wiki pattern Andrej Karpathy published in April 2026 as a short markdown file on GitHub. The idea: stop making the model dig through raw notes on every question. Let it build a wiki from your sources once, keep it tidy, and answer from that.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cd8cs",
+            "text": "Save this. You'll want it open while you build.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "84glu",
+            "text": "What you need",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "87vl1",
+            "text": "A computer (Windows or Mac)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cvnrb",
+            "text": "Claude Pro or Max (Claude Code is included in both)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "d8ico",
+            "text": "One thing you want to keep, like an article, a transcript or a rough note",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "boh7f",
+            "text": "About 20 minutes for the first result",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cdn2f",
+            "text": "Two things to know before you start",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 39,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "d38ol",
+            "text": "What Claude reads is sent to the model. It can only answer from files it opens, and opening a file means its content is processed by the model. Keep confidential material out of raw/ unless your plan and your workplace rules allow it.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5ifab",
+            "text": "Usage limits are shared. Pro and Max limits apply across Claude and Claude Code together. A first ingest of hundreds of files uses them fast, so start with five to ten files.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fislf",
+            "text": "What you're building",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f0jd9",
+            "text": "Two tools, two jobs.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "f381c",
+            "text": "Obsidian is where you look. A free notes app that stores everything as plain text files on your own computer. Notes link with double brackets, and the links draw a map of how your ideas connect.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 11,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "9dnv3",
+            "text": "Claude Code does the work. It sits in the same folder, reads the files, writes new ones and keeps order.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3ms47",
+            "text": "The folder has three rooms and one rulebook:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "esg2q",
+            "text": "raw/ holds your sources. Claude reads them and never edits them.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cai6q",
+            "text": "wiki/ holds what Claude builds from them: summaries and concept pages, linked together. You read it, Claude writes it.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7mrqh",
+            "text": "output/ holds finished work, built from the wiki instead of from memory.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "beg3t",
+            "text": "CLAUDE.md is the rulebook. Who you are, what you're building and how the folder works. Claude loads it at the start of every session.",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 0,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "avakq",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dfcmq",
+            "text": "Do you need Obsidian? Claude works with any folder. Obsidian is the window and the graph view, so you can build this without it, but you lose the map.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 1,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "8uhfr",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "23mcp",
+            "text": "It's all plain text, so nothing is locked in. Point a different model at the same folder next year and it still works. The brain is yours.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "bjj5d",
+            "text": "Step 1: Get Claude Desktop (3 minutes)",
+            "type": "header-two"
+          },
+          {
+            "data": {
+              "urls": [
+                {
+                  "fromIndex": 6,
+                  "text": "claude.com/download",
+                  "toIndex": 25
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 65,
+                "style": "Bold"
+              }
+            ],
+            "key": "2df5b",
+            "text": "Go to claude.com/download, install the app and sign in. Open the Code tab. That's the version of Claude that can read and write files on your computer.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ck0eh",
+            "text": "Result: the Code tab is open.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "e43pk",
+            "text": "Step 2: Make the vault (5 minutes)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 54,
+                "style": "Bold"
+              }
+            ],
+            "key": "16tem",
+            "text": "Download Obsidian from obsidian.md and open it. Click Create new vault, name it brain, choose where it lives and confirm.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 57,
+                "style": "Bold"
+              }
+            ],
+            "key": "3o3l5",
+            "text": "In the left sidebar, right-click the empty space, choose New folder, and create three folders: raw, wiki, output.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6ub62",
+            "text": "One quick test of the core mechanic: make a note, type a sentence, then type [[goals]]. That word is now a link. Claude will soon be creating links by the hundred.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8sri7",
+            "text": "Result: an empty vault with three folders.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "607vs",
+            "text": "Step 3: Open the folder in Claude (2 minutes)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2gg8q",
+            "text": "A vault is only a folder, so Claude Code can work inside it directly. No plugin needed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "3bmin",
+            "text": "In the Code tab, choose your brain folder as the working folder and start a session. If it asks whether to trust the folder, say yes. Then type:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dp5i9",
+            "text": "List the folders here and tell me what each one is for.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "211vl",
+            "text": "Result: Claude names raw, wiki and output. Keep Obsidian open beside it. Whatever Claude writes shows up there within seconds.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "doj0a",
+            "text": "Step 4: Tell it who you are (5 minutes)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "86qup",
+            "text": "Claude Code starts every session with a blank memory. The way it knows you is a file called CLAUDE.md, which it loads from the working folder each time. Don't write it yourself. Let Claude interview you:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "312of",
+            "text": "Set up my second brain. Interview me one question at a time about: who I am and what I do, what I'm building this year, how I want you to talk to me, and what I want this brain to help me produce. Wait for each answer.\n\nThen write CLAUDE.md in this folder with these sections: About me, Current projects, How to talk to me, How this folder works (raw/ is sources and never edited, wiki/ is pages you write and keep linked, output/ is finished work built from wiki/), Wiki rules (one idea per page, link with [[double brackets]], keep wiki/index.md listing every page with one line). Keep it under 200 lines.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1g2nj",
+            "text": "Answer like you're briefing a new partner. Specific beats polished.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "a2svp",
+            "text": "Result: a CLAUDE.md file in your vault. From now on, every session starts with Claude already knowing you.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "53hhk",
+            "text": "Step 5: Feed it your first source (5 minutes)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fpqma",
+            "text": "This is the moment the brain starts to exist.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "694p2",
+            "text": "Save one thing you want to keep as a text or markdown file in raw/. Then paste:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "a9bl9",
+            "text": "Ingest the new file in raw/. Write a one-page summary in wiki/. Create or update every concept, person and project page it touches, link them all with [[double brackets]], and add the new pages to wiki/index.md. Don't edit anything in raw/. List what you created or changed.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "coc5i",
+            "text": "Switch to Obsidian and open the graph view.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "34q28",
+            "text": "Not sure what to ingest first? Start with one of these:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "enf1c",
+            "text": "Your ten best saved articles on one topic",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "51n2s",
+            "text": "The transcripts of your last three calls or meetings",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b8da2",
+            "text": "Your own past posts, essays or notes",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "gjm1",
+            "text": "One project document you keep coming back to",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "eed0p",
+            "text": "Result: your first linked pages are on the map, and some of them didn't exist five minutes ago. You now have a working second brain. Everything below makes it sharper.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "eoo1l",
+            "text": "Step 6: Ask it questions",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2covv",
+            "text": "Now use it. Ask a question that crosses sources:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7jg5r",
+            "text": "Using only wiki/, what are the three best arguments I've collected about [topic]? Name the page each comes from. If the wiki doesn't cover part of it, say so.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7o6u9",
+            "text": "The last sentence matters. It keeps Claude from filling gaps with general knowledge and handing it back as yours.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "f9fao",
+            "text": "When an answer is good, keep it:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8mrcn",
+            "text": "Save that answer as a new page in wiki/, link it to the pages it used and add it to the index.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "cuivc",
+            "text": "Result: your questions turn into pages, and those pages answer your next questions. This is the compounding.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 2,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "dk6ji",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "mteh",
+            "text": "Step 7: Work on one project at a time",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5acpq",
+            "text": "A big vault is good for thinking and bad for focus. Give each project its own room:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1qf0j",
+            "text": "Create wiki/youtube-channel/ with its own CLAUDE.md: what this project is, the one goal, how you should help, and which wiki pages matter most for it. Interview me if you need details.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dv1ol",
+            "text": "Swap youtube-channel for anything. Claude Code loads CLAUDE.md files from your working folder and the folders above it at launch, and loads one in a subfolder when it starts working there. The project's rules apply exactly when you're in that project.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "d8pu4",
+            "text": "Result: a project that carries its own instructions.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1rrjc",
+            "text": "Step 8: Save what you repeat",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2n9fc",
+            "text": "Anything you do more than twice becomes a skill, a saved workflow Claude runs on command. Anthropic's own advice is to move multi-step procedures out of CLAUDE.md and into skills so the rulebook stays short.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7gbl7",
+            "text": "Turn a workflow I repeat into a reusable skill. Here's how I do it: [steps and one example]. Create it as a skill with a clear name and a short description of when to use it.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "1t1sv",
+            "text": "Good first ones: ingest a YouTube transcript, turn three wiki pages into a post draft, run a Friday review.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8ssjf",
+            "text": "Result: one command replaces a ten-minute routine.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "603th",
+            "text": "Step 9: Add live data (calendar)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fhn5v",
+            "text": "Notes are half a brain. The other half is what's happening today.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2lnim",
+            "text": "Claude can read your Google Calendar through an MCP server called workspace-mcp. One honest detour: it needs OAuth credentials from Google Cloud. You create a project, enable the Google Calendar API, create an OAuth client, then set both values before adding the server:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "601fa",
+            "text": "export GOOGLE_OAUTH_CLIENT_ID=\"your-client-id\"",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "4itic",
+            "text": "export GOOGLE_OAUTH_CLIENT_SECRET=\"your-client-secret\"",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2tn98",
+            "text": "claude mcp add google-workspace uvx workspace-mcp --tools calendar",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "q0pm",
+            "text": "On first use a Google sign-in opens. Approve it. Then try:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7fhh1",
+            "text": "Read my calendar for today. For each meeting, add a line to wiki/meetings.md with what was decided or what I owe someone. Flag any meeting with no clear next step.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cvt99",
+            "text": "This is the longest setup in the guide and the only one you can skip with no loss to the rest.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8ipg8",
+            "text": "Result: your day feeds the brain automatically.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "27b3a",
+            "text": "Step 10: Put it on autopilot",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "l6tf",
+            "text": "Scheduled tasks start a fresh Claude session on a timer. This is how the brain files itself while you sleep.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 4,
+                "offset": 7,
+                "style": "Bold"
+              },
+              {
+                "length": 9,
+                "offset": 23,
+                "style": "Bold"
+              },
+              {
+                "length": 8,
+                "offset": 39,
+                "style": "Bold"
+              },
+              {
+                "length": 15,
+                "offset": 56,
+                "style": "Bold"
+              }
+            ],
+            "key": "bb80l",
+            "text": "In the Code tab, click Scheduled, then New task (choose Set up manually if a menu appears). Fill in:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 5,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "3celf",
+            "text": "Name: nightly-brain",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8fuiu",
+            "text": "Instructions:",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "70n96",
+            "text": "Check raw/ for files not yet ingested. Ingest each one: write the wiki summary, update related pages, link everything, add to wiki/index.md. Never edit raw/. Then write output/daily-log.md with three lines: what you added, what you changed, what needs my decision.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 22,
+                "offset": 0,
+                "style": "Bold"
+              },
+              {
+                "length": 17,
+                "offset": 33,
+                "style": "Bold"
+              }
+            ],
+            "key": "ddt46",
+            "text": "Only on this computer: on (under Advanced settings)",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "2cu82",
+            "text": "Local folder: your brain folder",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "dgvmb",
+            "text": "Trigger: Daily, at a time you choose",
+            "type": "unordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 6,
+                "offset": 6,
+                "style": "Bold"
+              },
+              {
+                "length": 7,
+                "offset": 19,
+                "style": "Bold"
+              }
+            ],
+            "key": "4di1t",
+            "text": "Click Create, then Run now once. Watch for permission prompts and choose \"always allow\" for what the task needs, or a night run will stall waiting for an answer.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 171,
+                "style": "Bold"
+              },
+              {
+                "length": 33,
+                "offset": 194,
+                "style": "Bold"
+              }
+            ],
+            "key": "310tb",
+            "text": "Two facts to plan around. Local tasks only fire while the desktop app is open and your computer is awake, and a run is skipped if the machine sleeps through it. Switch on Keep computer awake in Settings → This computer → System if you want it to run overnight. Cloud scheduled tasks can't see your local vault, so use the local kind.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ch3sb",
+            "text": "Add a second, weekly task for upkeep:",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "2gpe0",
+            "text": "Review wiki/. List pages that contradict each other, pages with no links, ideas that appear in several places but have no page, and claims with no source in raw/. Don't change anything. Give me the list with a suggested fix for each.",
+            "type": "blockquote"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 7,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "8inb8",
+            "text": "Result: the brain ingests and audits itself. You wake up to a log.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6m3fj",
+            "text": "Four ways this breaks (and the fix)",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 13,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "fej97",
+            "text": "Editing raw/. Sources must stay untouched, so write that rule into CLAUDE.md.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 18,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "1dadc",
+            "text": "A giant CLAUDE.md. Anthropic's docs recommend under 200 lines. Move procedures into skills.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "97g6s",
+            "text": "Open-ended questions. Keep \"using only wiki/\" in your prompts, or Claude fills gaps from general knowledge.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 10,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "eo4c8",
+            "text": "No upkeep. A wiki that only grows contradicts itself, so keep the weekly review running.",
+            "type": "ordered-list-item"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "fpkqh",
+            "text": "One rule that protects it: permissions, not promises",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "cgd08",
+            "text": "Writing \"never delete files\" in CLAUDE.md is a request. Anthropic's documentation says plainly that CLAUDE.md is context, not enforced configuration. To block an action no matter what Claude decides, use permissions or a PreToolUse hook.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "ckghe",
+            "text": "So keep the folder backed up (a synced copy or a git repo makes any bad edit one undo away), give scheduled tasks the narrowest permission mode that works, and if you enable the Obsidian MCP server, know that it includes a delete tool and approve it deliberately.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dacs1",
+            "text": "Skip the build: two repos worth knowing",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "36skg",
+            "text": "If you'd rather start from something packaged, two open-source projects are built on this same idea.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "agqjm",
+            "text": "claude-obsidian by AgriciDaniel is a self-organizing second brain for Obsidian and Claude Code, based on Karpathy's LLM Wiki pattern. It runs as a Claude Code plugin with commands like /claude-obsidian:wiki-ingest and /claude-obsidian:wiki-query. The install is more hands-on than the steps above, so read its README first.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 21,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "ongh",
+            "text": "obsidian-second-brain by eugeniughelbur is a skill for Claude Code with 43 slash commands. It also works with Codex CLI, Gemini CLI and OpenCode, so you aren't tied to one tool. Its Google Calendar commands work in Claude Code only.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "6n4jl",
+            "text": "Both are text files and scripts. Clone one, then bend it into your own.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "b6qnu",
+            "text": "The 30-day plan",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7g9t8",
+            "text": "One small task a day beats one big weekend.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [
+              {
+                "key": 3,
+                "length": 1,
+                "offset": 0
+              }
+            ],
+            "inlineStyleRanges": [],
+            "key": "e6khi",
+            "text": " ",
+            "type": "atomic"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 16,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "5ebkf",
+            "text": "Week 1: build it",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "5j4kd",
+            "text": "Day 1: steps 1 to 5 with one source. Day 2: add five more sources. Day 3: ask three questions and save the two best answers. Day 4: create your first project room. Day 5: save your first skill. Day 6: schedule the nightly task. Day 7: run the weekly review.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 15,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "6lv2j",
+            "text": "Week 2: feed it",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "v1jm",
+            "text": "Three new sources a day. Ask one question a day and save the good answers.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "aopdt",
+            "text": "Week 3: connect it ",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "99rii",
+            "text": "Add the calendar step and a second project room. Write one real piece of work in output/ from the wiki alone.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 19,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "c8s5c",
+            "text": "Week 4: tighten it ",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7b08m",
+            "text": "Run the weekly review twice. Merge weak pages, fix contradictions, then open the graph and look at what formed.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "8dt0b",
+            "text": "What happens next",
+            "type": "header-two"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "dfp2t",
+            "text": "On day one you get your first linked pages. Within a week, with ten sources in, you can ask questions that cross all of them. Within a month, open the graph and you'll see clusters you didn't plan, and pages that connect things you saved months apart and forgot you knew.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "7cnvt",
+            "text": "Before this, Claude forgets you when the tab closes. After this, every session starts with Claude knowing you, your projects and everything you've stored. Search finds what you stored. Compiling builds what you understand.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "47ud3",
+            "text": "Reading this took ten minutes. The first five steps take twenty. Only one of those changes how you work. Pick one source right now, ingest it, ask one question and save the answer. Everything else in this guide is that loop, repeated.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [],
+            "key": "9hb9j",
+            "text": "Save this guide, and follow me for more setups like this. I write about AI, Claude and systems that actually run.",
+            "type": "unstyled"
+          },
+          {
+            "data": {},
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 24,
+                "offset": 0,
+                "style": "Italic"
+              }
+            ],
+            "key": "82agk",
+            "text": "Notes on what I checked. The wiki structure (raw sources, a model-written wiki, a schema file, and the ingest, query and lint operations) follows published summaries of Karpathy's April 2026 gist. How CLAUDE.md loads, the 200-line guidance, the \"context, not enforced\" point and the details of Desktop scheduled tasks come from Anthropic's Claude Code documentation, read on October 27, 2026. The mcp-obsidian, workspace-mcp (including the OAuth requirement) and both repositories are described from their published pages. Claude Code's inclusion in Pro and Max comes from Anthropic's support article. The time estimates are mine. I have not run this walkthrough end to end, and menu names can differ between app versions.",
+            "type": "unstyled"
+          },
+          {
+            "data": {
+              "mentions": [
+                {
+                  "fromIndex": 0,
+                  "text": "imryven",
+                  "toIndex": 8
+                }
+              ]
+            },
+            "entityRanges": [],
+            "inlineStyleRanges": [
+              {
+                "length": 8,
+                "offset": 0,
+                "style": "Bold"
+              }
+            ],
+            "key": "b460i",
+            "text": "@imryven",
+            "type": "header-one"
+          }
+        ],
+        "entityMap": [
+          {
+            "key": "0",
+            "value": {
+              "data": {
+                "entityKey": "9a8408ec-7f9b-4e7b-930a-b2693c0ba519",
+                "mediaItems": [
+                  {
+                    "localMediaId": "2",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2115044748599681024"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "1",
+            "value": {
+              "data": {
+                "entityKey": "db1d773c-b3f7-4a63-b744-54259f0562c1",
+                "mediaItems": [
+                  {
+                    "localMediaId": "4",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2115044900676718592"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "2",
+            "value": {
+              "data": {
+                "entityKey": "93fd7d66-ad19-40b0-bc19-c38b3a393987",
+                "mediaItems": [
+                  {
+                    "localMediaId": "6",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2115045131606745089"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          },
+          {
+            "key": "3",
+            "value": {
+              "data": {
+                "entityKey": "0f40987e-f872-4855-91f6-6d12dcfda7b5",
+                "mediaItems": [
+                  {
+                    "localMediaId": "8",
+                    "mediaCategory": "DraftTweetImage",
+                    "mediaId": "2115045335319842816"
+                  }
+                ]
+              },
+              "mutability": "Immutable",
+              "type": "MEDIA"
+            }
+          }
+        ]
+      },
+      "media_entities": [
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVol/ixW4AAKAAIcn+7Xp5ewAAAA",
+          "media_id": "2115044748599681024",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 97.04,
+                  "rgb": {
+                    "blue": 243,
+                    "green": 248,
+                    "red": 250
+                  }
+                },
+                {
+                  "percentage": 1.7,
+                  "rgb": {
+                    "blue": 94,
+                    "green": 86,
+                    "red": 83
+                  }
+                },
+                {
+                  "percentage": 0.3,
+                  "rgb": {
+                    "blue": 244,
+                    "green": 211,
+                    "red": 219
+                  }
+                },
+                {
+                  "percentage": 0.13,
+                  "rgb": {
+                    "blue": 161,
+                    "green": 187,
+                    "red": 240
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVol_ixW4AAh9t7.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2115044748599681024"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVomIZTWUAAKAAIcn+7Xp5ewAAAA",
+          "media_id": "2115044900676718592",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 96.39,
+                  "rgb": {
+                    "blue": 242,
+                    "green": 247,
+                    "red": 249
+                  }
+                },
+                {
+                  "percentage": 2.13,
+                  "rgb": {
+                    "blue": 94,
+                    "green": 86,
+                    "red": 83
+                  }
+                },
+                {
+                  "percentage": 0.15,
+                  "rgb": {
+                    "blue": 156,
+                    "green": 141,
+                    "red": 141
+                  }
+                },
+                {
+                  "percentage": 0.13,
+                  "rgb": {
+                    "blue": 232,
+                    "green": 189,
+                    "red": 201
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVomIZTWUAAl-xc.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2115044900676718592"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVomV1lW4AEKAAIcn+7Xp5ewAAAA",
+          "media_id": "2115045131606745089",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 97.28,
+                  "rgb": {
+                    "blue": 243,
+                    "green": 248,
+                    "red": 250
+                  }
+                },
+                {
+                  "percentage": 1.61,
+                  "rgb": {
+                    "blue": 91,
+                    "green": 83,
+                    "red": 80
+                  }
+                },
+                {
+                  "percentage": 0.18,
+                  "rgb": {
+                    "blue": 187,
+                    "green": 205,
+                    "red": 244
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVomV1lW4AEIGi1.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2115045131606745089"
+        },
+        {
+          "id": "QXBpTWVkaWE6DAAFCgABHVomhseWEAAKAAIcn+7Xp5ewAAAA",
+          "media_id": "2115045335319842816",
+          "media_info": {
+            "__typename": "ApiImage",
+            "color_info": {
+              "palette": [
+                {
+                  "percentage": 97.71,
+                  "rgb": {
+                    "blue": 243,
+                    "green": 248,
+                    "red": 250
+                  }
+                },
+                {
+                  "percentage": 1.97,
+                  "rgb": {
+                    "blue": 120,
+                    "green": 114,
+                    "red": 112
+                  }
+                },
+                {
+                  "percentage": 0.17,
+                  "rgb": {
+                    "blue": 62,
+                    "green": 53,
+                    "red": 48
+                  }
+                }
+              ]
+            },
+            "original_img_height": 1350,
+            "original_img_url": "https://pbs.twimg.com/media/HVomhseWEAAVQQJ.png",
+            "original_img_width": 2400
+          },
+          "media_key": "3_2115045335319842816"
+        }
+      ]
+    },
+    "twitter_card": "tweet",
+    "color": null,
+    "provider": "twitter",
+    "reposted_by": null
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+}
