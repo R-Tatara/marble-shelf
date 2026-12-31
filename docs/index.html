@@ -6,6 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>marble-shelf</title>
+<link rel="icon" href="marble.webp">
 <script>
   // 描画前に配色を決める（保存した選択 → OSの設定）
   let theme; try { theme = localStorage.getItem('theme'); } catch {}
@@ -14,8 +15,8 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#/"><span class="brand-stone" aria-hidden="true"></span>marble-shelf</a>
+<header class="top"><div class="plate">
+  <a class="brand" href="#/">marble-shelf</a>
   <label class="search">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
     <input id="q" type="search" placeholder="検索" aria-label="キーワードで検索" autocomplete="off" enterkeyhint="search"></label>
@@ -24,7 +25,7 @@
       <path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/>
       <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g>
     </svg></button>
-</header>
+</div></header>
 <main id="app"></main>
 <dialog id="viewer" aria-label="元のサンプル"></dialog>
 <div id="live" class="sr" aria-live="polite"></div>
