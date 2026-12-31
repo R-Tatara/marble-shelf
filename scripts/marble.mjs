@@ -1,4 +1,4 @@
-// マーブル模様 site/marble.webp を生成する（ノイズで座標を何度も歪ませ、絵の具の帯を引き伸ばす）
+// マーブル模様 docs/marble.webp を生成する（ノイズで座標を何度も歪ませ、絵の具の帯を引き伸ばす）
 import { execFileSync } from 'node:child_process';
 import { root } from './lib.mjs';
 
@@ -36,4 +36,4 @@ for (let y = 0, o = 0; y < H; y++)
     for (let k = 0; k < 3; k++) buf[o++] = (p[k] + q[k]) / 2;
   }
 execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', `${W}x${H}`, '-i', '-',
-  '-c:v', 'libwebp', '-quality', '80', root + 'site/marble.webp'], { input: buf });
+  '-c:v', 'libwebp', '-quality', '80', root + 'docs/marble.webp'], { input: buf });

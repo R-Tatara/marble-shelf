@@ -1,4 +1,4 @@
-// site/ を配信する開発用サーバー（動画のRange要求に対応）
+// docs/ を配信する開発用サーバー（動画のRange要求に対応）
 import { createServer } from 'node:http';
 import { createReadStream, statSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
@@ -8,7 +8,7 @@ const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 const port = process.env.PORT ?? 4173;
 createServer((req, res) => {
   const path = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  const file = join(root, 'site', normalize(path.endsWith('/') ? path + 'index.html' : path));
+  const file = join(root, 'docs', normalize(path.endsWith('/') ? path + 'index.html' : path));
   let size;
   try { const s = statSync(file); if (!s.isFile()) throw 0; size = s.size; } catch { res.writeHead(404).end('404'); return; }
   const head = { 'content-type': types[extname(file)] ?? 'application/octet-stream', 'accept-ranges': 'bytes', 'cache-control': 'no-cache' };

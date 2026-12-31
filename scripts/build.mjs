@@ -1,4 +1,4 @@
-// data/ を検証して site/data.json を作る。根拠のない引用・未定義タグ・欠けたメディアはエラーにする。
+// data/ を検証して docs/data.json を作る。根拠のない引用・未定義タグ・欠けたメディアはエラーにする。
 import { existsSync } from 'node:fs';
 import { bookmarks, readJson, writeJson, root } from './lib.mjs';
 import { pickMp4 } from './media-url.mjs';
@@ -65,8 +65,8 @@ for (const [id, p] of Object.entries(posts)) {
 const ids = items.map((i) => i.id);
 ids.filter((id, i) => ids.indexOf(id) !== i).forEach((id) => errors.push(`idが重複: ${id}`));
 for (const e of items.flatMap((i) => i.examples))
-  for (const f of [e.poster, e.clip]) if (f && !existsSync(`${root}site/${f}`)) errors.push(`ファイルがない: ${f}（npm run media）`);
+  for (const f of [e.poster, e.clip]) if (f && !existsSync(`${root}docs/${f}`)) errors.push(`ファイルがない: ${f}（npm run media）`);
 
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
-writeJson('site/data.json', { axes, posts, items });
+writeJson('docs/data.json', { axes, posts, items });
 console.log(`カード ${items.length}（スキル ${skills.length} / 未抽出の投稿 ${items.length - skills.length}）、投稿 ${Object.keys(posts).length}、未取得 ${pending.length}`);

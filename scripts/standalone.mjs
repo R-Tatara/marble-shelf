@@ -2,11 +2,11 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { readJson, root } from './lib.mjs';
 
-const site = (f) => readFileSync(root + 'site/' + f);
+const site = (f) => readFileSync(root + 'docs/' + f);
 const mime = { webp: 'image/webp', mp4: 'video/mp4' };
 const uri = (f) => `data:${mime[f.split('.').pop()]};base64,${site(f).toString('base64')}`;
 const files = {};
-const data = JSON.stringify(readJson('site/data.json'), (k, v) => {
+const data = JSON.stringify(readJson('docs/data.json'), (k, v) => {
   if (typeof v !== 'string' || !v.startsWith('media/')) return v;
   files[v] ??= uri(v);
   return v;

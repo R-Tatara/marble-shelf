@@ -1,7 +1,7 @@
-// data/posts/*.json のメディアを .cache/ に落とし、一覧用の軽いプレビューを site/media/ に作る。
+// data/posts/*.json のメディアを .cache/ に落とし、一覧用の軽いプレビューを docs/media/ に作る。
 // 動画: 無音・横480px・最大8秒のループ + ポスター / 画像: 詳細用1400px と一覧用640px の webp
 // skills.json が tile を参照する投稿は、curation.json の grid に従って1コマずつ切り出す。
-// 既に作ったものは飛ばす。clipStart や grid を変えたら site/media/ の該当ファイルを消して作り直す。
+// 既に作ったものは飛ばす。clipStart や grid を変えたら docs/media/ の該当ファイルを消して作り直す。
 import { existsSync, mkdirSync, readdirSync, writeFileSync, renameSync } from 'node:fs';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -12,7 +12,7 @@ const run = promisify(execFile);
 const CLIP_SEC = 8;
 const PARALLEL = 3;
 const cache = root + '.cache/';
-const out = root + 'site/media/';
+const out = root + 'docs/media/';
 mkdirSync(cache, { recursive: true });
 mkdirSync(out, { recursive: true });
 const curation = readJson('data/curation.json', {});

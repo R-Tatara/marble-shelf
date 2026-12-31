@@ -1,0 +1,857 @@
+{
+  "axes": [
+    {
+      "id": "form",
+      "label": "形態",
+      "tags": [
+        "ボタン・カード",
+        "一覧・ボード",
+        "図解・表",
+        "ダッシュボード",
+        "入力部品",
+        "進捗表示"
+      ]
+    },
+    {
+      "id": "scene",
+      "label": "用途・シーン",
+      "tags": [
+        "業務アプリ",
+        "LP・サイト",
+        "商品・料金ページ",
+        "資料・スライド",
+        "動画制作"
+      ]
+    },
+    {
+      "id": "expr",
+      "label": "表現・要素",
+      "tags": [
+        "ホバー",
+        "ドラッグ",
+        "モーション",
+        "カメラワーク",
+        "光・立体感",
+        "配色",
+        "情報整理"
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "技術・実装",
+      "tags": [
+        "AIスキル",
+        "見本集・ライブラリ",
+        "コード付き",
+        "Canvas・WebGPU"
+      ]
+    }
+  ],
+  "posts": {
+    "2128274277086704089": {
+      "title": "ホバーの動き16選と待ち時間の見せ方16選：困りごとをパターン名で頼む辞典の追加分",
+      "url": "https://x.com/ClaudeCode_UT/status/2128274277086704089",
+      "text": "まじでありがたいわ。\nClaude CodeでLPを作るときに\n「触った感じを良くして」で\nうまくいかないならホバーの動きの名前で頼むのがコツ。\n\n・押せる所なのか見ても分からない → 「料金のカードは色の反転で乗せたら塗りつぶして文字を白にして」\n・商品一覧からカートに入れるまでが遠い → 「商品の写真に乗せたらボタンが出るようにしてカートに入れるを下から出して」\n・料金の注意書きを本文に詰め込んでいる → 「送料の横の？はツールチップにして乗せた時だけ条件を出して」\n\nClaudeにそのまま送れる\n「マウスを乗せたときの動き16選」を\n見本付きで動画にまとめました。\n\n保存推奨です👇📍",
+      "author": "東大ClaudeCode研究所",
+      "handle": "ClaudeCode_UT",
+      "date": "2026-12-02",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2128274277086704089-0.webp",
+          "clip": "media/2128274277086704089-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2128274264759705600/vid/avc1/720x900/8lhouxsdSz5b7LcY.mp4?tag=16",
+          "w": 1080,
+          "h": 1350
+        }
+      ]
+    },
+    "2127918634324635872": {
+      "title": "ドラッグが気持ちよくなる動き16選：困りごとからパターン名でAIに指示する",
+      "url": "https://x.com/UT_Codex/status/2127918634324635872",
+      "text": "これが欲しかった😂\nAIでアプリ作るときに\n「ドラッグで動かせるようにして」で\nうまくいかないなら、ドラッグの動きの名前で頼むのがコツ。\n\n・状態を変えるたびにタスクの編集画面を開いている → 「タスクの一覧はカンバンボードにして、カードを隣の列へドラッグするだけで状態が変わるようにして」\n・並べ替えるとどこに入るか分からず何度もやり直す → 「ドラッグ中は挿入位置の線を出して、離す前にどの行の間に入るかを見せて」\n・資料をどこに落とせば追加されるのか分からない → 「資料はファイルドロップにして、ファイルを重ねたら画面全体に追加の覆いを出し、離したら一覧の先頭に足して」\n\nAIにそのまま送れる\n「ドラッグが気持ちよくなる動き16選」\nを見本付きで動画にまとめました。\n\n保存推奨です👇📍",
+      "author": "東大Codex研究所",
+      "handle": "UT_Codex",
+      "date": "2026-12-02",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2127918634324635872-0.webp",
+          "clip": "media/2127918634324635872-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2127918621875953664/vid/avc1/720x900/RFVi44JdHuDYE1Xb.mp4?tag=16",
+          "w": 1080,
+          "h": 1350
+        }
+      ]
+    },
+    "2091528207962947664": {
+      "title": "Insporaの作例：Date Range Pickerコンポーネント",
+      "url": "https://x.com/insporadesign/status/2091528207962947664",
+      "text": "Date Range Picker by @jeetnirnejak \n\nMore on →https://inspora.design",
+      "author": "Inspora",
+      "handle": "insporadesign",
+      "date": "2026-08-23",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2091528207962947664-0.webp",
+          "clip": "media/2091528207962947664-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2091527841045225472/vid/avc1/912x720/By9aWTpawLUkEbdp.mp4?tag=29",
+          "w": 1924,
+          "h": 1518
+        }
+      ]
+    },
+    "2093640818212983292": {
+      "title": "プログレスバーアニメーション：SwiftUI・React・Webのコード付き素材（metalforge）",
+      "url": "https://x.com/sucodeee/status/2093640818212983292",
+      "text": "Progress bar animations  code for SwiftUI, react , web with https://metalforge.xyz",
+      "author": "sucodee",
+      "handle": "sucodeee",
+      "date": "2026-08-29",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2093640818212983292-0.webp",
+          "clip": "media/2093640818212983292-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2093640770695655425/vid/avc1/1040x720/RyNWYrVAw9LoJ3s-.mp4?tag=29",
+          "w": 1850,
+          "h": 1280
+        }
+      ]
+    },
+    "2111971505420841139": {
+      "title": "AI Camera Movements：カメラワーク46種をサンプルとプロンプトで選ぶ",
+      "url": "https://x.com/tkz_aiart/status/2111971505420841139",
+      "text": "ここ46種類のカメラワーク\nサンプルからプロンプトごとコピーできる。\n\n「AI Camera Movements」\n\n例えば、\n・Dolly In：人物にゆっくり近づき、表情を見せる\n・Arc：人物の周囲を弧を描いて移動する\n・Orbit：人物を中心に回り込み、周囲の空間も見せる\n・Tracking：歩く人物や動く被写体を追いかける\n\n名前だけでは想像しにくい動きも、サンプル見ながら選べる便利さ。\n\n46カメラワークを7つのカテゴリに整理した無料のリファレンス集。",
+      "author": "たくぞー｜AI動画ツール実測レビュー",
+      "handle": "tkz_aiart",
+      "date": "2026-10-19",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2111971505420841139-0.webp",
+          "clip": "media/2111971505420841139-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2111971010484531200/vid/avc1/1014x720/roOvT72jfK5hkfeg.mp4?tag=29",
+          "w": 3092,
+          "h": 2192
+        }
+      ]
+    },
+    "2113163447299092663": {
+      "title": "motion-prompt：動くサンプル120種を、名前と仕様と参考コードでAIに渡す",
+      "url": "https://x.com/ai_300/status/2113163447299092663",
+      "text": "Claude Opus 5.5に「動くモーション辞典」を渡せるようになった。\n\n120種類の動くサンプルが収録されていて、それぞれに名前と、そのまま使えるプロンプトが付いている。\n\nhttps://github.com/showheyohtaki/motion-prompt\n\n好きな動きをクリックするだけで、Claude Codeが動画やWebサイトに組み込んでくれる。\n\n収録されているのは5つのカテゴリー。\n\n① モーショングラフィックス\n② カメラワーク・トランジション\n③ UIコンポーネント\n④ LP・Webサイトのエフェクト\n⑤ 写真の質感・ライティング\n\n使い方はたったの4ステップ。\n\nSTEP 1\n最後にあるインストール用の文章をClaude Codeに貼り付けて、スキルをインストール。\n\nSTEP 2\n「Motion Prompt Libraryを開いて」と指示する。\n\nSTEP 3\nギャラリーから気に入ったサンプルを選んで「Send to AI」をクリック。\n\nSTEP 4\nClaude Codeに戻って「この動画の冒頭をこんな感じに編集して」と伝えるだけ。\n\n選択したサンプルのモーション仕様と参考コードがAIに渡される仕組み。\n\nRemotion、CSS、Canvasにも対応している。\n\nスキルをインストールしなくても「Copy picks」を押して、選択した内容をそのままAIに貼り付ければ使える。\n\nインストールも簡単👇\n\n以下をClaude Codeに貼り付けるだけで、自動でセットアップしてくれる。\n\n「https://github.com/showheyohtaki/motion-prompt を読み込んで、この環境にmotion-promptスキルをインストールしてください。インストールが完了したら、使い方を3行で教えてください。」",
+      "author": "鈴木@アナログ営業会社を100日後にAIで売上を300％にする人",
+      "handle": "ai_300",
+      "date": "2026-10-22",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2113163447299092663-0.webp",
+          "clip": "media/2113163447299092663-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2112926818697433088/vid/avc1/1266x720/COpamLpOfthu2LlV.mp4?tag=29",
+          "w": 1658,
+          "h": 942
+        }
+      ]
+    },
+    "2119633580569854278": {
+      "title": "デザイン指示20選：場面から「型」を選んでAIに頼む",
+      "url": "https://x.com/kawai_design/status/2119633580569854278",
+      "text": "AIで「資料」を作るとき、\nデザインの指示に迷う\n全てのビジネスマンへ\n\n「こんな時は、この型で」と頼める\n20種類のプロンプトと見本を\n1枚にまとめました！📝\n\n▶︎ 案を比べるなら「比較表」\n▶︎ 案件を動かすなら「カンバン」\n\nまずは「伝えたいこと」から\n型を選ぶと、指示が具体的になります。\n\n図解の指示文に、自分の内容を添えて\nAIに渡してみてください。\n\n資料向け12種、\n業務アプリ向け8種です。",
+      "author": "KAWAI",
+      "handle": "kawai_design",
+      "date": "2026-11-09",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2119633580569854278-0-s.webp",
+          "full": "media/2119633580569854278-0.webp",
+          "w": 2400,
+          "h": 2934
+        }
+      ]
+    },
+    "2114658986423439596": {
+      "title": "HTML-in-Canvas＋WebGPUでブラウザGUIの演出上限を上げる作例",
+      "url": "https://x.com/MatchaChoco010/status/2114658986423439596",
+      "text": "HTML-in-CanvasとWebGPUを使ってDiscordのAIボットのダッシュボードを無駄にカッコよくするやつ、もう少しコーディングエージェントに詰めさせて演出を載せまくってもらったらこんな具合になった。さすがにうるさすぎる気もするが。。。Webブラウザでこのくらい派手なGUIが動くのは面白いわね。",
+      "author": "折登 樹",
+      "handle": "MatchaChoco010",
+      "date": "2026-10-26",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2114658986423439596-0.webp",
+          "clip": "media/2114658986423439596-0.mp4",
+          "full": "https://video.twimg.com/amplify_video/2114658843125047296/vid/avc1/1280x720/ebzdvbHiivNuMVeA.mp4?tag=14",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    "2121238070427263165": {
+      "title": "高密度ダッシュボードは暖色オレンジとツールチップで読ませる",
+      "url": "https://x.com/vibrantdesign_/status/2121238070427263165",
+      "text": "@chetaslua 3. Analytics Dashboard Data Visualization by @desdivj\n\nThat warm orange adds clarity to dense data. Tooltips pop nicely for easy insights.",
+      "author": "Vibrant Design",
+      "handle": "vibrantdesign_",
+      "date": "2026-11-13",
+      "media": [
+        {
+          "type": "video",
+          "poster": "media/2121238070427263165-0.webp",
+          "clip": "media/2121238070427263165-0.mp4",
+          "full": "https://video.twimg.com/ext_tw_video/2121238047517970433/pu/vid/avc1/882x720/y2B5gTjdrni6KsLg.mp4?tag=12",
+          "w": 1766,
+          "h": 1440
+        }
+      ]
+    },
+    "2127512632416723088": {
+      "title": "diagram-design：図解の仕上げを数値ルール化したClaude用スキル",
+      "url": "https://x.com/okapi_fukugyo/status/2127512632416723088",
+      "text": "やばい、図解が垢抜けた❗️❗️\n\nMuseに図解のスキルを入れたら、作る図解の仕上がりが別物になりました！\n\nそれが「diagram-design」。GitHubでスター7.5万超えの無料スキル（MITライセンス）です。\nコマンドもAPIキーもいりません。プロのデザイナーが感覚でやっていた仕上げが、ぜんぶ数値で決まっています。\n\n以前のMuse製の図解は、こんな感じでした。\nグラデーション5色 → 影がベタッと重い → 矢印が斜めに横切る → どう見てもAIが作った感じ。\n\n今は、作った直後からこの仕上がりです。\n画像は実際に同じフローチャートを作り直したものです。変わった場所は下にまとめました。\n\nどこまで細かいかというと\n\n1️⃣ 色は地の色1色＋アクセント1色だけ。虹色は禁止\n2️⃣ 影はなし。線は1pxの細線で区切るだけ\n3️⃣ 矢印は直交のみ。斜めは禁止で、太さは1.2px\n4️⃣ 角丸は四角6px、開始・終了だけ20px。形で種類が分かる\n5️⃣ アクセント色は1〜2か所だけ。本線（YESの道）と焦点の箱にだけ使う\n6️⃣ 図解は52種類。フローチャート、タイムライン、組織図、ガントチャートまで\n\n大事なのは1️⃣で、色が多ければいいわけじゃありません。\n色を増やすほど、どこを見ればいいか分からなくなる。このスキルは逆に、色を絞ることで大事な場所を目立たせます。\n色味自体は変えられます。この作例も公式のカスタマイズで、クリーム色の地にマゼンタを合わせた版です。ダーク版もあります。\n\n導入は、この1文をMuseに送るだけ。1分で終わります👇\n\n「このリポジトリの diagram-design（skills/diagram-design）を入れて：https://github.com/cathrynlavery/diagram-design\n今後図解を作るときは、この数値ルールで仕上げて」\n\nMuseで図解を作る人なら、入れて損はありません。\nまずは保存して、次に作るときに試してみてください！",
+      "author": "おかぴ🦒⚡️｜AIニュース解説",
+      "handle": "okapi_fukugyo",
+      "date": "2026-11-30",
+      "media": [
+        {
+          "type": "photo",
+          "thumb": "media/2127512632416723088-0-s.webp",
+          "full": "media/2127512632416723088-0.webp",
+          "w": 1200,
+          "h": 670
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "dashboard",
+      "name": "ダッシュボード",
+      "tags": [
+        "ダッシュボード",
+        "業務アプリ",
+        "情報整理",
+        "配色"
+      ],
+      "prompts": [
+        {
+          "text": "重要指標を上段、推移と内訳を下段に配置して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2121238070427263165",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2121238070427263165-0.webp",
+          "clip": "media/2121238070427263165-0.mp4"
+        },
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 13,
+          "kind": "photo",
+          "poster": "media/2119633580569854278-0-t13.webp"
+        },
+        {
+          "post": "2114658986423439596",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2114658986423439596-0.webp",
+          "clip": "media/2114658986423439596-0.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "kanban",
+      "name": "カンバンボード",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "タスクの一覧はカンバンボードにして、カードを隣の列へドラッグするだけで状態が変わるようにして",
+          "post": "2127918634324635872",
+          "from": "本文"
+        },
+        {
+          "text": "タスクのカードを列から列へドラッグで移して",
+          "post": "2127918634324635872",
+          "from": "画像"
+        },
+        {
+          "text": "未着手・進行中・完了の3列に案件カードを並べて",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 1,
+          "kind": "video",
+          "poster": "media/2127918634324635872-0-t1.webp",
+          "clip": "media/2127918634324635872-0-t1.mp4"
+        },
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 15,
+          "kind": "photo",
+          "poster": "media/2119633580569854278-0-t15.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "tooltip",
+      "name": "ツールチップ",
+      "tags": [
+        "商品・料金ページ",
+        "ダッシュボード",
+        "ホバー",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "送料の横の？はツールチップにして乗せた時だけ条件を出して",
+          "post": "2128274277086704089",
+          "from": "本文"
+        },
+        {
+          "text": "？に乗せたら説明の吹き出しを出して",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 7,
+          "kind": "video",
+          "poster": "media/2128274277086704089-0-t7.webp",
+          "clip": "media/2128274277086704089-0-t7.mp4"
+        },
+        {
+          "post": "2121238070427263165",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2121238070427263165-0.webp",
+          "clip": "media/2121238070427263165-0.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "diagram-design",
+      "name": "diagram-design",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "配色",
+        "AIスキル"
+      ],
+      "install": {
+        "post": "2127512632416723088",
+        "repo": "https://github.com/cathrynlavery/diagram-design"
+      },
+      "prompts": [
+        {
+          "text": "このリポジトリの diagram-design（skills/diagram-design）を入れて：https://github.com/cathrynlavery/diagram-design\n今後図解を作るときは、この数値ルールで仕上げて",
+          "post": "2127512632416723088",
+          "from": "本文"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127512632416723088",
+          "media": 0,
+          "kind": "photo",
+          "poster": "media/2127512632416723088-0-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "color-invert",
+      "name": "色の反転",
+      "tags": [
+        "ボタン・カード",
+        "商品・料金ページ",
+        "LP・サイト",
+        "ホバー",
+        "配色"
+      ],
+      "prompts": [
+        {
+          "text": "料金のカードは色の反転で乗せたら塗りつぶして文字を白にして",
+          "post": "2128274277086704089",
+          "from": "本文"
+        },
+        {
+          "text": "乗せたカードを塗り文字を白にして",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 9,
+          "kind": "video",
+          "poster": "media/2128274277086704089-0-t9.webp",
+          "clip": "media/2128274277086704089-0-t9.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "motion-prompt",
+      "name": "motion-prompt",
+      "tags": [
+        "動画制作",
+        "LP・サイト",
+        "モーション",
+        "カメラワーク",
+        "AIスキル",
+        "見本集・ライブラリ",
+        "コード付き"
+      ],
+      "install": {
+        "post": "2113163447299092663",
+        "repo": "https://github.com/showheyohtaki/motion-prompt",
+        "then": "Motion Prompt Libraryを開いて",
+        "without": "「Copy picks」を押して、選択した内容をそのままAIに貼り付ければ使える"
+      },
+      "prompts": [
+        {
+          "text": "https://github.com/showheyohtaki/motion-prompt を読み込んで、この環境にmotion-promptスキルをインストールしてください。インストールが完了したら、使い方を3行で教えてください。",
+          "post": "2113163447299092663",
+          "from": "本文"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2113163447299092663",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2113163447299092663-0.webp",
+          "clip": "media/2113163447299092663-0.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "insert-line",
+      "name": "挿入位置の線",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "ドラッグ中は挿入位置の線を出して、離す前にどの行の間に入るかを見せて",
+          "post": "2127918634324635872",
+          "from": "本文"
+        },
+        {
+          "text": "離す前に入る行の間を開けて線で見せて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 4,
+          "kind": "video",
+          "poster": "media/2127918634324635872-0-t4.webp",
+          "clip": "media/2127918634324635872-0-t4.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "branch-flow",
+      "name": "分岐フロー",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "判断条件をひし形にし、はい・いいえで分岐して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 5,
+          "kind": "photo",
+          "poster": "media/2119633580569854278-0-t5.webp"
+        },
+        {
+          "post": "2127512632416723088",
+          "media": 0,
+          "kind": "photo",
+          "poster": "media/2127512632416723088-0-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "hover-button",
+      "name": "ボタンが出る",
+      "tags": [
+        "ボタン・カード",
+        "商品・料金ページ",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "商品の写真に乗せたらボタンが出るようにしてカートに入れるを下から出して",
+          "post": "2128274277086704089",
+          "from": "本文"
+        },
+        {
+          "text": "商品に乗せたらカートのボタンを出して",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 13,
+          "kind": "video",
+          "poster": "media/2128274277086704089-0-t13.webp",
+          "clip": "media/2128274277086704089-0-t13.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "html-in-canvas",
+      "name": "HTML-in-Canvas＋WebGPU",
+      "tags": [
+        "ダッシュボード",
+        "モーション",
+        "光・立体感",
+        "Canvas・WebGPU"
+      ],
+      "prompts": [],
+      "examples": [
+        {
+          "post": "2114658986423439596",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2114658986423439596-0.webp",
+          "clip": "media/2114658986423439596-0.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "file-drop",
+      "name": "ファイルドロップ",
+      "tags": [
+        "入力部品",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "資料はファイルドロップにして、ファイルを重ねたら画面全体に追加の覆いを出し、離したら一覧の先頭に足して",
+          "post": "2127918634324635872",
+          "from": "本文"
+        },
+        {
+          "text": "ファイルを重ねたら画面全体に追加の覆いを出して",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 7,
+          "kind": "video",
+          "poster": "media/2127918634324635872-0-t7.webp",
+          "clip": "media/2127918634324635872-0-t7.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "tilt-3d",
+      "name": "3Dチルト",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "ホバー",
+        "光・立体感"
+      ],
+      "prompts": [
+        {
+          "text": "カードをマウスの方へ少し傾けて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 3,
+          "kind": "video",
+          "poster": "media/2128274277086704089-0-t3.webp",
+          "clip": "media/2128274277086704089-0-t3.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "comparison-table",
+      "name": "比較表",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "案を列、評価項目を行にして、違いを強調して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 2,
+          "kind": "photo",
+          "poster": "media/2119633580569854278-0-t2.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "spotlight",
+      "name": "スポットライト",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "ホバー",
+        "光・立体感"
+      ],
+      "prompts": [
+        {
+          "text": "カーソルの周りをふわっと光らせて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 11,
+          "kind": "video",
+          "poster": "media/2128274277086704089-0-t11.webp",
+          "clip": "media/2128274277086704089-0-t11.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "snap",
+      "name": "スナップ",
+      "tags": [
+        "一覧・ボード",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "離したら一番近いマス目に吸着させて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 5,
+          "kind": "video",
+          "poster": "media/2127918634324635872-0-t5.webp",
+          "clip": "media/2127918634324635872-0-t5.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "gantt",
+      "name": "ガントチャート",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "作業を縦、日付を横にし、期間を帯で示して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 6,
+          "kind": "photo",
+          "poster": "media/2119633580569854278-0-t6.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "resize-handle",
+      "name": "リサイズハンドル",
+      "tags": [
+        "ダッシュボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "角のつまみでパネルの大きさを変えさせて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 11,
+          "kind": "video",
+          "poster": "media/2127918634324635872-0-t11.webp",
+          "clip": "media/2127918634324635872-0-t11.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "border-run",
+      "name": "枠線が走る",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "カードの枠に線を一周走らせて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 5,
+          "kind": "video",
+          "poster": "media/2128274277086704089-0-t5.webp",
+          "clip": "media/2128274277086704089-0-t5.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "2091528207962947664",
+      "name": "Insporaの作例：Date Range Pickerコンポーネント",
+      "type": "post",
+      "tags": [
+        "入力部品",
+        "配色",
+        "モーション"
+      ],
+      "prompts": [],
+      "examples": [
+        {
+          "post": "2091528207962947664",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2091528207962947664-0.webp",
+          "clip": "media/2091528207962947664-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2093640818212983292",
+      "name": "プログレスバーアニメーション：SwiftUI・React・Webのコード付き素材（metalforge）",
+      "type": "post",
+      "tags": [
+        "進捗表示",
+        "モーション",
+        "光・立体感",
+        "コード付き",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "examples": [
+        {
+          "post": "2093640818212983292",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2093640818212983292-0.webp",
+          "clip": "media/2093640818212983292-0.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2111971505420841139",
+      "name": "AI Camera Movements：カメラワーク46種をサンプルとプロンプトで選ぶ",
+      "type": "post",
+      "tags": [
+        "動画制作",
+        "カメラワーク",
+        "見本集・ライブラリ"
+      ],
+      "prompts": [],
+      "examples": [
+        {
+          "post": "2111971505420841139",
+          "media": 0,
+          "kind": "video",
+          "poster": "media/2111971505420841139-0.webp",
+          "clip": "media/2111971505420841139-0.mp4"
+        }
+      ]
+    }
+  ]
+}
