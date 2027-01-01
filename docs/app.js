@@ -59,9 +59,10 @@ const shot = (e, id) => !e ? `<p class="blank">${posts[id].missing ? '元投稿�
   (e.clip ? `<video class="${e.fit}" data-src="${e.clip}" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>` : '');
 const source = (id) => `<a class="src" href="${esc(posts[id].url)}" target="_blank" rel="noopener noreferrer" title="${esc(posts[id].author)}" aria-label="@${esc(posts[id].handle)} の元投稿をXで開く">@${esc(posts[id].handle)} <span aria-hidden="true">↗</span></a>`;
 const copyBtn = (text, name) => `<button class="copy" type="button" data-copy="${esc(text)}" aria-label="${esc(name)}をコピー" title="コピー">${I.copy}</button>`;
+const skillName = (k) => k.name ?? repoName(k.repo);
 const repoName = (url) => url.replace('https://github.com/', '');
 
-const gist = (i) => i.install ? `<p class="needs">${I.skill}<b>Skill</b> ${esc(repoName(i.install.repo))}</p>`
+const gist = (i) => i.install ? `<p class="needs">${I.skill}<b>Skill</b> ${esc(skillName(i.install))}</p>`
   : i.prompts.length ? `<p class="say">「${esc(i.prompts[0].text)}」</p>` : `<p class="none">${i.skills ? `${i.skills}件のスキルを抽出済み` : 'プロンプト未抽出'}</p>`;
 const PICKS = 4;
 const card = (i) => `<article class="card ${i.type}" data-id="${esc(i.id)}">
@@ -71,7 +72,7 @@ const card = (i) => `<article class="card ${i.type}" data-id="${esc(i.id)}">
     ${i.examples.length > 1 ? `<div class="picks" role="group" aria-label="デザイン例 ${i.examples.length}件">${i.examples.slice(0, PICKS).map((e, n) =>
     `<button type="button" data-pick="${n}" aria-pressed="${n === 0}" aria-label="例${n + 1}：@${esc(posts[e.post].handle)}"><img src="${e.poster}" alt="" loading="lazy"></button>`).join('')}${i.examples.length > PICKS ? `<span>+${i.examples.length - PICKS}</span>` : ''}</div>` : ''}</div>
     ${gist(i)}
-    <div class="foot"><span class="src-slot">${source(i.examples[0]?.post ?? i.id)}</span>${i.prompts.length ? copyBtn(i.prompts[0].text, i.install ? '導入用プロンプト' : 'プロンプト') : ''}</div>
+    <div class="foot"><span class="src-slot">${source(i.examples[0]?.post ?? i.id)}</span>${i.prompts.length ? copyBtn(i.prompts[0].text, i.install?.repo ? '導入用プロンプト' : 'プロンプト') : ''}</div>
   </div>
 </article>`;
 
@@ -106,20 +107,22 @@ const renderList = () => {
 };
 
 /* ---- 詳細 ---- */
-const prompt = (p) => `<blockquote>${esc(p.text)}</blockquote>
+const prompt = (p) => `<blockquote${p.text.length > 300 ? ' tabindex="0"' : ''}>${esc(p.text)}</blockquote>
   <div class="foot">${source(p.post)}${p.from === '画像' ? `<span class="from" role="img" aria-label="画像から書き起こし" title="画像から書き起こし">${I.image}</span>` : ''}${copyBtn(p.text, 'プロンプト')}</div>`;
 const slab = ({ install: k, prompts }) => {
   if (!prompts.length) return '<p class="unread">プロンプト未抽出</p>';
-  if (!k) return `<ul class="slab">${prompts.map((p) => `<li>${prompt(p)}</li>`).join('')}</ul>`;
+  if (!k) return `<ul class="slab">${prompts.map((p) => `<li>${p.label ? `<h3>${esc(p.label)}</h3>` : ''}${prompt(p)}</li>`).join('')}</ul>`;
   // Skillの導入が必要なもの: 導入 → 頼む の手順で見せる
-  return `<div class="slab"><div class="skill-head">${I.skill}<p><b>${k.without ? 'Skillを導入して使う' : 'Skillの導入が必要'}</b><a href="${esc(k.repo)}" target="_blank" rel="noopener noreferrer">${esc(repoName(k.repo))} ↗</a></p></div>
-    <ol>${prompts.map((p) => `<li><h3>導入</h3>${prompt(p)}</li>`).join('')}
+  return `<div class="slab"><div class="skill-head">${I.skill}<p><b>${k.without ? 'Skillを導入して使う' : 'Skillの導入が必要'}</b>${k.repo ? `<a href="${esc(k.repo)}" target="_blank" rel="noopener noreferrer">${esc(repoName(k.repo))} ↗</a>` : esc(k.name)}</p></div>
+    <ol>${k.command ? `<li><h3>導入</h3>${prompt({ text: k.command, post: k.post })}</li>` : ''}${prompts.map((p) => `<li><h3>${esc(p.label ?? '導入')}</h3>${prompt(p)}</li>`).join('')}
     ${k.then ? `<li><h3>頼む</h3><blockquote>${esc(k.then)}</blockquote><div class="foot">${source(k.post)}${copyBtn(k.then, '頼み方')}</div></li>` : ''}</ol>
     ${k.without ? `<div class="alt"><b>導入しない場合</b><p>${esc(k.without)}</p></div>` : ''}</div>`;
 };
+const KIN = 12;
 const renderSkill = (i) => {
   const from = [...new Set([...(i.type === 'post' ? [i.id] : []), ...i.examples.map((e) => e.post), ...i.prompts.map((p) => p.post)])];
-  const kin = items.filter((x) => x !== i && x.type === 'skill' && x.examples.some((e) => from.includes(e.post)));
+  const kin = items.filter((x) => x !== i && x.type === 'skill' && x.examples.some((e) => from.includes(e.post)))
+    .map((x) => [x, x.tags.filter((t) => i.tags.includes(t)).length]).sort((a, b) => b[1] - a[1]).slice(0, KIN).map(([x]) => x); // 近い順
   const told = new Set(); // 本文は投稿ごとに1回だけ添える
   const text = (id, open) => told.has(id) || !posts[id].text ? '' : told.add(id) && `<details ${open ? 'open' : ''}><summary>${esc(posts[id].title)}</summary><p>${esc(posts[id].text)}</p></details>`;
   app.innerHTML = `<article class="page ${i.type}">

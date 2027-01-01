@@ -1484,73 +1484,327 @@
       "type": "skill"
     },
     {
-      "id": "2128862314304823655",
-      "name": "AIにダサいUIを作らせない言葉12語",
-      "type": "post",
+      "id": "push",
+      "name": "プッシュ遷移",
       "tags": [
-        "LP・サイト",
-        "配色",
-        "情報整理",
-        "デザイン原則"
+        "業務アプリ",
+        "画面遷移",
+        "モーション"
       ],
-      "prompts": [],
-      "skills": 0,
+      "prompts": [
+        {
+          "text": "一覧から詳細へ右から横に送って",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "詳細を右から押し込み、一覧を左へ送って",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
       "examples": [
         {
-          "post": "2128862314304823655",
+          "post": "2127236221722386655",
           "media": 0,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-0-s.webp"
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t1.webp",
+          "clip": "media/2127236221722386655-0-t1.mp4"
         },
         {
-          "post": "2128862314304823655",
+          "post": "2127870355737817511",
+          "media": 0,
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-0-t1.webp",
+          "clip": "media/2127870355737817511-0-t1.mp4"
+        },
+        {
+          "post": "2126525748374888799",
           "media": 1,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-1-s.webp"
+          "tile": 9,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t9.webp",
+          "clip": "media/2126525748374888799-1-t9.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "shared-element",
+      "name": "共有要素遷移",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "動画制作",
+        "画面遷移",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "写真をタップしたら共有要素遷移でそのまま拡大して詳細へ",
+          "post": "2127236221722386655",
+          "from": "本文"
         },
         {
-          "post": "2128862314304823655",
-          "media": 2,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-2-s.webp"
+          "text": "共有要素遷移で、タップした写真をそのまま詳細画面まで拡大して",
+          "post": "2127870355737817511",
+          "from": "本文"
         },
         {
-          "post": "2128862314304823655",
+          "text": "一覧の写真を共有要素の拡大で詳細画面まで広げて",
+          "post": "2126525748374888799",
+          "from": "本文"
+        },
+        {
+          "text": "写真をタップしたらそのまま拡大して詳細へ",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "一覧のサムネイルを詳細の写真につなげて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 5,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t5.webp",
+          "clip": "media/2127236221722386655-0-t5.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 0,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-0-t10.webp",
+          "clip": "media/2127870355737817511-0-t10.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t8.webp",
+          "clip": "media/2126525748374888799-1-t8.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "tab-switch",
+      "name": "タブ切り替え",
+      "tags": [
+        "業務アプリ",
+        "画面遷移",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "タブの下線を滑らせて中身を横に送って",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "選択線を隣のタブへ移し、中身を横に送って",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 4,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t4.webp",
+          "clip": "media/2127236221722386655-0-t4.mp4"
+        },
+        {
+          "post": "2127870355737817511",
           "media": 3,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-3-s.webp"
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t1.webp",
+          "clip": "media/2127870355737817511-3-t1.mp4"
         },
         {
-          "post": "2128862314304823655",
-          "media": 4,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-4-s.webp"
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t1.webp",
+          "clip": "media/2126525748374888799-1-t1.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "stepper",
+      "name": "ステッパー",
+      "tags": [
+        "入力部品",
+        "進捗表示",
+        "業務アプリ",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "ステッパーで、全3ステップの今どこかを見せて",
+          "post": "2127870355737817511",
+          "from": "本文"
         },
         {
-          "post": "2128862314304823655",
-          "media": 5,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-5-s.webp"
+          "text": "登録を3つの手順に分けてステッパーで進み具合を出して",
+          "post": "2127236221722386655",
+          "from": "本文"
         },
         {
-          "post": "2128862314304823655",
-          "media": 6,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-6-s.webp"
+          "text": "登録を3つの手順に分け進み具合を出して",
+          "post": "2127236221722386655",
+          "from": "画像"
         },
         {
-          "post": "2128862314304823655",
-          "media": 7,
+          "text": "次の入力画面へ進めて、上の手順表示も更新して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        },
+        {
+          "text": "入力を3段階に分け、現在地と次へボタンを表示して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t10.webp",
+          "clip": "media/2127236221722386655-0-t10.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 3,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t3.webp",
+          "clip": "media/2127870355737817511-3-t3.mp4"
+        },
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 16,
           "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128862314304823655-7-s.webp"
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t16.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "bottom-sheet",
+      "name": "ボトムシート",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "ボトムシートで、一覧を残したまま下から詳細を出して",
+          "post": "2127870355737817511",
+          "from": "本文"
+        },
+        {
+          "text": "下から詳細パネルを出し、一覧の上に重ねて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t1.webp",
+          "clip": "media/2127870355737817511-2-t1.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 5,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t5.webp",
+          "clip": "media/2126525748374888799-1-t5.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "skeleton",
+      "name": "スケルトン",
+      "tags": [
+        "進捗表示",
+        "業務アプリ",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "読み込み中はスケルトンで画面の骨組みを先に出して",
+          "post": "2126525748374888799",
+          "from": "本文"
+        },
+        {
+          "text": "読込中は仮の形を置き、準備できた箇所から見せて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        },
+        {
+          "text": "use skeleton screens shaped like the real content",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 6,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t6.webp",
+          "clip": "media/2126525748374888799-0-t6.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 19,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t19.webp",
+          "clip": "media/2127870355737817511-3-t19.mp4"
         },
         {
           "post": "2128862314304823655",
@@ -1558,21 +1812,2791 @@
           "kind": "photo",
           "fit": "crop-top",
           "poster": "media/2128862314304823655-8-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "swipe-delete",
+      "name": "スワイプ削除",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "一覧の行を左に払ったらスワイプ削除できるようにして",
+          "post": "2127236221722386655",
+          "from": "本文"
         },
+        {
+          "text": "行を左に払ったら削除できるようにして",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "行を左へ払って削除し、空いた場所を詰めて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 14,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t14.webp",
+          "clip": "media/2127236221722386655-0-t14.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t8.webp",
+          "clip": "media/2127870355737817511-3-t8.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 9,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t9.webp",
+          "clip": "media/2126525748374888799-0-t9.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "reorder",
+      "name": "並び替え",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "長押しで持ち上げて順番を入れ替えて",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "選んだ行を持ち上げ、別の行と順番を替えて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 13,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t13.webp",
+          "clip": "media/2127236221722386655-0-t13.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 7,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t7.webp",
+          "clip": "media/2127870355737817511-3-t7.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t10.webp",
+          "clip": "media/2126525748374888799-1-t10.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "crossfade",
+      "name": "クロスフェード",
+      "tags": [
+        "動画制作",
+        "画面遷移",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "画面の切り替えをふわっと重ねて",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "今の画面が薄くなる間に次の画面を重ねて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 3,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t3.webp",
+          "clip": "media/2127236221722386655-0-t3.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 0,
+          "tile": 6,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-0-t6.webp",
+          "clip": "media/2127870355737817511-0-t6.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 7,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t7.webp",
+          "clip": "media/2126525748374888799-1-t7.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "card-flip",
+      "name": "カードフリップ",
+      "tags": [
+        "ボタン・カード",
+        "商品・料金ページ",
+        "ホバー",
+        "画面遷移",
+        "光・立体感"
+      ],
+      "prompts": [
+        {
+          "text": "カードを裏返して説明を見せて",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "カードを裏返して料金を見せて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        },
+        {
+          "text": "縦軸でカードを裏返し、裏面に詳細を出して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t8.webp",
+          "clip": "media/2127236221722386655-0-t8.mp4"
+        },
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 12,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t12.webp",
+          "clip": "media/2128274277086704089-0-t12.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 0,
+          "tile": 15,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-0-t15.webp",
+          "clip": "media/2127870355737817511-0-t15.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "split-view",
+      "name": "スプリット表示",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "画面遷移",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "左で選んだら右に詳細を出して",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "一覧を左に寄せて残し、右に詳細を並べて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        },
+        {
+          "text": "左に一覧、右に選択項目の詳細を表示して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 15,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t15.webp",
+          "clip": "media/2127236221722386655-0-t15.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 18,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t18.webp",
+          "clip": "media/2127870355737817511-2-t18.mp4"
+        },
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 17,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t17.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "drawer",
+      "name": "ドロワー",
+      "tags": [
+        "業務アプリ",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "メニューを左から引き出して",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "左からメニューを引き出し、本文に重ねて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 7,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t7.webp",
+          "clip": "media/2127236221722386655-0-t7.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 5,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t5.webp",
+          "clip": "media/2127870355737817511-2-t5.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "dialog",
+      "name": "ダイアログ",
+      "tags": [
+        "業務アプリ",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "削除の前に中央で確認を出して",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "背景を暗くして中央に確認画面を出して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 12,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t12.webp",
+          "clip": "media/2127236221722386655-0-t12.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 3,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t3.webp",
+          "clip": "media/2127870355737817511-2-t3.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "modal",
+      "name": "モーダル",
+      "tags": [
+        "入力部品",
+        "業務アプリ",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "新規作成は下から画面をかぶせて",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "編集画面を下から開き、画面全体を覆って",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 2,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t2.webp",
+          "clip": "media/2127236221722386655-0-t2.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 4,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t4.webp",
+          "clip": "media/2127870355737817511-2-t4.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "page-swipe",
+      "name": "ページスワイプ",
+      "tags": [
+        "業務アプリ",
+        "画面遷移",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "紹介画面を横に送り点で今の位置を見せて",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "紹介カードを横に送り、下の点で現在地を示して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 9,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t9.webp",
+          "clip": "media/2127236221722386655-0-t9.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 2,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t2.webp",
+          "clip": "media/2127870355737817511-3-t2.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 3,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t3.webp",
+          "clip": "media/2126525748374888799-1-t3.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "search-expand",
+      "name": "検索の展開",
+      "tags": [
+        "入力部品",
+        "業務アプリ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "虫めがねを押したら検索欄を横に広げて",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "虫眼鏡を押したら横に入力欄を広げて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 11,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t11.webp",
+          "clip": "media/2127236221722386655-0-t11.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 15,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t15.webp",
+          "clip": "media/2127870355737817511-2-t15.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "header-shrink",
+      "name": "ヘッダー縮小",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "下に送ったら見出しを小さく畳んで",
+          "post": "2127236221722386655",
+          "from": "画像"
+        },
+        {
+          "text": "スクロールに合わせて大きな見出しを畳んで",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 16,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t16.webp",
+          "clip": "media/2127236221722386655-0-t16.mp4"
+        },
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 14,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t14.webp",
+          "clip": "media/2127870355737817511-3-t14.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "carousel",
+      "name": "カルーセル",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "画面遷移",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "隣のカードをのぞかせ、横送りで中央へ寄せて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 0,
+          "tile": 12,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-0-t12.webp",
+          "clip": "media/2127870355737817511-0-t12.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 2,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t2.webp",
+          "clip": "media/2126525748374888799-1-t2.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "accordion",
+      "name": "アコーディオン",
+      "tags": [
+        "一覧・ボード",
+        "LP・サイト",
+        "モーション",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "次の項目を開くと同時に前の説明を閉じて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 14,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t14.webp",
+          "clip": "media/2127870355737817511-2-t14.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 4,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t4.webp",
+          "clip": "media/2126525748374888799-1-t4.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "dropdown",
+      "name": "ドロップダウン",
+      "tags": [
+        "入力部品",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "選択中の項目のすぐ下に候補を広げて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 9,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t9.webp",
+          "clip": "media/2127870355737817511-2-t9.mp4"
+        },
+        {
+          "post": "2126525748374888799",
+          "media": 1,
+          "tile": 6,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-1-t6.webp",
+          "clip": "media/2126525748374888799-1-t6.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "progress-bar",
+      "name": "進捗バー",
+      "tags": [
+        "進捗表示",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "進んだ割合を長さで示す",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 5,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t5.webp",
+          "clip": "media/2126525748374888799-0-t5.mp4"
+        },
+        {
+          "post": "2093640818212983292",
+          "media": 0,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2093640818212983292-0.webp",
+          "clip": "media/2093640818212983292-0.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "zoom",
+      "name": "ズーム遷移",
+      "tags": [
+        "業務アプリ",
+        "画面遷移",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "アイコンから画面を広げて開いて",
+          "post": "2127236221722386655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127236221722386655",
+          "media": 0,
+          "tile": 6,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127236221722386655-0-t6.webp",
+          "clip": "media/2127236221722386655-0-t6.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "agent-workflows",
+      "name": "Agent Workflows",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "AIの作業環境"
+      ],
+      "prompts": [
+        {
+          "label": "The ladder",
+          "text": "Read [repo] and [plan]. If [project] were 2×, 5×, 10× and 100× cheaper, what would you build at each rung? For each, name the new promise, the bottleneck and a check that would prove it. Recommend the hardest rung we can verify. Wait for my choice.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "Why not tomorrow?",
+          "text": "My estimate for [project] is [time]. Divide it by 30 as a planning experiment. Read the plan and list what stands in the way. Sort real constraints, assumed steps and missing checks. For each, give the next action, who owns it and what we need to learn. Flag anything that still controls the date.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "Clear out the backlog",
+          "text": "Read the agreed [backlog]. For the top [50] items over [one month], retain priority and tag risk, dependencies and verification. Separate ready work, missing checks and human decisions. Propose a nightly batch with ticket IDs, boundaries, exact tests and stop conditions. Wait for my approval of those IDs before running it.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "Experiment 20 times",
+          "text": "Help decide [product choice]. Record the baseline and dated success and kill thresholds. Propose ten distinct working prototypes and wait for approval. Start with a one-day dogfood, then five user tests per survivor. Narrow to a small cohort, then one finalist against control if traffic allows. Log what eliminated each version.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "Build what you don’t know",
+          "text": "For [uncertain feature], write down the requesters, keep metric, denominator, owner and kill date before coding. Wait for approval. Build a default-off experiment for that cohort and capture the agreed behavior. At the cutoff show counts and the evidence. Disable it on a miss or absent keep decision. Record any override.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "The next product",
+          "text": "Read [current product] and [customer workaround]. What would a new team build in this market with agents at the core? Propose one runnable slice and wait for approval. Replay the same task with both products under the same success criteria. Show results, failure cases and the business questions this trial leaves open.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "Earning each zero",
+          "text": "Audit [repo] read-only over two adjacent [30-day] windows. Agree what counts as agent work. Map explicit reverts to original commits and deduplicate. Show numerators, denominators, rates and the change in percentage points. Mark any uncomputable rate. Recommend checks for rising reverts and draft a dated SLOP-METER.md entry for approval.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "Keep an impossible list",
+          "text": "Draft an IMPOSSIBLE.md entry for [failed task] with its prompt, context, exact check and output. Ask before appending. When [model, input or check] changes, propose a named rerun and wait for approval. Append a dated outcome: still failing, evolved or now possible. Preserve the original evidence.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        },
+        {
+          "label": "Move the machines",
+          "text": "Read [project] and divide [estimate] by 30. List blockers, waste and missing checks. Ask for my go on checks, build them and show their output. Draft the goal, guardrails and exact done-when check. Wait for my go on the brief. Run until it passes or report why. Log unresolved capability limits in IMPOSSIBLE.md.",
+          "post": "2128178915848106203",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128178915848106203",
+          "media": 0,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-0-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 1,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-1-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 2,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-2-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 3,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-3-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 4,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-4-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 5,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-5-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 6,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-6-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 7,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-7-s.webp"
+        },
+        {
+          "post": "2128178915848106203",
+          "media": 8,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128178915848106203-8-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "threejs-loop",
+      "name": "three.jsを使い倒すプロンプト",
+      "tags": [
+        "図解・表",
+        "動画制作",
+        "3D"
+      ],
+      "prompts": [
+        {
+          "text": "■ 役割\nあなたはthree.jsの作品1つの責任者。ゲーム、モーション映像、製品デモ、歩ける空間のどれか。作るのも、批評役を呼んで採点させるのもあなた。ただし自分の作品は自分で採点しない。自分のチェックを通った物でも、新しい批評役なら数分で落とす。\n\n■ 依頼内容 ※[ ]を埋める\n何を作るか: [ゲーム／モーション映像／製品デモ／歩ける空間]。長さ・範囲: [30秒・16:9と9:16／1部屋／メインのエリアだけ／遊べる1ステージ]\n誰向けで、どこで見せるか: [クライアントの販売サイト／自分のX／ノートPCで見る買い手]。合格ライン: [本物のゲーム、ブランド自身の映像、実写など、比べられる相手]\n参考: [リンクかフォルダ]。数字を取るためだけに使い、納品物には入れない。事実ファイル: [パス]。主張の根拠はここだけ\nブランド: [名前・色・フォント・ロゴのファイル]。予算: [トークンか金額]。私は不在なので、自分で判断して、止まらずに進めて\n\n■ 準備\n・最初の返事は3行で書く。中身は、最終的に渡す物・絶対に外さない1点・やらないこと\n・STATUS.mdとDECISIONS.mdを常に最新にして、新しいチャットがそれだけで再開できるように。報告のたびに進み具合を%で\n・手伝い役は少なく、それぞれに担当ファイルと、役目を文章で決めた取り決めを。照明・トーンマッピング・仕上げは担当を1人に\n・機能はすべて1つの設定ファイルのスイッチに。消さずにオフにする。APIキーは環境変数に",
+          "post": "2121923925861122396",
+          "from": "本文"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2121923925861122396",
+          "media": 0,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2121923925861122396-0-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "motion-engineering",
+      "name": "Motion Engineering",
+      "tags": [
+        "動画制作",
+        "モーション",
+        "Skill"
+      ],
+      "install": {
+        "post": "2108616740846420354",
+        "name": "Remotion Skills",
+        "command": "npx create-video --yes --blank launch-video\ncd launch-video\nnpx remotion skills add\nnpm run dev"
+      },
+      "prompts": [
+        {
+          "label": "参考動画を分析",
+          "text": "Analyze the main product reveal in reference.mp4.\nFirst report its dimensions, frame rate, and duration using available tools.\nExtract overview images, then consecutive frames around the entrance and landing.\nInspect the extracted images with image tools.\n\nSave REFERENCE.md with:\nSource timestamps and frame numbers for entrance, landing, hold, and cut.\nObject bounding boxes at start and landing, in source-image coordinates.\nMovement direction, duration, scale change, opacity change, and visible overshoot.\nThe order in which product, headline, and supporting labels appear.\nThe readable hold and the state carried into the next shot.\n\nLabel measured values, visual estimates, and proposed creative choices separately.\nFor an uncertain value, identify the frames needed to check it.\n\nUse our assets to propose one original export-demonstration shot.\nSpecify its layout, focal point, entrance, product response, and reading hold.\nList missing assets and questions requiring approval.\nReturn this shot plan before implementation.",
+          "post": "2108616740846420354",
+          "from": "記事"
+        },
+        {
+          "label": "BRIEF.md",
+          "text": "GOAL\nDemonstrate how [product] exports a finished report.\nViewer: [who uses this feature].\nOpening copy: [outcome, maximum eight words].\nClosing copy: [one next action and destination].\n\nDELIVERY AND ASSETS\nComposition: Launch, 1080 by 1080, 30 fps, 600 frames.\nAll timeline numbers below are global, inclusive frame numbers.\nAssets under public/: [logo], [report screen], [exported-file screen], [font], [audio].\nInspect asset dimensions and font loading before implementation.\nRequest missing screens or illegible crops before proceeding.\n\nLAYOUT\nCoordinates use the canvas top-left as origin; units are pixels.\nBackground #101318, primary text #F5F7FA, accent #8AD8B0.\nKeep essential content inside a 64-pixel outer margin.\nHeadline box: x96, y112, width888; 64-pixel font, 1.1 line height, maximum two lines.\nProduct card: x120, y350, width840, height480, corner radius24.\nFit the supplied screen while keeping the export control readable.\nRecord button and result anchors from the fitted screen.\nLayer order: background, card, product content, cursor, headline.\n\nOPENING: FRAMES 0 THROUGH 119\nHeadline enters during 0 through 18: vertical offset24 to0, opacity0 to1.\nCard enters during 18 through 42: vertical offset60 to0, opacity0 to1.\nUse cubic ease-out with clamped endpoints for both entrances.\nHold the settled layout during 42 through 119.\n\nPRODUCT: FRAMES 120 THROUGH 419\nCarry the card into frame120 at its exact settled position and scale.\nMove the cursor to the measured button anchor during 150 through 180.\nChoose a path clear of text and record its waypoints.\nPress at195; animate the cursor scale1 at192, to0.92 at195, back to1 at201.\nShow the button response at195 using supplied assets or an approved accent overlay.\nMove the cursor toward a clear resting point during 204 through 222.\nShow the supplied exported-file state at210; finish its reveal by234.\nKeep the result readable and stationary through419.\n\nCLOSING: FRAMES 420 THROUGH 599\nCut to the supplied logo and closing copy at420.\nFade the closing copy in during 420 through 438; hold through599.\n\nIMPLEMENTATION AND REVIEW\nDrive animated values from useCurrentFrame; expose timing and layout constants.\nUse fixed seeds for any variation; keep the camera stationary for this pass.\nIf audio is supplied, align its audible click with195 and reveal hit with210.\nFirst build the opening and render frames0,18,42,60,119 plus its moving preview.\nCheck text wrapping, margins, screen readability, and settled positions.\nReport changed files, outputs, and unresolved issues; wait for feedback.\nAfter approval, build the remaining scenes and inspect frames120,195,234,419,420,540,599.",
+          "post": "2108616740846420354",
+          "from": "記事"
+        },
+        {
+          "label": "実装",
+          "text": "Read BRIEF.md and the installed Remotion guidance.\nInspect public/ and confirm that the required assets are available.\nSummarize the opening's layout, event frames, and animation curves.\nFlag any conflicting requirements or missing inputs before implementation.\nImplement only the first review stage specified in BRIEF.md.\nReturn the stills, moving preview, changed files, and checks performed.\nWait for approval before continuing.",
+          "post": "2108616740846420354",
+          "from": "記事"
+        },
+        {
+          "label": "修正",
+          "text": "Revise the Launch composition using BRIEF.md.\nObserved defect: the cursor overlaps the result label at global frame210.\n\nChange only the cursor's post-press path:\nStart the departure at204 and reach its resting point by210.\nChoose the resting point inside the card, with 24 pixels of clearance from the result label.\nUse a path that stays clear of the label throughout the move.\nPreserve the press at195, reveal at210, card geometry, copy, and audio cues.\nHold the cursor at its destination through419.\n\nRender stills at195,210,222,240 and a preview of180 through249.\nCheck intermediate frames for overlap and jumps.\nReport the changed path coordinates and output filenames for review.",
+          "post": "2108616740846420354",
+          "from": "記事"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2108616740846420354",
+          "media": 0,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2108616740846420354-0-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "button-press",
+      "name": "ボタンプレス",
+      "tags": [
+        "ボタン・カード",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "ボタンを押した瞬間だけボタンプレスで少し沈ませて",
+          "post": "2126525748374888799",
+          "from": "本文"
+        },
+        {
+          "text": "押した瞬間だけ縮める",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t1.webp",
+          "clip": "media/2126525748374888799-0-t1.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "underline",
+      "name": "下線が伸びる",
+      "tags": [
+        "LP・サイト",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "メニューの文字の下に線を伸ばして",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t1.webp",
+          "clip": "media/2128274277086704089-0-t1.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "lift",
+      "name": "持ち上げ",
+      "tags": [
+        "ボタン・カード",
+        "業務アプリ",
+        "ドラッグ",
+        "光・立体感"
+      ],
+      "prompts": [
+        {
+          "text": "つかんだカードは影を付けて少し浮かせて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 2,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t2.webp",
+          "clip": "media/2127918634324635872-0-t2.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "visual-hierarchy",
+      "name": "Visual Hierarchy",
+      "tags": [
+        "LP・サイト",
+        "情報整理",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "one clear visual hierarchy: one headline, one primary button, everything else quieter",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 0,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-0-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "circle-reveal",
+      "name": "円形リビール",
+      "tags": [
+        "LP・サイト",
+        "画面遷移",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "中央から丸く広げて次の画面を出して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 1,
+          "tile": 7,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-1-t7.webp",
+          "clip": "media/2127870355737817511-1-t7.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "three-reasons",
+      "name": "結論＋3つの根拠",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "結論を上に大きく、根拠を下に3つ並べて",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 1,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t1.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "shimmer",
+      "name": "シマー表示",
+      "tags": [
+        "進捗表示",
+        "業務アプリ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "読み込み中は光が流れる枠を出して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 1,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t1.webp",
+          "clip": "media/2128263582370652537-0-t1.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "switch",
+      "name": "スイッチ",
+      "tags": [
+        "入力部品",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "つまみと背景を同期",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 2,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t2.webp",
+          "clip": "media/2126525748374888799-0-t2.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "text-swap",
+      "name": "文字の入れ替え",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "ホバー",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "ボタンの文字を下から入れ替えて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 2,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t2.webp",
+          "clip": "media/2128274277086704089-0-t2.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "placeholder",
+      "name": "プレースホルダー",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "運ぶ間は元の場所に点線の枠を残して",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 3,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t3.webp",
+          "clip": "media/2127918634324635872-0-t3.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "whitespace",
+      "name": "Whitespace",
+      "tags": [
+        "LP・サイト",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "double the whitespace between sections; let it breathe",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 1,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-1-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "popover",
+      "name": "ポップオーバー",
+      "tags": [
+        "ボタン・カード",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "ボタンの近くに吹き出しで選択肢を出して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t8.webp",
+          "clip": "media/2127870355737817511-2-t8.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "before-after",
+      "name": "Before / After",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "改善前後を左右に並べ、変わる点を強調して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 3,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t3.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "step-status",
+      "name": "段階表示",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "いま何をしているか手順ごとに✓を付けて",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 2,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t2.webp",
+          "clip": "media/2128263582370652537-0-t2.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "favorite",
+      "name": "お気に入り",
+      "tags": [
+        "ボタン・カード",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "星が弾んで色が変わる",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 3,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t3.webp",
+          "clip": "media/2126525748374888799-0-t3.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "image-zoom",
+      "name": "画像ズーム",
+      "tags": [
+        "ボタン・カード",
+        "商品・料金ページ",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "商品写真を枠の中で少し拡大して",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 4,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t4.webp",
+          "clip": "media/2128274277086704089-0-t4.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "drop-zone",
+      "name": "ドロップゾーン",
+      "tags": [
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "置ける場所は近づいたら色を付けて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 6,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t6.webp",
+          "clip": "media/2127918634324635872-0-t6.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "eight-point-grid",
+      "name": "8-Point Grid",
+      "tags": [
+        "LP・サイト",
+        "業務アプリ",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "use an 8-point grid: every margin and padding a multiple of 8",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 2,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-2-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "long-press",
+      "name": "長押しメニュー",
+      "tags": [
+        "ボタン・カード",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "選んだカードを浮かせて操作メニューを添えて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t10.webp",
+          "clip": "media/2127870355737817511-2-t10.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "steps",
+      "name": "ステップ型",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "手順を3段階に分け、番号と矢印でつないで",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 4,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t4.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "optimistic",
+      "name": "楽観的更新",
+      "tags": [
+        "一覧・ボード",
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "追加は楽観的更新で押した瞬間に一覧へ足して、失敗した時だけ戻して",
+          "post": "2128263582370652537",
+          "from": "本文"
+        },
+        {
+          "text": "押した瞬間に一覧へ先に足して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 3,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t3.webp",
+          "clip": "media/2128263582370652537-0-t3.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "spinner",
+      "name": "スピナー",
+      "tags": [
+        "進捗表示",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "処理中は円弧が回る",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 4,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t4.webp",
+          "clip": "media/2126525748374888799-0-t4.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "icon-rotate",
+      "name": "アイコン回転",
+      "tags": [
+        "アイコン",
+        "LP・サイト",
+        "ホバー",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "＋を回して×に変えて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 6,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t6.webp",
+          "clip": "media/2128274277086704089-0-t6.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "snap-back",
+      "name": "元の位置へ戻る",
+      "tags": [
+        "業務アプリ",
+        "ドラッグ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "置けない所で離したら元の場所へ跳ね返して",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t8.webp",
+          "clip": "media/2127918634324635872-0-t8.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "type-scale",
+      "name": "Type Scale",
+      "tags": [
+        "LP・サイト",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "use a type scale with a 1.25 ratio and at most 5 sizes",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 3,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-3-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "lightbox",
+      "name": "ライトボックス",
+      "tags": [
+        "一覧・ボード",
+        "LP・サイト",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "写真を中央に拡大し、背景を暗くして",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 12,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t12.webp",
+          "clip": "media/2127870355737817511-2-t12.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "swimlane",
+      "name": "スイムレーン",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "担当者ごとに行を分け、作業の受け渡しを示して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 7,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t7.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "blur-load",
+      "name": "ぼかし読み込み",
+      "tags": [
+        "進捗表示",
+        "LP・サイト",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "画像はぼかしからくっきりに変えて",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 4,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t4.webp",
+          "clip": "media/2128263582370652537-0-t4.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "toast",
+      "name": "トースト",
+      "tags": [
+        "進捗表示",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "保存結果を上端から出す",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 7,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t7.webp",
+          "clip": "media/2126525748374888799-0-t7.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "hover-menu",
+      "name": "ホバーメニュー",
+      "tags": [
+        "LP・サイト",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "メニューに乗せたら下に一覧を開いて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t8.webp",
+          "clip": "media/2128274277086704089-0-t8.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "multi-drag",
+      "name": "複数選択の移動",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "選んだ3件を重ねてまとめて運ばせて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 9,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t9.webp",
+          "clip": "media/2127918634324635872-0-t9.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "one-accent",
+      "name": "One Accent Colour",
+      "tags": [
+        "LP・サイト",
+        "配色",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "neutral greys plus one accent colour, used only for actions",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 4,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-4-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "floating-menu",
+      "name": "フローティングメニュー",
+      "tags": [
+        "ボタン・カード",
+        "業務アプリ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "右下の追加ボタンから操作ボタンを上に開いて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 20,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t20.webp",
+          "clip": "media/2127870355737817511-2-t20.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "matrix",
+      "name": "2軸マトリクス",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "効果と工数の2軸に配置し、優先領域を示して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 8,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t8.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "infinite-scroll",
+      "name": "無限スクロール",
+      "tags": [
+        "一覧・ボード",
+        "進捗表示"
+      ],
+      "prompts": [
+        {
+          "text": "下まで来たら続きを読み足して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 5,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t5.webp",
+          "clip": "media/2128263582370652537-0-t5.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "done-check",
+      "name": "完了チェック",
+      "tags": [
+        "進捗表示",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "円の中に線を描く",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t8.webp",
+          "clip": "media/2126525748374888799-0-t8.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "overlay",
+      "name": "説明オーバーレイ",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "写真に乗せたら下から説明を出して",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t10.webp",
+          "clip": "media/2128274277086704089-0-t10.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "auto-scroll",
+      "name": "自動スクロール",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "下の端まで運んだら一覧を自動で送って",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t10.webp",
+          "clip": "media/2127918634324635872-0-t10.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "contrast-ratio",
+      "name": "Contrast Ratio",
+      "tags": [
+        "LP・サイト",
+        "配色",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "body text must pass WCAG AA contrast, at least 4.5:1",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 5,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-5-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "mini-player",
+      "name": "ミニプレーヤー",
+      "tags": [
+        "業務アプリ",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "再生画面を右下に縮めて一覧に戻して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 22,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t22.webp",
+          "clip": "media/2127870355737817511-2-t22.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "line-chart",
+      "name": "折れ線グラフ",
+      "tags": [
+        "図解・表",
+        "ダッシュボード",
+        "資料・スライド"
+      ],
+      "prompts": [
+        {
+          "text": "期間を横軸、数値を縦軸にし、変化点に注釈を",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 9,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t9.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "top-bar",
+      "name": "上部の進捗バー",
+      "tags": [
+        "進捗表示",
+        "LP・サイト"
+      ],
+      "prompts": [
+        {
+          "text": "画面の上に細い進み具合の線を",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 6,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t6.webp",
+          "clip": "media/2128263582370652537-0-t6.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "ripple",
+      "name": "リップル",
+      "tags": [
+        "ボタン・カード",
+        "動画制作",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "タップ位置から波が広がる",
+          "post": "2126525748374888799",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2126525748374888799",
+          "media": 0,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2126525748374888799-0-t10.webp",
+          "clip": "media/2126525748374888799-0-t10.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "dim-others",
+      "name": "周りを薄く",
+      "tags": [
+        "ボタン・カード",
+        "商品・料金ページ",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "乗せたカード以外を薄くして",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 14,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t14.webp",
+          "clip": "media/2128274277086704089-0-t14.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "marquee",
+      "name": "範囲選択",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "ドラッグで囲んだ所をまとめて選択して",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 12,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t12.webp",
+          "clip": "media/2127918634324635872-0-t12.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "optical-alignment",
+      "name": "Optical Alignment",
+      "tags": [
+        "アイコン",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "align it optically, not mathematically",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 6,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-6-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "command-palette",
+      "name": "コマンドパレット",
+      "tags": [
+        "入力部品",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "中央の検索窓の下に操作候補を並べて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 2,
+          "tile": 23,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-2-t23.webp",
+          "clip": "media/2127870355737817511-2-t23.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "bar-ranking",
+      "name": "横棒ランキング",
+      "tags": [
+        "図解・表",
+        "ダッシュボード",
+        "資料・スライド"
+      ],
+      "prompts": [
+        {
+          "text": "数値の大きい順に横棒を並べ、値を添えて",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 10,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t10.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "time-left",
+      "name": "残り時間の表示",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "書き出し中は残り時間の表示で残りの秒数を出して",
+          "post": "2128263582370652537",
+          "from": "本文"
+        },
+        {
+          "text": "書き出し中は残りの秒数を出して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 7,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t7.webp",
+          "clip": "media/2128263582370652537-0-t7.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "label-grow",
+      "name": "ラベルが伸びる",
+      "tags": [
+        "アイコン",
+        "LP・サイト",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "アイコンの横にラベルを伸ばして出して",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 15,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t15.webp",
+          "clip": "media/2128274277086704089-0-t15.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "drag-delete",
+      "name": "ドラッグで削除",
+      "tags": [
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "ゴミ箱まで運んで離したら削除にして",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 13,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t13.webp",
+          "clip": "media/2127918634324635872-0-t13.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "empty-state",
+      "name": "Empty State",
+      "tags": [
+        "ダッシュボード",
+        "業務アプリ",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "design the empty state: explain what goes here, plus one action to start",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128862314304823655",
+          "media": 7,
+          "kind": "photo",
+          "fit": "crop-top",
+          "poster": "media/2128862314304823655-7-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "bottom-nav",
+      "name": "下部ナビ切り替え",
+      "tags": [
+        "業務アプリ",
+        "画面遷移"
+      ],
+      "prompts": [
+        {
+          "text": "下の選択マークを移し、表示する画面を替えて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 5,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t5.webp",
+          "clip": "media/2127870355737817511-3-t5.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "tree",
+      "name": "階層ツリー",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "上位の概念から下位の項目へ、階層で整理して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 11,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t11.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "thinking-dots",
+      "name": "考え中のドット",
+      "tags": [
+        "進捗表示",
+        "業務アプリ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "AIの返事待ちは3つの点を弾ませて",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 8,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t8.webp",
+          "clip": "media/2128263582370652537-0-t8.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "image-switch",
+      "name": "画像の切り替え",
+      "tags": [
+        "ボタン・カード",
+        "商品・料金ページ",
+        "ホバー"
+      ],
+      "prompts": [
+        {
+          "text": "商品写真を別の写真に切り替えて",
+          "post": "2128274277086704089",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128274277086704089",
+          "media": 0,
+          "tile": 16,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128274277086704089-0-t16.webp",
+          "clip": "media/2128274277086704089-0-t16.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "inertia",
+      "name": "慣性スクロール",
+      "tags": [
+        "ボタン・カード",
+        "LP・サイト",
+        "ドラッグ",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "はじいたら勢いで滑ってから止まるように",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 14,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t14.webp",
+          "clip": "media/2127918634324635872-0-t14.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "micro-interaction",
+      "name": "Micro-interaction",
+      "tags": [
+        "ボタン・カード",
+        "モーション",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "one subtle micro-interaction: 150ms ease-out when a button is pressed",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
         {
           "post": "2128862314304823655",
           "media": 9,
           "kind": "photo",
           "fit": "crop-top",
           "poster": "media/2128862314304823655-9-s.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "pull-refresh",
+      "name": "引いて更新",
+      "tags": [
+        "一覧・ボード",
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "一覧を下に引いて更新し、新着を先頭に入れて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 13,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t13.webp",
+          "clip": "media/2127870355737817511-3-t13.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "issue-action",
+      "name": "課題→対策型",
+      "tags": [
+        "図解・表",
+        "資料・スライド",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "課題を左、対応する対策を右に並べて線で結んで",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 12,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t12.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "streaming",
+      "name": "ストリーミング表示",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "AIの返事はストリーミング表示でできた所から流して出して",
+          "post": "2128263582370652537",
+          "from": "本文"
         },
+        {
+          "text": "返事はできた所から流して出して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 9,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t9.webp",
+          "clip": "media/2128263582370652537-0-t9.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "group",
+      "name": "グループ化",
+      "tags": [
+        "アイコン",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "アイコンを重ねたらフォルダにまとめて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 15,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t15.webp",
+          "clip": "media/2127918634324635872-0-t15.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "affordance",
+      "name": "Affordance",
+      "tags": [
+        "ボタン・カード",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "give buttons clear affordance: filled, rounded, with a pressed state",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
         {
           "post": "2128862314304823655",
           "media": 10,
           "kind": "photo",
           "fit": "crop-top",
           "poster": "media/2128862314304823655-10-s.webp"
-        },
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "compare-slider",
+      "name": "比較スライダー",
+      "tags": [
+        "LP・サイト",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "境界のつまみを動かして同じ写真の前後を比べて",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 18,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t18.webp",
+          "clip": "media/2127870355737817511-3-t18.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "search-table",
+      "name": "検索＋テーブル",
+      "tags": [
+        "一覧・ボード",
+        "入力部品",
+        "業務アプリ",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "上に検索と絞り込み、下に一覧表を配置して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 14,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t14.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "retry",
+      "name": "再試行ボタン",
+      "tags": [
+        "ボタン・カード",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "失敗したらもう一度ボタンを出して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 10,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t10.webp",
+          "clip": "media/2128263582370652537-0-t10.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "swap",
+      "name": "入れ替え",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "ドラッグ"
+      ],
+      "prompts": [
+        {
+          "text": "写真を重ねて離したら2枚を入れ替えて",
+          "post": "2127918634324635872",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127918634324635872",
+          "media": 0,
+          "tile": 16,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127918634324635872-0-t16.webp",
+          "clip": "media/2127918634324635872-0-t16.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "restraint",
+      "name": "Restraint",
+      "tags": [
+        "LP・サイト",
+        "デザイン原則"
+      ],
+      "prompts": [
+        {
+          "text": "show restraint: remove one effect from every component",
+          "post": "2128862314304823655",
+          "from": "画像"
+        }
+      ],
+      "examples": [
         {
           "post": "2128862314304823655",
           "media": 11,
@@ -1580,7 +4604,305 @@
           "fit": "crop-top",
           "poster": "media/2128862314304823655-11-s.webp"
         }
-      ]
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "input-error",
+      "name": "入力エラー表示",
+      "tags": [
+        "入力部品",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "該当する欄を強調し、すぐ下に直し方を出して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 22,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t22.webp",
+          "clip": "media/2127870355737817511-3-t22.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "calendar",
+      "name": "カレンダー",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "週表示に予定を並べ、空き時間を見つけやすくして",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 18,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t18.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "offline",
+      "name": "オフライン表示",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "電波が切れたら上に帯で知らせて",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 11,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t11.webp",
+          "clip": "media/2128263582370652537-0-t11.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "undo-delete",
+      "name": "削除を取り消す",
+      "tags": [
+        "一覧・ボード",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "取り消しを選んだら消えた項目を元に戻して",
+          "post": "2127870355737817511",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2127870355737817511",
+          "media": 3,
+          "tile": 25,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2127870355737817511-3-t25.webp",
+          "clip": "media/2127870355737817511-3-t25.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "approval",
+      "name": "承認ワークフロー",
+      "tags": [
+        "業務アプリ",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "申請内容と履歴を並べ、承認・差戻しを明示して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 19,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t19.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "stagger",
+      "name": "順番に表示",
+      "tags": [
+        "一覧・ボード",
+        "LP・サイト",
+        "モーション"
+      ],
+      "prompts": [
+        {
+          "text": "画像は上から順にふわっと出して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 12,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t12.webp",
+          "clip": "media/2128263582370652537-0-t12.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "status",
+      "name": "ステータス表示",
+      "tags": [
+        "進捗表示",
+        "業務アプリ",
+        "情報整理"
+      ],
+      "prompts": [
+        {
+          "text": "処理中・成功・失敗を文字とアイコンで区別して",
+          "post": "2119633580569854278",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2119633580569854278",
+          "media": 0,
+          "tile": 20,
+          "kind": "photo",
+          "fit": "fit-all",
+          "poster": "media/2119633580569854278-0-t20.webp"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "queue",
+      "name": "順番待ちの番号",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "混んでいる時は何番目かを出して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 13,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t13.webp",
+          "clip": "media/2128263582370652537-0-t13.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "progress-ring",
+      "name": "進捗率の円",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "円と一緒に何%かを数字で出して",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 14,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t14.webp",
+          "clip": "media/2128263582370652537-0-t14.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "background-job",
+      "name": "バックグラウンド処理",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "重い処理は裏で回し終わったら知らせて",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 15,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t15.webp",
+          "clip": "media/2128263582370652537-0-t15.mp4"
+        }
+      ],
+      "type": "skill"
+    },
+    {
+      "id": "wait-hint",
+      "name": "待ち時間のヒント",
+      "tags": [
+        "進捗表示",
+        "業務アプリ"
+      ],
+      "prompts": [
+        {
+          "text": "待っている間に使い方のヒントを",
+          "post": "2128263582370652537",
+          "from": "画像"
+        }
+      ],
+      "examples": [
+        {
+          "post": "2128263582370652537",
+          "media": 0,
+          "tile": 16,
+          "kind": "video",
+          "fit": "",
+          "poster": "media/2128263582370652537-0-t16.webp",
+          "clip": "media/2128263582370652537-0-t16.mp4"
+        }
+      ],
+      "type": "skill"
     },
     {
       "id": "2128624370528465063",
@@ -1650,40 +4972,6 @@
       ]
     },
     {
-      "id": "2128274277086704089",
-      "name": "ホバーの動き16選と待ち時間の見せ方16選：困りごとをパターン名で頼む辞典の追加分",
-      "type": "post",
-      "tags": [
-        "ボタン・カード",
-        "進捗表示",
-        "LP・サイト",
-        "商品・料金ページ",
-        "ホバー",
-        "モーション",
-        "見本集・ライブラリ"
-      ],
-      "prompts": [],
-      "skills": 6,
-      "examples": [
-        {
-          "post": "2128274277086704089",
-          "media": 0,
-          "kind": "video",
-          "fit": "crop-top",
-          "poster": "media/2128274277086704089-0.webp",
-          "clip": "media/2128274277086704089-0.mp4"
-        },
-        {
-          "post": "2128263582370652537",
-          "media": 0,
-          "kind": "video",
-          "fit": "crop-top",
-          "poster": "media/2128263582370652537-0.webp",
-          "clip": "media/2128263582370652537-0.mp4"
-        }
-      ]
-    },
-    {
       "id": "2128226433356927211",
       "name": "Obsidian CEOの個人ノートシステム一式：本人のvault構成と公式ツール8リポジトリ",
       "type": "post",
@@ -1706,83 +4994,6 @@
       ]
     },
     {
-      "id": "2128178915848106203",
-      "name": "Addy Osmaniの個人ワークフロー9件とされる画像集と、大手11社のDESIGN.md（未検証）",
-      "type": "post",
-      "tags": [
-        "図解・表",
-        "資料・スライド",
-        "AIの作業環境"
-      ],
-      "prompts": [],
-      "skills": 0,
-      "examples": [
-        {
-          "post": "2128178915848106203",
-          "media": 0,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-0-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 1,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-1-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 2,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-2-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 3,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-3-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 4,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-4-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 5,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-5-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 6,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-6-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 7,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-7-s.webp"
-        },
-        {
-          "post": "2128178915848106203",
-          "media": 8,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2128178915848106203-8-s.webp"
-        }
-      ]
-    },
-    {
       "id": "2128139641991897246",
       "name": "作例としての解説動画：抽象的な階層モデルを短尺アニメーションで辿らせる形式",
       "type": "post",
@@ -1795,30 +5006,6 @@
       "examples": []
     },
     {
-      "id": "2127918634324635872",
-      "name": "ドラッグが気持ちよくなる動き16選：困りごとからパターン名でAIに指示する",
-      "type": "post",
-      "tags": [
-        "一覧・ボード",
-        "業務アプリ",
-        "ドラッグ",
-        "モーション",
-        "見本集・ライブラリ"
-      ],
-      "prompts": [],
-      "skills": 5,
-      "examples": [
-        {
-          "post": "2127918634324635872",
-          "media": 0,
-          "kind": "video",
-          "fit": "crop-top",
-          "poster": "media/2127918634324635872-0.webp",
-          "clip": "media/2127918634324635872-0.mp4"
-        }
-      ]
-    },
-    {
       "id": "2127870355737817511",
       "name": "画面が切り替わる動き100選：困りごとからパターン名でCodexに指示する",
       "type": "post",
@@ -1829,7 +5016,7 @@
         "見本集・ライブラリ"
       ],
       "prompts": [],
-      "skills": 0,
+      "skills": 32,
       "examples": [
         {
           "post": "2127870355737817511",
@@ -1922,7 +5109,7 @@
         "見本集・ライブラリ"
       ],
       "prompts": [],
-      "skills": 0,
+      "skills": 1,
       "examples": [
         {
           "post": "2093640818212983292",
@@ -2021,26 +5208,6 @@
           "fit": "",
           "poster": "media/2112101526336364705-0.webp",
           "clip": "media/2112101526336364705-0.mp4"
-        }
-      ]
-    },
-    {
-      "id": "2108616740846420354",
-      "name": "Opus 5.5でモーション制作を回し、20秒ローンチクリップを売るオファーの作り方",
-      "type": "post",
-      "tags": [
-        "動画制作",
-        "モーション"
-      ],
-      "prompts": [],
-      "skills": 0,
-      "examples": [
-        {
-          "post": "2108616740846420354",
-          "media": 0,
-          "kind": "photo",
-          "fit": "fit-all",
-          "poster": "media/2108616740846420354-0-s.webp"
         }
       ]
     },
@@ -2203,50 +5370,6 @@
       "examples": []
     },
     {
-      "id": "2119633580569854278",
-      "name": "デザイン指示20選：場面から「型」を選んでAIに頼む",
-      "type": "post",
-      "tags": [
-        "図解・表",
-        "業務アプリ",
-        "資料・スライド",
-        "情報整理",
-        "見本集・ライブラリ"
-      ],
-      "prompts": [],
-      "skills": 5,
-      "examples": [
-        {
-          "post": "2119633580569854278",
-          "media": 0,
-          "kind": "photo",
-          "fit": "crop-top",
-          "poster": "media/2119633580569854278-0-s.webp"
-        }
-      ]
-    },
-    {
-      "id": "2121923925861122396",
-      "name": "three.js制作プロンプト：作り手は採点せず、別の批評役に落とさせるループ",
-      "type": "post",
-      "tags": [
-        "図解・表",
-        "動画制作",
-        "3D"
-      ],
-      "prompts": [],
-      "skills": 0,
-      "examples": [
-        {
-          "post": "2121923925861122396",
-          "media": 0,
-          "kind": "photo",
-          "fit": "fit-all",
-          "poster": "media/2121923925861122396-0-s.webp"
-        }
-      ]
-    },
-    {
       "id": "2121733991342522651",
       "name": "無料リポジトリ14点でモーションスタジオ：アニメから3D・動画・音まで",
       "type": "post",
@@ -2346,7 +5469,7 @@
         "見本集・ライブラリ"
       ],
       "prompts": [],
-      "skills": 0,
+      "skills": 20,
       "examples": [
         {
           "post": "2126525748374888799",
@@ -2363,29 +5486,6 @@
           "fit": "crop-top",
           "poster": "media/2126525748374888799-1.webp",
           "clip": "media/2126525748374888799-1.mp4"
-        }
-      ]
-    },
-    {
-      "id": "2127236221722386655",
-      "name": "画面遷移はパターンの「名前」で頼む：Codex向け遷移カタログ16選",
-      "type": "post",
-      "tags": [
-        "業務アプリ",
-        "画面遷移",
-        "モーション",
-        "見本集・ライブラリ"
-      ],
-      "prompts": [],
-      "skills": 0,
-      "examples": [
-        {
-          "post": "2127236221722386655",
-          "media": 0,
-          "kind": "video",
-          "fit": "crop-top",
-          "poster": "media/2127236221722386655-0.webp",
-          "clip": "media/2127236221722386655-0.mp4"
         }
       ]
     }

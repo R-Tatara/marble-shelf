@@ -23,6 +23,7 @@ const entry = (t, title, url, media) => ({
   title, url, text: t.text, author: t.author.name, handle: t.author.screen_name,
   date: new Date(t.created_timestamp * 1000).toISOString().slice(0, 10), media: mediaOf(t.id, media),
 });
+const articles = {}; // 記事のコードブロック（指示文）
 const quoted = {}; // 投稿 → 引用元
 for (const b of bookmarks()) {
   const t = readJson(`data/posts/${b.id}.json`);
@@ -32,6 +33,7 @@ for (const b of bookmarks()) {
     else pending.push(b.id);
     continue;
   }
+  articles[b.id] = Object.values(t.article?.content?.entityMap ?? {}).map((e) => (e.value ?? e).data?.markdown ?? '').join('\n');
   const [own, quote] = sources(t, curation[b.id]?.quote);
   posts[b.id] = entry(t, b.title, b.url, own.media);
   if (quote) { posts[quote.post.id] ??= entry(quote.post, '引用元の投稿', quote.post.url, quote.media); quoted[b.id] = quote.post.id; }
@@ -52,27 +54,29 @@ const items = skills.map((s) => {
     if (!posts[p.post]) errors.push(`${s.name}: 出典の投稿 ${p.post} がない`);
     else if (p.from === '本文' && !squash(posts[p.post].text).includes(squash(p.text)))
       errors.push(`${s.name}: 本文に存在しない引用「${p.text}」`);
-    else if (!['本文', '画像'].includes(p.from)) errors.push(`${s.name}: from は 本文 か 画像`);
+    else if (p.from === '記事' && !squash(articles[p.post] ?? '').includes(squash(p.text)))
+      errors.push(`${s.name}: 記事に存在しない引用「${p.text.slice(0, 40)}」`);
+    else if (!['本文', '記事', '画像'].includes(p.from)) errors.push(`${s.name}: from は 本文・記事・画像 のどれか`);
   }
   // install = Skillの導入が必要なもの。タグ「Skill」と必ず一致させ、文言は本文と照合する
   if (!!s.install !== s.tags.includes('Skill')) errors.push(`${s.name}: install とタグ「Skill」が食い違っている`);
-  if (s.install) for (const q of [s.install.repo, s.install.then, s.install.without])
-    if (q && !squash(posts[s.install.post]?.text ?? '').includes(squash(q))) errors.push(`${s.name}: 本文に存在しない導入情報「${q}」`);
+  if (s.install) for (const q of [s.install.repo, s.install.command, s.install.then, s.install.without])
+    if (q && !squash((posts[s.install.post]?.text ?? '') + articles[s.install.post]).includes(squash(q))) errors.push(`${s.name}: 本文に存在しない導入情報「${q}」`);
   return { ...s, type: 'skill', examples: s.examples.map((e) => example(e, s.name)).filter(Boolean) };
 });
 
 // スキルに束ねていない投稿は、未抽出のまま1枚のカードとして出す。
-// まとめ投稿（grid あり）は一部のコマしか抽出していないので、束ねた後も元のカードを残す
+// 一部しか抽出していない投稿は curation.json に keep: true を付け、束ねた後も元のカードを残す
 const used = new Set(skills.flatMap((s) => s.examples.map((e) => e.post)));
 for (const { id } of bookmarks()) {
   const p = posts[id];
-  if (!p || (used.has(id) && !curation[id]?.grid)) continue;
+  if (!p || (used.has(id) && !curation[id]?.keep)) continue;
   const tags = curation[id]?.tags ?? [];
   checkTags(tags, p.title);
   if (!tags.length) errors.push(`${p.title}: タグがない (data/curation.json)`);
   const from = [id, quoted[id]].filter(Boolean);
   items.push({ id, name: p.title, type: 'post', tags, prompts: [],
-    skills: skills.filter((s) => s.examples.some((e) => e.post === id)).length,
+    skills: skills.filter((s) => s.examples.some((e) => from.includes(e.post))).length,
     examples: from.flatMap((post) => posts[post].media.map((_, media) => example({ post, media }, p.title))) });
 }
 const ids = items.map((i) => i.id);

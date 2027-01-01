@@ -159,7 +159,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 .slab > :only-child { border-radius: 12px; }
 .slab > * + *, .slab li + li { border-top: 1px solid var(--line); }
 .slab li, .alt { padding: 16px 18px 10px; }
-.slab blockquote { font-size: 16px; line-height: 1.8; white-space: pre-wrap; overflow-wrap: anywhere; }
+.slab blockquote { max-height: 300px; overflow-y: auto; font-size: 16px; line-height: 1.8; white-space: pre-wrap; overflow-wrap: anywhere; }
 .slab .foot { margin: 4px -8px 0 0; }
 .skill-head { display: flex; align-items: center; gap: 12px; padding: 16px 18px; }
 .skill-head svg { flex: none; width: 42px; height: 42px; padding: 9px; border-radius: 11px; background: var(--blue); color: var(--card); }
@@ -169,7 +169,7 @@ a.tag:hover { background: var(--ink); color: var(--on-ink); }
 .slab ol { counter-reset: step; }
 .slab ol li { counter-increment: step; }
 .slab h3 { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 14px; }
-.slab h3::before { content: counter(step); display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: var(--on-ink); font-size: 12.5px; }
+.slab ol h3::before { content: counter(step); display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: var(--on-ink); font-size: 12.5px; }
 .alt { padding-bottom: 14px; font-size: 13.5px; color: var(--sub); }
 .unread { padding: 44px 18px; text-align: center; border: 1px dashed var(--edge); border-radius: var(--r); color: var(--sub); font-size: 14px; }
 

@@ -32,16 +32,18 @@ const ff = async (args, file) => {
 // まとめ画像・動画の1コマ（1始まり）の切り出し範囲
 const cropOf = (grid, tile) => {
   const c = (tile - 1) % grid.cols, r = Math.floor((tile - 1) / grid.cols);
-  return `crop=${grid.w}:${grid.h}:${Math.round(grid.x + c * grid.dx)}:${Math.round(grid.y + r * grid.dy)}`;
+  const [x, y] = grid.at?.[tile] ?? [grid.x + c * grid.dx, grid.y + r * grid.dy]; // at: 並びから外れたコマの位置
+  const pad = grid.pad ? `,pad=${grid.w}:${grid.pad}:0:-1:white` : ''; // pad: 横長のコマを白地で補う高さ
+  return `crop=${grid.w}:${grid.h}:${Math.round(x)}:${Math.round(y)}${pad}`;
 };
-const tilesOf = (id) => [...new Set(readJson('data/skills.json', []).flatMap((s) => s.examples)
-  .filter((e) => e.post === id && e.tile).map((e) => e.tile))];
+const tilesOf = (id, media) => [...new Set(readJson('data/skills.json', []).flatMap((s) => s.examples)
+  .filter((e) => e.post === id && (e.media ?? 0) === media && e.tile).map((e) => e.tile))];
 
 const jobs = readdirSync(root + 'data/posts').flatMap((f) => {
   const post = readJson('data/posts/' + f);
   const c = curation[post.id] ?? {};
   return sources(post, c.quote).flatMap(({ post: p, media }) => media.map((m, n) => ({ key: `${p.id}-${n}`, m,
-    start: p === post ? c.clipStart ?? 0 : 0, grid: c.grid, tiles: p === post && n === 0 ? tilesOf(post.id) : [] })));
+    start: p === post ? c.clipStart ?? 0 : 0, grid: curation[p.id]?.grid, tiles: tilesOf(p.id, n) })));
 });
 const failed = [];
 const x264 = ['-an', '-c:v', 'libx264', '-crf', '27', '-maxrate', '450k', '-bufsize', '900k', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'];
